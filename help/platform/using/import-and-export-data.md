@@ -60,7 +60,7 @@ Mit Campaign können Sie Daten aus Dateien in die Datenbank laden und aus ihr ex
 
 ### Installieren der Komprimierungs- und Verschlüsselungs-Dienstprogramme {#install-utilities}
 
-Wenn Sie Adobe Campaign On-Premise installieren, installieren Sie das gewünschte Dienstprogramm (z. B. GPG oder GZIP) sowie die erforderlichen Schlüssel (Verschlüsselungsschlüssel) auf dem Anwendungsserver. Führen Sie dann die unter &quot;[ und Verschlüsseln von Dateien“ ](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/compress-encrypt-files){target="_blank"} Schritte aus (Dokumentation zu Campaign v8).
+Wenn Sie Adobe Campaign On-Premise installieren, installieren Sie das gewünschte Dienstprogramm (z. B. GPG oder GZIP) sowie die erforderlichen Schlüssel (Verschlüsselungsschlüssel) auf dem Anwendungsserver. Führen Sie dann die unter &quot;[&#x200B; und Verschlüsseln von Dateien“ &#x200B;](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/compress-encrypt-files){target="_blank"} Schritte aus (Dokumentation zu Campaign v8).
 
 ### Konfigurieren der Vorab-Bearbeitungsbefehle {#preprocessing-commands}
 
