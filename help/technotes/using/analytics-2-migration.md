@@ -17,7 +17,7 @@ feature_v2:
 subfeature_v2:
   - id: cbcf4d90-26be-46e2-b16a-aebc529dc41e
     internal-label: Analytics integration
-source-git-commit: 9c678f353d367115bc188da80f07e018c44e2612
+source-git-commit: 62ea0fc1f8ee3e06d1edb6b6f5fc412e6120a4fc
 workflow-type: tm+mt
 source-wordcount: '925'
 ht-degree: 100%
@@ -50,7 +50,7 @@ Wenn Sie über eine **On-Premise- oder Hybrid-Bereitstellung** verfügen, führe
 1. [Führen Sie ein Upgrade der Campaign-Umgebung](../../production/using/build-upgrade.md) auf einen Build durch, der die Adobe Analytics 2.0-Änderungen enthält. Sie können unter [!UICONTROL Hilfe > Info…] überprüfen, welchen Build Sie ausführen (siehe [Überprüfen Ihrer Campaign-Version](../../platform/using/launching-adobe-campaign.md#getting-your-campaign-version)).
 1. Überprüfen Sie, welche der oben genannten Anwendungsfälle auf Ihre Instanz zutreffen, da der nächste Schritt davon abhängt.
 1. Wenn Sie den Remarketing-Fluss verwenden, benötigt der Workflow [!UICONTROL webAnalyticsFindConverted] einen dedizierten SFTP-Kanal für den Datenaustausch mit Adobe Analytics 2.0. Richten Sie dies wie folgt ein; andernfalls fahren Sie mit dem nächsten Schritt fort.
-   1. Stellen Sie mithilfe der schlüsselbasierten Authentifizierung einen SFTP-Server für die Instanz bereit und befolgen Sie dabei die gleichen [Best Practices für SFTP-Server](../../platform/using/sftp-server-usage.md), die Sie auch für jede andere externe SFTP-Integration anwenden würden. Adobe bietet ein [Beispielskript für die SFTP-Einrichtung](https://experience.adobe.com/#/downloads/content/software-distribution/en/campaign.html?package=/content/software-distribution/en/details.html/content/dam/campaign/public/setup_sftp.zip){target="_blank"}, das Ihnen bei den ersten Schritten hilft.
+   1. Stellen Sie mithilfe der schlüsselbasierten Authentifizierung einen SFTP-Server für die Instanz bereit und befolgen Sie dabei die gleichen [Best Practices für SFTP-Server](../../platform/using/import-and-export-data.md), die Sie auch für jede andere externe SFTP-Integration anwenden würden. Adobe bietet ein [Beispielskript für die SFTP-Einrichtung](https://experience.adobe.com/#/downloads/content/software-distribution/en/campaign.html?package=/content/software-distribution/en/details.html/content/dam/campaign/public/setup_sftp.zip){target="_blank"}, das Ihnen bei den ersten Schritten hilft.
    1. Registrieren Sie die Verbindungsdetails dieses Servers in Adobe Analytics, indem Sie das mit dem neuen Build bereitgestellte Skript ausführen:
 
       ```
