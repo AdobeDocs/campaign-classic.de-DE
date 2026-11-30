@@ -44,11 +44,11 @@ ht-degree: 39%
 ---
 # Weitere Besonderheiten der v7-Integration {#other-v7-specificities}
 
-Die folgenden Integrationen sind in Campaign v7 und v8 gleich. Sie sind in der Dokumentation zu [Campaign v8“ ](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/connect/integration){target="_blank"}. Auf dieser Seite wird beschrieben, was nur für On-Premise- und Hybridbereitstellungen gilt.
+Die folgenden Integrationen sind in Campaign v7 und v8 gleich. Sie sind in der Dokumentation zu [Campaign v8“ &#x200B;](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/connect/integration){target="_blank"}. Auf dieser Seite wird beschrieben, was nur für On-Premise- und Hybridbereitstellungen gilt.
 
 ## Experience Cloud-Trigger {#triggers}
 
-Weitere Informationen zur Verwendung dieser Funktion finden Sie in der [ zu Campaign v8 ](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/connect/ac-triggers){target="_blank"}.
+Weitere Informationen zur Verwendung dieser Funktion finden Sie in der [&#x200B; zu Campaign v8 &#x200B;](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/connect/ac-triggers){target="_blank"}.
 
 Im Folgenden finden Sie die Besonderheiten für On-Premise- und Hybridbereitstellungen:
 
@@ -69,7 +69,7 @@ Im Folgenden finden Sie die Besonderheiten für On-Premise- und Hybridbereitstel
 
 ## Adobe Experience Manager {#aem}
 
-Weitere Informationen zur Verwendung dieser Funktion finden Sie in der [ zu Campaign v8 ](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/connect/ac-aem){target="_blank"}.
+Weitere Informationen zur Verwendung dieser Funktion finden Sie in der [&#x200B; zu Campaign v8 &#x200B;](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/connect/ac-aem){target="_blank"}.
 
 Im Folgenden finden Sie die Besonderheiten für On-Premise- und Hybridbereitstellungen:
 
@@ -77,7 +77,7 @@ Es wird dringend empfohlen, eine speziell AEM zugewiesene Sicherheitszone zu ers
 
 ## Assets {#assets}
 
-Weitere Informationen zur Verwendung dieser Funktion finden Sie in der [ zu Campaign v8 ](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/configuring-access-to-assets){target="_blank"}.
+Weitere Informationen zur Verwendung dieser Funktion finden Sie in der [&#x200B; zu Campaign v8 &#x200B;](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/configuring-access-to-assets){target="_blank"}.
 
 Im Folgenden finden Sie die Besonderheiten für On-Premise- und Hybridbereitstellungen:
 
@@ -87,7 +87,7 @@ Freigegebene Assets der Adobe Experience Cloud können in E-Mails und Landingpag
 
 1. Erstellen Sie eine neue E-Mail oder eine neue Landingpage.
 
-   Wenn Sie Assets aus der Adobe Experience Manager Assets-Bibliothek verwenden, verwenden Sie eine Versandvorlage, die beim Konfigurieren [ Integration erstellt wurde ](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/configuring-access-to-assets#integrating-with-aem-assets){target="_blank"}Dokumentation zu Campaign v8).
+   Wenn Sie Assets aus der Adobe Experience Manager Assets-Bibliothek verwenden, verwenden Sie eine Versandvorlage, die beim Konfigurieren [&#x200B; Integration erstellt wurde &#x200B;](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/configuring-access-to-assets#integrating-with-aem-assets){target="_blank"}Dokumentation zu Campaign v8).
 
    Sollten Sie über keine spezielle Vorlage verfügen, vergewissern Sie sich, dass in den **Eigenschaften** des Versands im Feld **[!UICONTROL Inhaltserstellung]** (im **[!UICONTROL Erweitert]**-Tab) die Option **DCE** ausgewählt ist und dass das externe AEM-Konto, das Sie für den Zugriff auf Ihre AEM-Assets-Bibliothek verwenden möchten, angegeben ist.
 
@@ -97,7 +97,7 @@ Freigegebene Assets der Adobe Experience Cloud können in E-Mails und Landingpag
 
      ![](assets/dam_insert_image_standard.png)
 
-   * Wenn Sie den [erweiterten Bearbeitungsmodus) ](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/content/editing-html-content/about-campaign-html-editor){target="_blank"}Campaign v8-Dokumentation) (DCE) verwenden, gehen Sie zu einem Bildblock und wählen Sie dann über das Kontextmenü die Option **[!UICONTROL Freigegebenes Asset auswählen]** aus.
+   * Wenn Sie den [erweiterten Bearbeitungsmodus) &#x200B;](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/content/editing-html-content/about-campaign-html-editor){target="_blank"}Campaign v8-Dokumentation) (DCE) verwenden, gehen Sie zu einem Bildblock und wählen Sie dann über das Kontextmenü die Option **[!UICONTROL Freigegebenes Asset auswählen]** aus.
 
      ![](assets/dam_insert_image_dce.png)
 
@@ -107,7 +107,7 @@ Freigegebene Assets der Adobe Experience Cloud können in E-Mails und Landingpag
 
 1. Wählen Sie im sich öffnenden Fenster das gewünschte Bild aus und bestätigen Sie Ihre Auswahl.
 
-   Die verfügbaren Bilder stammen je nach der Konfiguration Ihrer Adobe Campaign-Instanz entweder aus Ihrer Adobe Experience Cloud-Bibliothek oder aus Ihrer AEM Assets-Bibliothek. Weitere Informationen finden Sie [ Abschnitt „Zugriff auf Assets konfigurieren](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/configuring-access-to-assets){target="_blank"} (Dokumentation zu Campaign v8).
+   Die verfügbaren Bilder stammen je nach der Konfiguration Ihrer Adobe Campaign-Instanz entweder aus Ihrer Adobe Experience Cloud-Bibliothek oder aus Ihrer AEM Assets-Bibliothek. Weitere Informationen finden Sie [&#x200B; Abschnitt „Zugriff auf Assets konfigurieren](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/configuring-access-to-assets){target="_blank"} (Dokumentation zu Campaign v8).
 
    ![](assets/dam_shared_image_selection.png)
 
@@ -117,7 +117,7 @@ Freigegebene Assets der Adobe Experience Cloud können in E-Mails und Landingpag
 
 ## Adobe Target {#target}
 
-Weitere Informationen zur Verwendung dieser Funktion finden Sie in der [ zu Campaign v8 ](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/connect/ac-at){target="_blank"}.
+Weitere Informationen zur Verwendung dieser Funktion finden Sie in der [&#x200B; zu Campaign v8 &#x200B;](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/connect/ac-at){target="_blank"}.
 
 Im Folgenden finden Sie die Besonderheiten für On-Premise- und Hybridbereitstellungen:
 
@@ -148,7 +148,7 @@ Gehen Sie wie folgt vor, um diese Integration in Adobe Campaign zu konfigurieren
 
 ## Zielgruppenfreigabe {#audience-sharing}
 
-Weitere Informationen zur Verwendung dieser Funktion finden Sie in der [ zu Campaign v8 ](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/audience/create-audiences/shared-audiences){target="_blank"}.
+Weitere Informationen zur Verwendung dieser Funktion finden Sie in der [&#x200B; zu Campaign v8 &#x200B;](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/audience/create-audiences/shared-audiences){target="_blank"}.
 
 Im Folgenden finden Sie die Besonderheiten für On-Premise- und Hybridbereitstellungen:
 
