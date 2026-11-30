@@ -172,7 +172,7 @@ Dieses Beispiel zeigt eine benutzerdefinierte Implementierung in einem einzelnen
 >
 >Es wird dringend empfohlen, dieses Paket in einer Nicht-Produktionsumgebung zu testen und zu validieren.
 
-Laden Sie das [Beispielpaket](assets/PKG_Search_workflows_using_Opens_in_queries_V1.xml) und installieren Sie es. [Weitere Informationen](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/packages#import-packages){target="_blank"} (Dokumentation zu Campaign v8).
+Laden Sie das [Beispielpaket](assets/PKG_Search_workflows_using_Opens_in_queries_V1.xml) und installieren Sie es. [Weitere Informationen](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/developer/packages#import-packages){target="_blank"} (Dokumentation zu Campaign v8).
 
 Nachdem Sie das Paket installiert haben, können Sie über den Ordner auf den Workflow zugreifen, der die vordefinierten technischen Workflows in Ihrer Instanz enthält:
 
@@ -360,7 +360,7 @@ Es wird dringend empfohlen, diese Daten aus mehreren Gründen beizubehalten:
 
 * Diese Daten werden von Adobe Campaign für einen begrenzten Zeitraum aufbewahrt. Der Aufbewahrungszeitraum variiert je nach Konfiguration Ihrer Instanz.
 
-  Überprüfen Sie die Einrichtung Ihrer Instanz. [Weitere Informationen](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/privacy/security#consent){target="_blank"}
+  Überprüfen Sie die Einrichtung Ihrer Instanz. [Weitere Informationen](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/privacy/security#consent){target="_blank"}
 
 * Zusätzlich zu den letzten Änderungen bei Apple können Sie Tracking-Daten verwenden, um einen immensen Wert hinzuzufügen und so die Interaktion Ihrer Zielgruppe zu fördern.
 * Apple kann weitere Änderungen an seiner nativen Mail-App und seiner Funktion zum Schutz der Privatsphäre bei E-Mails vornehmen.
