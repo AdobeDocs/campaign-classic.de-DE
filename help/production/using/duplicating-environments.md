@@ -121,7 +121,7 @@ Führen Sie dazu einen Package-Export für die folgenden beiden Elemente durch:
 >
 >In einem Package-Export sind 1.000 Zeilen zu exportieren. Wenn die Anzahl der Optionen oder externen Konten mehr als 1000 beträgt, müssen Sie mehrere Exporte durchführen.
 > 
->Weitere Informationen finden Sie in [diesem Abschnitt](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/packages#export-packages){target="_blank"} (Dokumentation zu Campaign v8).
+>Weitere Informationen finden Sie in [diesem Abschnitt](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/developer/packages#export-packages){target="_blank"} (Dokumentation zu Campaign v8).
 
 >[!NOTE]
 >
