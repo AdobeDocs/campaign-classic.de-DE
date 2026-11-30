@@ -104,7 +104,7 @@ Diese Integrationen sind in Campaign v7 und v8 gleich. Sie sind nur in der Dokum
   </tr> 
   <tr> 
    <td> <strong>Adobe Audience Manager</strong><br /> </td> 
-   <td> Konfigurieren Sie diese Integration, um Zielgruppen für die von Ihnen verwendeten CX Enterprise-Lösungen und -Programme freizugeben.<br /> <p>Erhalten Sie <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/audience/create-audiences/shared-audiences" target="_blank">weitere Informationen</a> zur Integration von Adobe Campaign mit Adobe Audience Manager. Siehe auch <a href="other-v7-specificities.md#audience-sharing">Besonderheiten von On-Premise und Hybrid</a>.</p><br /> </td> 
+   <td> Konfigurieren Sie diese Integration, um Zielgruppen für die von Ihnen verwendeten CX Enterprise-Lösungen und -Programme freizugeben.<br /> <p>Erhalten Sie <a href="https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/audience/create-audiences/shared-audiences" target="_blank">weitere Informationen</a> zur Integration von Adobe Campaign mit Adobe Audience Manager. Siehe auch <a href="other-v7-specificities.md#audience-sharing">Besonderheiten von On-Premise und Hybrid</a>.</p><br /> </td> 
   </tr> 
   <tr> 
    <td> <strong>Assets</strong><br /> </td> 

@@ -97,7 +97,7 @@ Freigegebene Assets der Adobe Experience Cloud können in E-Mails und Landingpag
 
      ![](assets/dam_insert_image_standard.png)
 
-   * Wenn Sie den [erweiterten Bearbeitungsmodus) &#x200B;](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/content/editing-html-content/about-campaign-html-editor){target="_blank"}Campaign v8-Dokumentation) (DCE) verwenden, gehen Sie zu einem Bildblock und wählen Sie dann über das Kontextmenü die Option **[!UICONTROL Freigegebenes Asset auswählen]** aus.
+   * Wenn Sie den [erweiterten Bearbeitungsmodus) &#x200B;](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/content/editing-html-content/about-campaign-html-editor){target="_blank"}Campaign v8-Dokumentation) (DCE) verwenden, gehen Sie zu einem Bildblock und wählen Sie dann über das Kontextmenü die Option **[!UICONTROL Freigegebenes Asset auswählen]** aus.
 
      ![](assets/dam_insert_image_dce.png)
 
@@ -148,7 +148,7 @@ Gehen Sie wie folgt vor, um diese Integration in Adobe Campaign zu konfigurieren
 
 ## Zielgruppenfreigabe {#audience-sharing}
 
-Weitere Informationen zur Verwendung dieser Funktion finden Sie in der [&#x200B; zu Campaign v8 &#x200B;](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/audience/create-audiences/shared-audiences){target="_blank"}.
+Weitere Informationen zur Verwendung dieser Funktion finden Sie in der [&#x200B; zu Campaign v8 &#x200B;](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/audience/create-audiences/shared-audiences){target="_blank"}.
 
 Im Folgenden finden Sie die Besonderheiten für On-Premise- und Hybridbereitstellungen:
 

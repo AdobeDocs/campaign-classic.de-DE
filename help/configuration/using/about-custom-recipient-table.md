@@ -47,11 +47,11 @@ Adobe Campaign bietet eine integrierte Empfängertabelle, mit der vordefinierte 
 >
 >Im Zuge der Umstellung von Campaign v7 auf v8 wurde die Campaign Classic-Dokumentation optimiert und neu organisiert. Allgemeine Funktionen sind jetzt nur noch in der Dokumentation zu Campaign v8 verfügbar. Auf dieser Seite werden die Seiten aufgelistet, auf denen die Verwendung einer benutzerdefinierten Empfängertabelle beschrieben wird.
 >
->[![Bild](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/custom-recipient){target="_blank"}
+>[![Bild](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/developer/schemas-forms/custom-recipient){target="_blank"}
 
 ## Verwenden einer benutzerdefinierten Empfängertabelle in der Dokumentation zu Campaign v8 {#v8-documentation}
 
-* [Benutzerdefinierte Empfängertabelle verwenden](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/custom-recipient){target="_blank"} (Dokumentation zu Campaign v8): Grundsätze, Vorteile, Empfehlungen und Einschränkungen.
+* [Benutzerdefinierte Empfängertabelle verwenden](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/developer/schemas-forms/custom-recipient){target="_blank"} (Dokumentation zu Campaign v8): Grundsätze, Vorteile, Empfehlungen und Einschränkungen.
 * [Schemaeigenschaften](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/schema-characteristics){target="_blank"} (Dokumentation zu Campaign v8): Die für eine benutzerdefinierte Empfängertabelle erforderlichen Schemata.
 * [Zielgruppen-Mapping](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/target-mapping){target="_blank"} (Dokumentation zu Campaign v8): Erstellen Sie die mit der benutzerdefinierten Tabelle und dem Zielgruppen-Mapping verknüpften Schemata.
 * [Konfigurieren der Benutzeroberfläche](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/configuring-the-interface){target="_blank"} (Dokumentation zu Campaign v8): Konfigurieren der Konsole für die Arbeit mit der benutzerdefinierten Tabelle.
