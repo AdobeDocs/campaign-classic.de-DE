@@ -41,10 +41,10 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: fb39324f398389f3fc5709856f4aee31d460e8f0
+source-git-commit: c91e1492fa82d528f1f69892a1714787bb592e19
 workflow-type: tm+mt
-source-wordcount: '2222'
-ht-degree: 98%
+source-wordcount: '2232'
+ht-degree: 97%
 ---
 # Datenschutz bei E-Mails in der Mail-App von Apple
 
@@ -172,7 +172,7 @@ Dieses Beispiel zeigt eine benutzerdefinierte Implementierung in einem einzelnen
 >
 >Es wird dringend empfohlen, dieses Paket in einer Nicht-Produktionsumgebung zu testen und zu validieren.
 
-Laden Sie das [Beispielpaket](assets/PKG_Search_workflows_using_Opens_in_queries_V1.xml) und installieren Sie es. [Weitere Informationen](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/developer/packages#import-packages){target="_blank"} (Dokumentation zu Campaign v8).
+Laden Sie das [Beispielpaket](assets/PKG_Search_workflows_using_Opens_in_queries_V1.xml) und installieren Sie es. [Weitere Informationen](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/packages#import-packages){target="_blank"} (Dokumentation zu Campaign v8).
 
 Nachdem Sie das Paket installiert haben, können Sie über den Ordner auf den Workflow zugreifen, der die vordefinierten technischen Workflows in Ihrer Instanz enthält:
 
@@ -360,7 +360,7 @@ Es wird dringend empfohlen, diese Daten aus mehreren Gründen beizubehalten:
 
 * Diese Daten werden von Adobe Campaign für einen begrenzten Zeitraum aufbewahrt. Der Aufbewahrungszeitraum variiert je nach Konfiguration Ihrer Instanz.
 
-  Überprüfen Sie die Einrichtung Ihrer Instanz. [Weitere Informationen](../../platform/using/privacy-management.md#data-retention)
+  Überprüfen Sie die Einrichtung Ihrer Instanz. [Weitere Informationen](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/privacy/security#consent){target="_blank"}
 
 * Zusätzlich zu den letzten Änderungen bei Apple können Sie Tracking-Daten verwenden, um einen immensen Wert hinzuzufügen und so die Interaktion Ihrer Zielgruppe zu fördern.
 * Apple kann weitere Änderungen an seiner nativen Mail-App und seiner Funktion zum Schutz der Privatsphäre bei E-Mails vornehmen.
