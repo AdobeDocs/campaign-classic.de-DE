@@ -41,7 +41,7 @@ topic_v2:
 source-git-commit: 62ea0fc1f8ee3e06d1edb6b6f5fc412e6120a4fc
 workflow-type: tm+mt
 source-wordcount: '1259'
-ht-degree: 89%
+ht-degree: 99%
 ---
 # Verwalten von Abonnements{#managing-subscriptions}
 
@@ -66,7 +66,7 @@ Drei verschiedene Anmelde- bzw. Abmeldemodi stehen zur Auswahl:
 
 >[!NOTE]
 >
->Ein Beispiel für die Erstellung eines Abonnementformulars mit doppeltem Opt-in finden Sie in [diesem Abschnitt](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/content/web-forms/use-cases-web-forms#create-a-subscription--form-with-double-opt-in){target="_blank"} (Dokumentation zu Campaign v8).
+>Ein Beispiel zum Erstellen eines Abonnementformulars mit Double-Opt-in finden Sie in [diesem Abschnitt](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/content/web-forms/use-cases-web-forms#create-a-subscription--form-with-double-opt-in){target="_blank"} (Dokumentation zu Campaign v8).
 
 ## Informations-Services erstellen {#creating-an-information-service}
 
@@ -158,15 +158,15 @@ Sie haben verschiedene Möglichkeiten, um einen Empfänger für einen Dienst anz
 
   Weitere Informationen finden Sie in [diesem Abschnitt](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import){target="_blank"} (Dokumentation zu Campaign v8).
 
-* Empfänger melden sich persönlich über ein Webformular an.
+* Empfangende melden sich persönlich über ein Web-Formular an.
 
   Weitere Informationen finden Sie in [diesem Abschnitt](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/content/web-applications/about-web-applications){target="_blank"} (Dokumentation zu Campaign v8).
 
-* Empfänger unter Verwendung eines Workflows mit der Aktivität **[!UICONTROL Abonnements]** anmelden.
+* Empfangende unter Verwendung eines Workflows mit der Aktivität **[!UICONTROL Abonnements]** anmelden.
 
   ![](assets/s_ncs_user_subscribe_from_wf.png)
 
-  Workflows und ihre Verwendung werden in [&#x200B; Abschnitt (Dokumentation zu Campaign &#x200B;](https://experienceleague.adobe.com/de/docs/campaign/automation/workflows/introduction/about-workflows){target="_blank"}8) beschrieben.
+  Workflows und deren Verwendung sind in [diesem Abschnitt](https://experienceleague.adobe.com/de/docs/campaign/automation/workflows/introduction/about-workflows){target="_blank"} (Dokumentation zu Campaign v8) beschrieben.
 
 ### Empfänger von einem Service abmelden {#unsubscribing-a-recipient-from-a-service}
 
@@ -176,7 +176,7 @@ E-Mail-Sendungen müssen per Gesetz einen Abmelde-Link enthalten. Die Empfänger
 
 Der standardmäßige Abmelde-Link wird über die letzte Schaltfläche in der Symbolleiste des Inhaltseditors eingefügt, der im Versandassistenten bereitgestellt wird (siehe [Über die Personalisierung](about-personalization.md)). Wenn der Empfänger auf diesen Link klickt, wird das Profil in die Blockierungsliste aufgenommen (Opt-out); der Empfänger wird also von keiner Versandaktion mehr als Ziel ausgewählt.
 
-Die Empfangenden können sich allerdings von einem Dienst abmelden, ohne sich von allen Diensten abmelden zu müssen. Dazu können Sie ein Web-Formular verwenden (siehe [diesen Abschnitt) &#x200B;](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/content/web-forms/adding-fields-to-a-web-form#subscription-checkboxes){target="_blank"}Campaign v8-Dokumentation) oder einen personalisierten Abmelde-Link einfügen. Weiterführende Informationen dazu finden Sie in der [Dokumentation zu Campaign v8](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/personalize/personalization-blocks.html?lang=de){target="_blank"}.
+Die Empfangenden können sich allerdings von einem Dienst abmelden, ohne sich von allen Diensten abmelden zu müssen. Um dies zu ermöglichen, können Sie ein Web-Formular verwenden (siehe [diesen Abschnitt](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/content/web-forms/adding-fields-to-a-web-form#subscription-checkboxes){target="_blank"} in der Dokumentation zu Campaign v8) oder einen personalisierten Abmelde-Link einfügen. Weiterführende Informationen dazu finden Sie in der [Dokumentation zu Campaign v8](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/personalize/personalization-blocks.html?lang=de){target="_blank"}.
 
 Des Weiteren können Sie Empfangende manuell über ihr Profil abmelden. Klicken Sie hierfür auf den **[!UICONTROL Abonnements]**-Tab, markieren Sie die entsprechenden Informationsdienste und klicken Sie auf **[!UICONTROL Löschen]**.
 

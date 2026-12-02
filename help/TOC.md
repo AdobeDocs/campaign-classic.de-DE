@@ -11,7 +11,7 @@ nudge: false
 source-git-commit: c91e1492fa82d528f1f69892a1714787bb592e19
 workflow-type: tm+mt
 source-wordcount: '1217'
-ht-degree: 96%
+ht-degree: 99%
 ---
 
 # Adobe Campaign Classic v7 – Dokumentation {#using}
@@ -48,7 +48,7 @@ ht-degree: 96%
       + [Gruppen erstellen und verwalten](platform/using/access-management-groups.md)
   + CRM-Connectoren {#connectors}
     + [Erste Schritte mit CRM-Connectoren](platform/using/crm-connectors.md)
-+ Installieren und Konfigurieren {#installing-campaign-classic}
++ Installation und Konfiguration {#installing-campaign-classic}
   + Architektonische Grundsätze {#architecture-and-hosting-models}
     + [Allgemeine Architektur](installation/using/general-architecture.md)
     + Hosting-Modelle{#hosting-models-lp}
@@ -151,7 +151,7 @@ ht-degree: 96%
     + {hide-from-toc}[Migrieren einer Microsoft Windows-Plattform](migration/using/migrating-in-windows-for-adobe-campaign-7.md)
     + {hide-from-toc}[Migrieren einer Linux-Plattform](migration/using/migrating-in-linux-for-adobe-campaign-v7.md)
   + {hide-from-toc}[Rollback-Verfahren](migration/using/about-rollback.md)
-+ Bedienung und Überwachung {#monitoring-campaign-classic}
++ Betrieb und Überwachung {#monitoring-campaign-classic}
   + Einleitung {#introduction}
     + [Vorwort](production/using/foreword.md)
     + [Architektur und offene Ports](production/using/architecture-and-open-ports.md)
@@ -170,7 +170,7 @@ ht-degree: 96%
     + [Duplizieren von Umgebungen](production/using/duplicating-environments.md)
     + [Datenbankbereinigungs-Workflow](production/using/database-cleanup-workflow.md)
   + Aktualisieren von Adobe Campaign {#updating-adobe-campaign}
-    + [Über die Aktualisierung von Campaign](production/using/introduction.md)
+    + [Informationen zum Aktualisieren von Campaign](production/using/introduction.md)
     + [Ein Build-Upgrade durchführen](production/using/build-upgrade.md)
     + [Upgrade-Verfahren (On-Premise)](production/using/upgrading.md)
     + [Zu Unicode wechseln](production/using/switching-to-unicode.md)
@@ -206,7 +206,7 @@ ht-degree: 96%
       + [Stack Trace in Linux](production/using/stack-trace-in-linux.md)
       + [JSP-Verhalten](production/using/jsp-behavior.md)
       + [Speicherort der Tomcat-Version](production/using/locate-tomcat-version.md)
-+ Entwickeln und Erweitern {#configuring-campaign-classic}
++ Entwicklung und Erweiterung {#configuring-campaign-classic}
   + [Daten-Paket](platform/using/working-with-data-packages.md)
   + Datenmodell {#data-model}
     + [Beschreibung des Datenmodells](configuration/using/data-model-description.md)
