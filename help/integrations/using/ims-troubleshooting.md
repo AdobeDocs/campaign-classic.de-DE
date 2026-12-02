@@ -34,9 +34,9 @@ topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
 source-git-commit: 368b67eeb68b0944be5db674fd6a18914dea86ad
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '500'
-ht-degree: 86%
+ht-degree: 100%
 ---
 # Fehlerbehebung bei IMS{#ims-troubleshooting}
 
@@ -45,7 +45,7 @@ Mithilfe folgender Tipps können **On-Premise** und **Hybrid**-Kundinnen und -Ku
 
 >[!NOTE]
 >
->Im Zuge der Umstellung von Campaign v7 auf v8 wurde die Campaign Classic-Dokumentation optimiert und neu organisiert. Allgemeine Funktionen sind jetzt nur noch in der Dokumentation zu Campaign v8 verfügbar. Weitere Informationen zum Anmelden bei Adobe ID und zur Fehlerbehebung bei Anmeldeproblemen finden Sie in der [&#x200B; zu Campaign v8](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/new/connect){target=_blank}.
+>Im Zuge der Umstellung von Campaign v7 auf v8 wurde die Campaign Classic-Dokumentation optimiert und neu organisiert. Allgemeine Funktionen sind jetzt nur noch in der Dokumentation zu Campaign v8 verfügbar. Weitere Informationen zur Anmeldung mit Ihrer Adobe ID und zur Behebung von Anmeldeproblemen finden Sie in der [Dokumentation zu Campaign v8](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/new/connect){target=_blank}.
 >
 >[![Bild](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/new/connect){target="_blank"}
 
@@ -64,7 +64,7 @@ Wenn das externe Konto das Feld **Produktkontext** aufweist, überprüfen Sie, o
 
 Stellen Sie sicher, dass Ihr Produktkontext für Campaign und [!DNL Adobe CX Enterprise] identisch ist.
 
-Wenn beispielsweise der **Produktkontext** nicht angezeigt wird, sollte der Standardproduktkontext sowohl in Campaign als auch in [!DNL CX Enterprise] **dma_campaign** lauten. Wenn das Feld **Produktkontext** angezeigt wird, sollte der Standardproduktkontext sowohl in **dma_campaign_classic** in Campaign als auch in [!DNL CX Enterprise] lauten.
+Wenn beispielsweise der **Produktkontext** nicht angezeigt wird, sollte der Produktkontext sowohl in Campaign als auch in [!DNL CX Enterprise] standardmäßig **dma_campaign** lauten. Wenn das Feld **Produktkontext** angezeigt wird, sollte der Produktkontext sowohl in Campaign als auch in [!DNL CX Enterprise] standardmäßig **dma_campaign_classic** lauten.
 
 **[!UICONTROL IMS-Server-URL]**
 

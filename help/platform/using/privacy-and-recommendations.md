@@ -62,13 +62,13 @@ Lesen Sie auch die [Checkliste zu Sicherheit und Datenschutz](../../installation
 Die folgenden Themen zum Datenschutz sind in Campaign v7 und v8 häufig. Sie sind in der Dokumentation zu Campaign v8 dokumentiert:
 
 * [Datenschutzverwaltung](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/privacy/security#privacy-management){target="_blank"}: Vorschriften (DSGVO, CCPA, PDPA, LGPD, CASL, VCDPA und CPA), Recht auf Zugriff und Recht auf Vergessenwerden, Einverständnisverwaltung, Datenspeicherung und Rechteverwaltung.
-* [Personenbezogene Daten und &#x200B;](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/privacy/security#personal-data){target="_blank"}: die Rollen des Datenverantwortlichen, des Datenverarbeiters und der betroffenen Person.
-* [Opt-out aus dem Verkauf personenbezogener Daten (CCPA)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/privacy/privacy-ccpa){target="_blank"}: Speichern und verfolgen Sie das Opt-out aus dem Verkauf personenbezogener Daten.
+* [Personenbezogene Daten und Rollen](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/privacy/security#personal-data){target="_blank"}: Datenverantwortlicher, Auftragsverarbeiter und betroffene Person.
+* [Opt-out aus dem Verkauf personenbezogener Daten (CCPA)](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/privacy/privacy-ccpa){target="_blank"}: Speichern und verfolgen Sie die Opt-out-Option für den Verkauf personenbezogener Daten.
 * [Tracking-Funktionen](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/privacy/security#tracking-capabilities){target="_blank"}: Cookies, Nachrichten-Tracking und Web-Tracking.
 
 ## Datenschutz in Campaign v7 {#v7-documentation}
 
 Die folgenden Seiten sind spezifisch für Campaign Classic v7:
 
-* [Datenschutzanfragen erstellen und verwalten](privacy-requests-ui.md): Erstellen Sie Zugriffs- und Löschanfragen und sehen Sie, wie Adobe Campaign sie verarbeitet.
-* [Automatischer Prozess für Datenschutzanfragen](privacy-requests-api.md): Richten Sie einen automatischen Prozess für Datenschutzanfragen mit der -API ein.
+* [Datenschutzanfragen erstellen und verwalten](privacy-requests-ui.md): Erstellen Sie Zugriffs- und Löschanfragen und sehen Sie sich an, wie Adobe Campaign diese verarbeitet.
+* [Automatischer Prozess für Datenschutzanfragen](privacy-requests-api.md): Richten Sie einen automatischen Prozess für Datenschutzanfragen mit der API ein.

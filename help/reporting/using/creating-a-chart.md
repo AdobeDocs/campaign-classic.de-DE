@@ -29,9 +29,9 @@ topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
 source-git-commit: 00c9aab788ae3d4fb600d08b9ab9604e3a14d7af
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '578'
-ht-degree: 94%
+ht-degree: 100%
 ---
 # Erstellen eines Diagramms{#creating-a-chart}
 
@@ -143,7 +143,7 @@ Diese Art von Grafik zeigt die Konversionsrate der gemessenen Elemente.
 
 Sie können eine Aktion definieren, wenn der Benutzer auf das Diagramm klickt. Öffnen Sie das Fenster **[!UICONTROL Interaktionsereignisse]** und wählen Sie die Aktion aus, die Sie ausführen möchten.
 
-Mögliche Interaktionstypen und ihre Konfigurationen werden in ([&#x200B; Abschnitt) beschrieben](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/content/web-forms/static-elements-in-a-web-form#inserting-html-content){target="_blank"} (Dokumentation zu Campaign v8).
+Mögliche Interaktionstypen und ihre Konfigurationen werden in [diesem Abschnitt](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/content/web-forms/static-elements-in-a-web-form#inserting-html-content){target="_blank"} (Dokumentation zu Campaign v8) ausführlich beschrieben.
 
 ![](assets/s_ncs_advuser_report_wizard_017.png)
 

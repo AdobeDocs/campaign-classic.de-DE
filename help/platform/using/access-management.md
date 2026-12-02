@@ -34,9 +34,9 @@ topic_v2:
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
 source-git-commit: 0fdce84d7da1ff42a406ace8f1a180f6a426646a
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '282'
-ht-degree: 57%
+ht-degree: 100%
 ---
 # Erste Schritte mit Berechtigungen{#access-management}
 
@@ -59,14 +59,14 @@ Mit Adobe Campaign können Sie die den verschiedenen Benutzerinnen und Benutzern
 
 >[!CAUTION]
 >
->Ab Campaign Classic v7.3.1 sollten alle Benutzenden das [Adobe-Identitäts-Management-System (IMS)](https://helpx.adobe.com/de/enterprise/using/identity.html){target="_blank"} verwenden, um eine Verbindung mit Campaign herzustellen.
+>Ab Campaign Classic v7.3.1 sollten alle Benutzenden das [Identitäts-Management-System (IMS) von Adobe](https://helpx.adobe.com/de/enterprise/using/identity.html){target="_blank"} verwenden, um eine Verbindung mit Campaign herzustellen.
 >
->Die native Authentifizierung mit Anmeldung/Kennwort ist in Campaign v7 weiterhin verfügbar. Um jedoch die Sicherheit und den Authentifizierungsprozess zu verbessern, empfiehlt Adobe Campaign dringend, alle vorhandenen Operatoren von der nativen Authentifizierung zu Adobe IMS zu migrieren. Hinweis: In Campaign v8 ist die Verbindung mit nativer Authentifizierung nicht zulässig.
+>Die native Authentifizierung mit Login/Passwort ist in Campaign v7 weiterhin verfügbar. Zur Erhöhung der Sicherheit und zur Stärkung des Authentifizierungsprozesses empfiehlt Adobe Campaign jedoch dringend, alle vorhandenen Benutzenden von der nativen Authentifizierung zu Adobe IMS zu migrieren. Hinweis: In Campaign v8 ist die Verbindung mit nativer Authentifizierung nicht zulässig.
 
-* Informationen zum Migrieren Ihrer Benutzer finden Sie unter [Migrieren von Benutzern zu IMS](../../technotes/using/migrate-users-to-ims.md).
-* Informationen zum Migrieren des Authentifizierungsmodus für Endbenutzer finden Sie unter [Authentifizierungsmodus für Endbenutzer migrieren](../../technotes/using/ac-ims.md).
+* Informationen zum Migrieren Ihrer Benutzenden finden Sie unter [Migrieren von Benutzenden zu IMS](../../technotes/using/migrate-users-to-ims.md).
+* Informationen zum Migrieren des Authentifizierungsmodus von Endbenutzenden finden Sie unter [Migrieren des Authentifizierungsmodus von Endbenutzenden](../../technotes/using/ac-ims.md).
 
-Nach dieser Migration werden die Berechtigungen mit Adobe IMS verwaltet. Wie Sie sie einrichten, erfahren Sie in der [&#x200B; zu Campaign v8](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/permissions/gs-permissions){target="_blank"}.
+Nach dieser Migration werden Berechtigungen über Adobe IMS verwaltet. Informationen zum Einrichten dieser Berechtigungen finden Sie in der [Dokumentation zu Campaign v8](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/permissions/gs-permissions){target="_blank"}.
 
 
 <!--

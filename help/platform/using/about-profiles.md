@@ -83,7 +83,7 @@ Weitere Informationen zum Bearbeiten, Verwalten und Hinzufügen von Profilen fin
 Weitere Informationen zum Importieren und Exportieren von Profilen und Daten finden Sie in der **Dokumentation zu Campaign v8**.
 
 * [Importieren von Profilen](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/audience/add-profiles/import-profiles){target=_blank}: Profile können mithilfe von Workflows importiert werden.
-* [Importieren und Exportieren von Daten](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import){target=_blank}: Erfahren Sie, wie Sie Daten und Profile mithilfe von generischen Importen und Exporten importieren oder exportieren.
+* [Importieren und Exportieren von Daten](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/data/import-export/import){target=_blank}: Erfahren Sie, wie Sie Daten und Profile mithilfe von generischen Importen und Exporten importieren oder exportieren.
 
 >[!ENDTABS]
 
@@ -110,7 +110,7 @@ The main methods for creating recipient profiles are as follows:
 
 >[!NOTE]
 >
->To find out how files and web forms are imported, refer to [Generic imports and exports](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import){target="_blank"} (Campaign v8 documentation).
+>To find out how files and web forms are imported, refer to [Generic imports and exports](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/data/import-export/import){target="_blank"} (Campaign v8 documentation).
 
 ## Profiles and targets {#profiles-and-targets}
 
@@ -123,7 +123,7 @@ It also gives you access to:
 * lists - [Learn more](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/audience/create-audiences/create-audiences){target="_blank"} (Campaign v8 documentation)
 * subscription services - [Learn more](../../delivery/using/managing-subscriptions.md)
 * web applications - [Learn more](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/content/web-applications/about-web-applications){target="_blank"} (Campaign v8 documentation)
-* imports and exports (jobs) - [Learn more](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import){target="_blank"} (Campaign v8 documentation)
+* imports and exports (jobs) - [Learn more](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/data/import-export/import){target="_blank"} (Campaign v8 documentation)
 * targeting workflows - [Learn more](https://experienceleague.adobe.com/de/docs/campaign/automation/workflows/introduction/build-a-workflow){target="_blank"} (Campaign v8 documentation)
 
 The recipients page lets you perform frequent operations on profiles: edits, updates, adds, deletions, sorts.

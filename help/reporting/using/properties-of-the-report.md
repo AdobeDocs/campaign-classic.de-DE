@@ -31,9 +31,9 @@ topic_v2:
   - id: cc72dcf1-72e1-48cc-b434-e7c27d62d67c
     internal-label: Accessibility
 source-git-commit: 00c9aab788ae3d4fb600d08b9ab9604e3a14d7af
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '470'
-ht-degree: 93%
+ht-degree: 100%
 ---
 # Berichteigenschaften{#properties-of-the-report}
 
@@ -86,7 +86,7 @@ Die Bearbeitungssprache ist die Sprache, in der Sie schreiben. Beim Hinzufügen 
 
 >[!NOTE]
 >
->Weitere Informationen zur Lokalisierung von Web-Seiten in Campaign finden Sie [diesem Abschnitt](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/content/web-forms/translating-a-web-form){target="_blank"} (Dokumentation zu Campaign v8).
+>Weitere Informationen zur Lokalisierung von Web-Seiten in Campaign finden Sie in [diesem Abschnitt](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/content/web-forms/translating-a-web-form){target="_blank"} (Dokumentation zu Campaign v8).
 
 ## Personalisieren des HTML-Renderings {#personalizing-html-rendering}
 

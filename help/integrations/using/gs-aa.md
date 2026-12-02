@@ -36,9 +36,9 @@ topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
 source-git-commit: 1b8805ac952da110858c88fc2c252aece69ad2bf
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '209'
-ht-degree: 91%
+ht-degree: 100%
 ---
 # Arbeiten mit Adobe Campaign und Adobe Analytics {#adobe-analytics-connector-gs}
 
@@ -55,7 +55,7 @@ Bevor Sie damit beginnen, mit dem Adobe Analytics-Connector von Adobe Campaign z
 * Das Add-on „Web Analytics-Connector“ muss über das dedizierte Paket in Ihrer Umgebung installiert werden.
 
   * Bei Hybrid- und On-Premise-Implementierungen müssen Sie die auf [dieser Seite](adobe-analytics-provisioning.md) beschriebenen Bereitstellungsschritte ausführen.
-  * Als Hoster oder Managed Cloud Services-Anwender können Sie Adobe kontaktieren , wenn Sie Campaign mit [!DNL Adobe CX Enterprise]-Services und -Lösungen verbinden möchten.
+  * Für die Nutzung als Hoster oder im Rahmen von Managed Cloud Services wenden Sie sich bitte an Adobe, um Campaign mit [!DNL Adobe CX Enterprise]-Diensten und -Lösungen zu verbinden.
 
 
 ## Konfiguration und Verwendung {#adobe-analytics-connector-usage}
