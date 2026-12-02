@@ -8,10 +8,10 @@ user-guide-description: Produktdokumentation für Adobe Campaign Classic v7.
 sub-product: adobe campaign classic
 type: Documentation
 nudge: false
-source-git-commit: 368b67eeb68b0944be5db674fd6a18914dea86ad
+source-git-commit: c91e1492fa82d528f1f69892a1714787bb592e19
 workflow-type: tm+mt
-source-wordcount: '1350'
-ht-degree: 97%
+source-wordcount: '1217'
+ht-degree: 96%
 ---
 
 # Adobe Campaign Classic v7 – Dokumentation {#using}
@@ -34,24 +34,13 @@ ht-degree: 97%
     + [Build-Upgrade](platform/using/faq-build-upgrade.md)
   + Datenschutz {#privacy}
     + [Datenschutz und Einverständniserklärung](platform/using/privacy-and-recommendations.md)
-    + [Datenschutzverwaltung](platform/using/privacy-management.md)
     + Datenschutzanfragen {#privacy-requests}
       + [Erstellen und Verwalten von Datenschutzanfragen](platform/using/privacy-requests-ui.md)
       + [Automatischer Prozess für Datenschutzanfragen](platform/using/privacy-requests-api.md)
-    + [Opt-out aus dem Verkauf von personenbezogenen Daten](platform/using/privacy-requests-ccpa.md)
   + Profil-Management {#profile-management}
     + [Über Profile](platform/using/about-profiles.md)
     + [Aktualisieren von Daten](platform/using/updating-data.md)
-  + Importieren und Exportieren von Daten {#importing-and-exporting-data}
-    + Erstellen allgemeiner Importe und Exporte {#generic-imports-exports}
-      + [Überwachen der Ausführung von Aufträgen](platform/using/monitoring-jobs-execution.md)
-      + [Allgemeine Beispiele für den Import](platform/using/import-operations-samples.md)
-    + Verwalten von Datenverschlüsselung und -komprimierung {#managing-data-encryption-compression}
-      + [Entpacken oder Entschlüsseln von Dateien vor der Verarbeitung](platform/using/unzip-decrypt.md)
-      + [Komprimieren oder Verschlüsseln von Dateien vor der Verarbeitung](platform/using/zip-encrypt.md)
-    + Best Practices und Fehlerbehebung {#best-practices}
-      + [Best Practices beim Import und Export](platform/using/import-export-best-practices.md)
-      + [Best Practices für die Nutzung von SFTP-Servern und die Fehlerbehebung](platform/using/sftp-server-usage.md)
+  + [Importieren und Exportieren von Daten](platform/using/import-and-export-data.md)
   + Berechtigungen {#permissions}
     + [Erste Schritte mit Berechtigungen](platform/using/access-management.md)
     + Native Authentifizierung (veraltet) {#native}
@@ -269,14 +258,6 @@ ht-degree: 97%
     + [Explorer-Hierarchie bearbeiten](configuration/using/edition.md)
   + Verwenden einer benutzerdefinierten Empfängertabelle {#use-a-custom-recipient-table}
     + [Über die benutzerdefinierte Empfängertabelle](configuration/using/about-custom-recipient-table.md)
-    + [Schemamerkmale](configuration/using/schema-characteristics.md)
-    + [Zielgruppen-Mapping](configuration/using/target-mapping.md)
-    + [Konfigurieren der Benutzeroberfläche](configuration/using/configuring-the-interface.md)
-    + [Testadressen](configuration/using/seed-addresses.md)
-    + [Filter erstellen](configuration/using/creating-filters.md)
-    + [Erstellen einer Profilliste mit einem Workflow](configuration/using/creating-a-profile-list-with-a-workflow.md)
-    + [Workflows verwalten](configuration/using/managing-workflows.md)
-    + [Verwalten von Berichten](configuration/using/managing-reports.md)
   + Einrichten von Webtracking {#setting-up-web-tracking}
     + [Über Webtracking](configuration/using/about-web-tracking.md)
     + [Webtracking-Modus](configuration/using/web-tracking-mode.md)
@@ -391,12 +372,6 @@ ht-degree: 97%
 + Integration mit [!DNL Adobe CX Enterprise] {#integrating-with-adobe-experience-cloud}
   + [Erste Schritte mit Campaign-Integrationen](integrations/using/about-campaign-integrations.md)
   + [Erstellen eines technischen Adobe-Kontos](integrations/using/oauth-technical-account.md)
-  + Adobe Experience Cloud-Trigger {#experience-triggers}
-    + [Arbeiten mit  [!DNL Experience Cloud Triggers]](integrations/using/about-triggers.md)
-    + [Konfigurieren einer Pipeline](integrations/using/configuring-pipeline.md)
-    + [Ereignisse für benutzerdefinierte Implementierungen konfigurieren](integrations/using/events.md)
-    + [Pipeline-Überwachung](integrations/using/pipeline-monitoring.md)
-    + [Fehlerbehebung bei Pipelines](integrations/using/pipeline-troubleshooting.md)
   + Adobe Experience Platform-Quellen und -Ziele {#aep-sources-destinations}
     + [Arbeiten mit Quellen und Zielen](integrations/using/get-started-sources-destinations.md)
     + [Adobe Experience Platform-Zielgruppen in Campaign aufnehmen](integrations/using/ingest-aep-data.md)
@@ -404,20 +379,7 @@ ht-degree: 97%
   + Adobe Analytics-Connector{#analytics-connector}
     + [Erste Schritte mit dem Adobe Analytics Connector](integrations/using/gs-aa.md)
     + [Bereitstellung des Adobe Analytics Connectors](integrations/using/adobe-analytics-provisioning.md)
-  + Zielgruppenfreigabe {#audience-sharing}
-    + [Zielgruppen freigeben für [!DNL Adobe CX Enterprise]](integrations/using/sharing-audiences-with-adobe-experience-cloud.md)
-    + [Anfrage an Adobe übermitteln](integrations/using/submitting-request-to-adobe.md)
-    + [Integration mit freigegebenen Zielgruppen konfigurieren in [!DNL Adobe Campaign]](integrations/using/configuring-shared-audiences-integration-in-adobe-campaign.md)
-    + {hide-from-toc}[Fehlerbehebung](integrations/using/integrations-troubleshooting.md)
-    + [Importieren und Exportieren von Zielgruppen](integrations/using/importing-and-exporting-audiences.md)
-  + Asset-Freigabe {#asset-sharing}
-    + [Freigeben von Assets für [!DNL Adobe CX Enterprise]](integrations/using/sharing-assets-with-adobe-experience-cloud.md)
-    + [Konfiguration des Zugriffs auf  [!DNL Assets]](integrations/using/configuring-access-to-assets.md)
-    + [Ein gemeinsam genutztes Asset einfügen](integrations/using/inserting-a-shared-asset.md)
-  + Adobe Experience Manager {#adobe-experience-manager}
-    + [Integration konfigurieren](integrations/using/configuring-the-integration.md)
-  + Adobe Target {#adobe-target}
-    + [Integration konfigurieren mit [!DNL Adobe Target]](integrations/using/configuring-the-integration-with-adobe-target.md)
+  + [Weitere Besonderheiten der v7-Integration](integrations/using/other-v7-specificities.md)
 + Integrieren mit Social Media {#integrating-with-social-media}
   + [Über Social-Media-Marketing](social/using/about-social-marketing.md)
 + Technotes {#technotes}

@@ -26,10 +26,10 @@ topic_v2:
     internal-label: Optimization
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 368b67eeb68b0944be5db674fd6a18914dea86ad
+source-git-commit: 503b0c03759c7ca69626252699555a1c7724c324
 workflow-type: tm+mt
-source-wordcount: '1488'
-ht-degree: 18%
+source-wordcount: '1503'
+ht-degree: 17%
 ---
 # Installieren von integrierten Campaign Classic-Packages{#installing-campaign-standard-packages}
 
@@ -223,7 +223,7 @@ In der folgenden Tabelle sind alle nativen Campaign-Packages aufgeführt.
   </tr> 
   <tr> 
    <td> Integration mit freigegebenen Adobe Experience Cloud-Zielgruppen<br /> </td> 
-   <td> Ermöglicht den Austausch und die Freigabe von Audiences/Segmenten mit Adobe CX Enterprise-Lösungen und -Programmen. IMS erforderlich. <a href="../../integrations/using/sharing-audiences-with-adobe-experience-cloud.md">Weitere Informationen</a> <br /> </td> 
+   <td> Ermöglicht den Austausch und die Freigabe von Audiences/Segmenten mit Adobe CX Enterprise-Lösungen und -Programmen. IMS erforderlich. <a href="https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/audience/create-audiences/shared-audiences" target="_blank">Weitere Informationen</a> (Dokumentation zu Campaign v8) <br /> </td> 
    <td> Marketing<br /> </td> 
   </tr> 
   <tr> 

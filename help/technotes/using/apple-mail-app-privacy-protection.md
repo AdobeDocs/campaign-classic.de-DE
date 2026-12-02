@@ -41,10 +41,10 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 59d78c785d8984861fd537c2f64f82a7d2d77fbf
-workflow-type: ht
-source-wordcount: '2191'
-ht-degree: 100%
+source-git-commit: c91e1492fa82d528f1f69892a1714787bb592e19
+workflow-type: tm+mt
+source-wordcount: '2232'
+ht-degree: 97%
 ---
 # Datenschutz bei E-Mails in der Mail-App von Apple
 
@@ -172,7 +172,7 @@ Dieses Beispiel zeigt eine benutzerdefinierte Implementierung in einem einzelnen
 >
 >Es wird dringend empfohlen, dieses Paket in einer Nicht-Produktionsumgebung zu testen und zu validieren.
 
-Laden Sie das [Beispielpaket](assets/PKG_Search_workflows_using_Opens_in_queries_V1.xml) und installieren Sie es. [Weitere Informationen](../../platform/using/working-with-data-packages.md#importing-packages).
+Laden Sie das [Beispielpaket](assets/PKG_Search_workflows_using_Opens_in_queries_V1.xml) und installieren Sie es. [Weitere Informationen](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/developer/packages#import-packages){target="_blank"} (Dokumentation zu Campaign v8).
 
 Nachdem Sie das Paket installiert haben, können Sie über den Ordner auf den Workflow zugreifen, der die vordefinierten technischen Workflows in Ihrer Instanz enthält:
 
@@ -360,7 +360,7 @@ Es wird dringend empfohlen, diese Daten aus mehreren Gründen beizubehalten:
 
 * Diese Daten werden von Adobe Campaign für einen begrenzten Zeitraum aufbewahrt. Der Aufbewahrungszeitraum variiert je nach Konfiguration Ihrer Instanz.
 
-  Überprüfen Sie die Einrichtung Ihrer Instanz. [Weitere Informationen](../../platform/using/privacy-management.md#data-retention)
+  Überprüfen Sie die Einrichtung Ihrer Instanz. [Weitere Informationen](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/privacy/security#consent){target="_blank"}
 
 * Zusätzlich zu den letzten Änderungen bei Apple können Sie Tracking-Daten verwenden, um einen immensen Wert hinzuzufügen und so die Interaktion Ihrer Zielgruppe zu fördern.
 * Apple kann weitere Änderungen an seiner nativen Mail-App und seiner Funktion zum Schutz der Privatsphäre bei E-Mails vornehmen.
@@ -369,11 +369,11 @@ Aus all diesen Gründen empfehlen wir dringend, diese Daten so bald wie möglich
 
 #### Wie kann ich Tracking-Daten beibehalten?
 
-Um Tracking-Daten beizubehalten, müssen Sie sie aus Adobe Campaign in Ihr Informationssystem exportieren. [Weitere Informationen](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/data/import){target="_blank"} (Dokumentation zu Campaign v8).
+Um Tracking-Daten beizubehalten, müssen Sie sie aus Adobe Campaign in Ihr Informationssystem exportieren. [Weitere Informationen](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import){target="_blank"} (Dokumentation zu Campaign v8).
 
 >[!IMPORTANT]
 >
->Im folgenden Beispiel wird das vordefinierte Schema `nms:Recipient` verwendet, das das standardmäßige Profilschema ist. Wenn Sie zusätzliche benutzerdefinierte Zielgruppen-Mappings verwenden, die an benutzerdefinierte Profile angehängt sind, empfehlen wir, diese Exportstrategie auf alle benutzerdefinierten Protokolltabellen zu erweitern. [Weitere Informationen](../../configuration/using/target-mapping.md)
+>Im folgenden Beispiel wird das vordefinierte Schema `nms:Recipient` verwendet, das das standardmäßige Profilschema ist. Wenn Sie zusätzliche benutzerdefinierte Zielgruppen-Mappings verwenden, die an benutzerdefinierte Profile angehängt sind, empfehlen wir, diese Exportstrategie auf alle benutzerdefinierten Protokolltabellen zu erweitern. [Weitere Informationen](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/target-mapping){target="_blank"} (Dokumentation zu Campaign v8).
 
 ##### Funktionsprinzip
 

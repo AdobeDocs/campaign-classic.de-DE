@@ -27,10 +27,10 @@ topic_v2:
     internal-label: Implementation
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a43e591a565a18d79f583d975e3e812c5435b0c0
+source-git-commit: b465480b35e0fa38bee7a1760a05f984b46e9366
 workflow-type: tm+mt
-source-wordcount: '1328'
-ht-degree: 5%
+source-wordcount: '1342'
+ht-degree: 4%
 ---
 # Duplizieren von Umgebungen{#duplicating-environments}
 
@@ -121,7 +121,7 @@ Führen Sie dazu einen Package-Export für die folgenden beiden Elemente durch:
 >
 >In einem Package-Export sind 1.000 Zeilen zu exportieren. Wenn die Anzahl der Optionen oder externen Konten mehr als 1000 beträgt, müssen Sie mehrere Exporte durchführen.
 > 
->Weiterführende Informationen hierzu finden Sie in [diesem Abschnitt](../../platform/using/working-with-data-packages.md#exporting-packages).
+>Weitere Informationen finden Sie in [diesem Abschnitt](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/developer/packages#export-packages){target="_blank"} (Dokumentation zu Campaign v8).
 
 >[!NOTE]
 >
