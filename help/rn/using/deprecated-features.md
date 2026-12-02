@@ -143,7 +143,7 @@ In diesem Abschnitt werden Funktionen und Leistungsmerkmale aufgelistet, die aus
   </tr>
   <tr>
   <td>Demdex-Domain<br></td>
-  <td><p> Ab der Version Campaign 21.1.3 ist die demdex-Domain, die für den Import und Export von Zielgruppen in Adobe CX Enterprise verwendet wurde, nicht mehr verfügbar. <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/audience/create-audiences/configuring-shared-audiences-integration-in-adobe-campaign" target="_blank">Mehr erfahren</a> (Dokumentation zu Campaign v8)</p> 
+  <td><p> Ab der Version Campaign 21.1.3 ist die demdex-Domain, die für den Import und Export von Zielgruppen in Adobe CX Enterprise verwendet wurde, nicht mehr verfügbar. <a href="https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/audience/create-audiences/configuring-shared-audiences-integration-in-adobe-campaign" target="_blank">Mehr erfahren</a> (Dokumentation zu Campaign v8)</p> 
   </td>
   </tr>
    <tr> 

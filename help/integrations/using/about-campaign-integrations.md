@@ -104,15 +104,15 @@ Diese Integrationen sind in Campaign v7 und v8 gleich. Sie sind nur in der Dokum
   </tr> 
   <tr> 
    <td> <strong>Adobe Audience Manager</strong><br /> </td> 
-   <td> Konfigurieren Sie diese Integration, um Zielgruppen zwischen den von Ihnen verwendeten CX Enterprise-Lösungen und -Anwendungen zu teilen.<br /> <p>Erhalten Sie <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/audience/create-audiences/shared-audiences" target="_blank">weitere Informationen</a> zur Integration von Adobe Campaign mit Adobe Audience Manager. Siehe auch <a href="other-v7-specificities.md#audience-sharing">Besonderheiten für On-Premise und Hybrid</a>.</p><br /> </td> 
+   <td> Konfigurieren Sie diese Integration, um Zielgruppen zwischen den von Ihnen verwendeten CX Enterprise-Lösungen und -Anwendungen zu teilen.<br /> <p>Erhalten Sie <a href="https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/audience/create-audiences/shared-audiences" target="_blank">weitere Informationen</a> zur Integration von Adobe Campaign mit Adobe Audience Manager. Siehe auch <a href="other-v7-specificities.md#audience-sharing">Besonderheiten für On-Premise und Hybrid</a>.</p><br /> </td> 
   </tr> 
   <tr> 
    <td> <strong>Assets</strong><br /> </td> 
-   <td> Konfigurieren Sie diese Integration, um Assets aus Ihrer CX Enterprise-Bibliothek in E-Mails und Landingpages einzufügen, die in Adobe Campaign erstellt wurden.<br /> <p><a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/configuring-access-to-assets" target="_blank">Weitere Informationen</a> zur Integration von Adobe Campaign mit Assets. Siehe auch <a href="other-v7-specificities.md#assets">Besonderheiten für On-Premise und Hybrid</a>.</p><br /> </td> 
+   <td> Konfigurieren Sie diese Integration, um Assets aus Ihrer CX Enterprise-Bibliothek in E-Mails und Landingpages einzufügen, die in Adobe Campaign erstellt wurden.<br /> <p><a href="https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/connect/configuring-access-to-assets" target="_blank">Weitere Informationen</a> zur Integration von Adobe Campaign mit Assets. Siehe auch <a href="other-v7-specificities.md#assets">Besonderheiten für On-Premise und Hybrid</a>.</p><br /> </td> 
   </tr> 
   <tr> 
    <td> <strong>AEM Assets</strong><br /> </td> 
-   <td> Konfigurieren Sie diese Integration, um Assets aus Ihrer <strong>AEM Assets</strong>-Bibliothek in E-Mails und Landingpages einzufügen, die in Adobe Campaign erstellt wurden.<br /> <p><a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/configuring-access-to-assets" target="_blank">Informationen</a> zur Integration von Adobe Campaign mit AEM Assets. Siehe auch <a href="other-v7-specificities.md#assets">Besonderheiten für On-Premise und Hybrid</a>.</p><br /> </td> 
+   <td> Konfigurieren Sie diese Integration, um Assets aus Ihrer <strong>AEM Assets</strong>-Bibliothek in E-Mails und Landingpages einzufügen, die in Adobe Campaign erstellt wurden.<br /> <p><a href="https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/connect/configuring-access-to-assets" target="_blank">Informationen</a> zur Integration von Adobe Campaign mit AEM Assets. Siehe auch <a href="other-v7-specificities.md#assets">Besonderheiten für On-Premise und Hybrid</a>.</p><br /> </td> 
   </tr> 
   <tr> 
    <td> <strong>Experience Cloud Triggers</strong><br /> </td> 
