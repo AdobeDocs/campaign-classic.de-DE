@@ -29,7 +29,7 @@ topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
 source-git-commit: 0fdce84d7da1ff42a406ace8f1a180f6a426646a
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '323'
 ht-degree: 100%
 ---
@@ -61,4 +61,4 @@ Der Zugriff auf Berichte erfolgt über die Startseite der Client-Konsole, das Da
 >
 >[![Bild](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/analytics/reports/ac-reports/built-in-reports){target="_blank"}
 
-Andere Möglichkeiten zur Bearbeitung eines Berichts werden auf dieser [Seite](../../reporting/using/actions-on-reports.md) beschrieben.
+Andere Möglichkeiten zur Bearbeitung eines Berichts werden auf [dieser Seite](../../reporting/using/actions-on-reports.md) beschrieben.

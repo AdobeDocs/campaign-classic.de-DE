@@ -35,9 +35,9 @@ topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
 source-git-commit: 9753491edbeba9df2c0a9dcf53b3bd5ea87c32ca
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '1347'
-ht-degree: 96%
+ht-degree: 100%
 ---
 # Konfiguration von Instanzen {#creating-a-shared-connection}
 
@@ -49,7 +49,7 @@ Zur Nutzung der Transaktionsnachrichten-Funktionen müssen Sie die Kontroll- und
 
 >[!IMPORTANT]
 >
->Erweiterungen von Schemata, die von [technischen Workflows von Message Center](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/config/settings/transactional-msg-settings#technical-workflows){target="_blank"} (Dokumentation zu Campaign v8) auf Kontroll- oder Ausführungsinstanzen verwendet werden, müssen auf den anderen vom Transaktionsnachrichten-Modul verwendeten Instanzen dupliziert werden.
+>Schema-Erweiterungen, die sich auf die von den [technischen Message-Center-Workflows](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/config/settings/transactional-msg-settings#technical-workflows){target="_blank"} (Dokumentation zu Campaign v8) verwendeten Ressourcen auf Steuerungs- oder Ausführungsinstanzen auswirken, müssen auf den anderen vom Modul für Transaktionsnachrichten verwendeten Instanzen dupliziert werden.
 
 Außerdem müssen Sie die Ausführungsinstanz(en) angeben und mit der/den Kontrollinstanz(en) verbinden.
 

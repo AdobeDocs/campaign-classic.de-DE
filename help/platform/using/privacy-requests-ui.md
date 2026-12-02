@@ -41,9 +41,9 @@ topic_v2:
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
 source-git-commit: 0fdce84d7da1ff42a406ace8f1a180f6a426646a
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '776'
-ht-degree: 94%
+ht-degree: 100%
 ---
 # Erstellen und Verwalten von Datenschutzanfragen {#privacy-request-ui}
 
@@ -51,7 +51,7 @@ In diesem Abschnitt wird beschrieben, wie Sie Zugriffs- und Löschanfragen erste
 
 >[!NOTE]
 >
->Im Zuge der Umstellung von Campaign v7 auf v8 wurde die Campaign Classic-Dokumentation optimiert und neu organisiert. Allgemeine Funktionen sind jetzt nur noch in der Dokumentation zu Campaign v8 verfügbar. Weitere Informationen zu den bei der Verarbeitung von Datenschutzanfragen durchsuchten Tabellen finden Sie in der [&#x200B; zu Campaign v8 &#x200B;](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/privacy/privacy#list-of-tables){target=_blank}.
+>Im Zuge der Umstellung von Campaign v7 auf v8 wurde die Campaign Classic-Dokumentation optimiert und neu organisiert. Allgemeine Funktionen sind jetzt nur noch in der Dokumentation zu Campaign v8 verfügbar. Weitere Informationen zu den Tabellen, die bei der Verarbeitung von Datenschutzanfragen durchsucht werden, finden Sie in der [Dokumentation zu Campaign v8](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/privacy/privacy#list-of-tables){target=_blank}.
 >
 >[![Bild](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/privacy/privacy#list-of-tables){target="_blank"}
 
@@ -78,7 +78,7 @@ Die technischen Datenschutz-Workflows werden einmal täglich ausgeführt. Dabei 
 
 ![](assets/privacy-request-download.png)
 
-## Batch-Anforderungen über Workflows
+## Batch-Anfragen über Workflows
 
 >[!IMPORTANT]
 >

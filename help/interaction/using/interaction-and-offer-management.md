@@ -23,9 +23,9 @@ topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
 source-git-commit: 77efa1dcdb82a478e93565e84099d568f6a5f5fe
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '545'
-ht-degree: 73%
+ht-degree: 100%
 ---
 # Interaction und Angebotsverwaltung{#interaction-and-offer-management}
 
@@ -45,7 +45,7 @@ Interaction ermöglicht Ihnen die Erstellung und Verwaltung eines Angebotskatalo
 >
 >[![Bild](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/offers/interaction){target="_blank"}
 
-Dieser Abschnitt behandelt nur die Interaktionsfunktionen, die nicht in der Dokumentation zu Campaign v8 beschrieben sind: [Angebotssimulation](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/offers/simulating-offers/about-offers-simulation){target="_blank"} (Dokumentation zu Campaign v8), [Angebotsunterbreitung](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/offers/managing-an-offer-catalog/managing-offer-presentation){target="_blank"} (Dokumentation zu Campaign v8), [Angebotsgenehmigung](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/offers/managing-an-offer-catalog/approving-and-activating-an-offer){target="_blank"} (Dokumentation zu Campaign v8), [Angebotsvorlagen](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/offers/managing-an-offer-catalog/managing-offer-templates){target="_blank"} (Dokumentation zu Campaign v8) und [Erweiterte Einstellungen](using-advanced-parameters.md).
+Dieser Abschnitt behandelt nur die Interaction-Funktionen, die nicht in der Dokumentation zu Campaign v8 beschrieben werden: [Angebotssimulation](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/offers/simulating-offers/about-offers-simulation){target="_blank"} (Dokumentation zu Campaign v8), [Angebotsunterbreitung](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/offers/managing-an-offer-catalog/managing-offer-presentation){target="_blank"} (Dokumentation zu Campaign v8), [Angebotsvalidierung](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/offers/managing-an-offer-catalog/approving-and-activating-an-offer){target="_blank"} (Dokumentation zu Campaign v8), [Angebotsvorlagen](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/offers/managing-an-offer-catalog/managing-offer-templates){target="_blank"} (Dokumentation zu Campaign v8) und [Erweiterte Einstellungen](using-advanced-parameters.md).
 
 ![](assets/Offermgt2.png)
 
