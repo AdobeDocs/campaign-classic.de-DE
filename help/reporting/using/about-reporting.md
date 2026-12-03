@@ -63,7 +63,7 @@ Mit Adobe Campaign können Sie Statistiken zu den Datenbankdaten mit integrierte
 
 ### E-Mail-Versandraten {#delivery-rates}
 
-In Campaign v7 entwickelt sich die Erfolgsrate **1} eines E-Mail-Versands wie folgt:**
+In Campaign v7 entwickelt sich die Erfolgsrate **1&rbrace; eines E-Mail-Versands wie folgt:**
 
 * Wenn die Nachricht an den MTA weitergeleitet wird, beginnt die Rate bei 100 % und das Protokoll wird **gesendet**.
 * Wenn ein Hardbounce gemeldet wird, sinkt die Rate und das Protokoll ist **Fehlgeschlagen**.
