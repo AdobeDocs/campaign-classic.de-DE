@@ -30,9 +30,9 @@ topic_v2:
     internal-label: Optimization
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 1b8805ac952da110858c88fc2c252aece69ad2bf
+source-git-commit: 64e07f44352a5e0f6463e61cd3352c2193e553f3
 workflow-type: tm+mt
-source-wordcount: '8113'
+source-wordcount: '8130'
 ht-degree: 8%
 ---
 # Die Server-Konfigurationsdatei{#the-server-configuration-file}
@@ -41,7 +41,7 @@ Die Gesamtkonfiguration von Adobe Campaign wird in der Datei **serverConf.xml** 
 
 >[!NOTE]
 >
->Server-seitige Konfigurationen können von Adobe nur für Bereitstellungen durchgeführt werden, die von Adobe gehostet werden. Weitere Informationen zu den verschiedenen Bereitstellungen finden Sie im Abschnitt [Hosting](../../installation/using/hosting-models.md) oder auf [dieser Seite](../../installation/using/capability-matrix.md). Die Installations- und Konfigurationsschritte für gehostete und Hybridmodelle werden in diesem [Abschnitt](../../installation/using/hosting-models.md) beschrieben.
+>Server-seitige Konfigurationen können von Adobe nur für Bereitstellungen durchgeführt werden, die von Adobe gehostet werden. Weitere Informationen zu den verschiedenen Bereitstellungen finden Sie im Abschnitt [Hosting-Modelle](../../installation/using/hosting-models.md) oder auf [dieser Seite](../../installation/using/capability-matrix.md). Die Installations- und Konfigurationsschritte für gehostete und Hybridmodelle werden in diesem [Abschnitt](../../installation/using/hosting-models.md) beschrieben.
 
 Die ersten Parameter befinden sich im Knoten **shared**. Diese beziehen sich auf die Instanz. Sie werden möglicherweise von allen nlserver-Befehlen (nlserver web, nlserver wfserver usw.) verwendet. Die anderen Abschnitte beziehen sich auf einen bestimmten nlserver-Unterbefehl.
 
@@ -84,7 +84,7 @@ Die ersten Parameter befinden sich im Knoten **shared**. Diese beziehen sich auf
 
 ## Authentifizierung {#authentication}
 
-Im Folgenden finden Sie die verschiedenen Parameter des **Authentifizierungsknotens**:
+Im Folgenden finden Sie die verschiedenen Parameter des Knotens **Authentifizierung**:
 
 <table> 
  <thead> 
@@ -110,7 +110,7 @@ Im Folgenden finden Sie die verschiedenen Parameter des **Authentifizierungsknot
   </tr> 
   <tr> 
    <td> longSessionTimeOutSec<br /> </td> 
-   <td> Timeout langer Sitzungen in Sekunden.<br /> </td> 
+   <td> Zeitüberschreitung langer Sitzungen in Sekunden.<br /> </td> 
    <td> Lang<br /> </td> 
    <td> 1296000<br /> </td> 
   </tr> 
@@ -137,7 +137,7 @@ Im Folgenden finden Sie die verschiedenen Parameter des **Authentifizierungsknot
 
 ### XTK {#xtk}
 
-Im Folgenden finden Sie die verschiedenen Parameter **Knotens „Authentifizierung > XTK**:
+Im Folgenden finden Sie die verschiedenen Parameter des Knotens **Authentifizierung > XTK**:
 
 <table> 
  <thead> 
@@ -157,7 +157,7 @@ Im Folgenden finden Sie die verschiedenen Parameter **Knotens „Authentifizieru
   </tr> 
   <tr> 
    <td> internalSecurityZone<br /> </td> 
-   <td> Sicherheitszone des internen Kontos: Zulässige Zone für das interne Konto.<br /> </td> 
+   <td> Sicherheitszone des internen Kontos: Autorisierte Zone für das interne Konto.<br /> </td> 
    <td> String <br /> </td> 
    <td> 'LAN'<br /> </td> 
   </tr> 
@@ -166,7 +166,7 @@ Im Folgenden finden Sie die verschiedenen Parameter **Knotens „Authentifizieru
 
 ## dataStore {#datastore}
 
-Im Folgenden finden Sie die verschiedenen Parameter **Knotens „dataStore**. Hier werden die Datenquellen des Servers definiert.
+Im Folgenden finden Sie die verschiedenen Parameter des Knotens **dataStore**. Hier werden die Datenquellen des Servers definiert.
 
 <table> 
  <thead> 
@@ -198,13 +198,13 @@ Im Folgenden finden Sie die verschiedenen Parameter **Knotens „dataStore**. Hi
   </tr> 
   <tr> 
    <td> Hosts<br /> </td> 
-   <td> DNS-Masken: Liste der von dieser Instanz bereitgestellten DNS-Masken (durch Kommata getrennt, Platzhalter * und ? Patterns).<br /> </td> 
+   <td> DNS-Masken: Liste der von dieser Instanz bereitgestellten DNS-Masken (durch Kommata getrennt, Platzhalter * und ? Muster).<br /> </td> 
    <td> String <br /> </td> 
    <td> '*'<br /> </td> 
   </tr> 
   <tr> 
    <td> interactionCacheTimeToLive<br /> </td> 
-   <td> Gültigkeitsdauer des Interaktions-JSSP-Cache: Zeitüberschreitung in Sekunden, nach der ein Cache-Eintrag ungültig wird. Ein negativer Wert bedeutet, dass der Cache immer invalidiert wird. '0', leere oder ungültige Werte werden als 60.<br /> betrachtet </td> 
+   <td> Gültigkeitsdauer des Interaktions-JSSP-Cache: Zeitüberschreitung in Sekunden, nach der ein Cache-Eintrag ungültig wird. Ein negativer Wert bedeutet, dass der Cache immer invalidiert wird. „0“, leere oder ungültige Werte werden als 60 betrachtet.<br /> </td> 
    <td> Lang<br /> </td> 
    <td> 300<br /> </td> 
   </tr> 
@@ -215,7 +215,7 @@ Im Folgenden finden Sie die verschiedenen Parameter **Knotens „dataStore**. Hi
    <td> 'en_US'<br /> </td> 
   </tr> 
   <tr> 
-   <td> uploadDirectory<br /> </td> 
+   <td> UploadDirectory<br /> </td> 
    <td> Upload-Ordner: Pfad des Zielverzeichnisses für die hochgeladenen Daten.<br /> </td> 
    <td> String <br /> </td> 
    <td> '$(XTK_INSTALL_DIR)/var/$(INSTANCE_NAME)/upload/' <br /> </td> 
@@ -228,37 +228,37 @@ Im Folgenden finden Sie die verschiedenen Parameter **Knotens „dataStore**. Hi
   </tr> 
   <tr> 
    <td> useVault<br /> </td> 
-   <td> Geheime Daten in Vault speichern: Hashicorp Vault verwenden.<br /> </td> 
+   <td> Geheime Daten in Vault speichern: Hashicorp-Vault verwenden.<br /> </td> 
    <td> Boolesch<br /> </td> 
    <td> false<br /> </td> 
   </tr> 
   <tr> 
-   <td> vaultSecretPath<br /> </td> 
+   <td> VaultSecretPath<br /> </td> 
    <td> Geheimpfad in Vault<br /> </td> 
    <td> String <br /> </td> 
    <td> '/v1/secret/campaign/'<br /> </td> 
   </tr> 
   <tr> 
-   <td> vaultTokenPath<br /> </td> 
-   <td> Lokaler Pfad der Datei, die das Vault-Token enthält. $(HOME) kann auf diesem Pfad verwendet werden (aber keine anderen Umgebungsvariablen).<br /> </td> 
+   <td> VaultTokenPath<br /> </td> 
+   <td> Lokaler Pfad der Datei, die das Vault-Token enthält. $(HOME) kann in diesem Pfad verwendet werden (aber keine anderen Umgebungsvariablen).<br /> </td> 
    <td> String <br /> </td> 
    <td> '$(HOME)/.vaultToken'<br /> </td> 
   </tr> 
   <tr> 
-   <td> vaultUrl<br /> </td> 
-   <td> Hashicorp Vault URL-<br /> </td> 
+   <td> Vault-URL<br /> </td> 
+   <td> Hashicorp Vault-URL <br /> </td> 
    <td> String <br /> </td> 
    <td> <br /> </td> 
   </tr> 
   <tr> 
    <td> viewCacheTimeToLive<br /> </td> 
-   <td> Gültigkeitszeitraum des Ansichtscache: Zeitüberschreitung in Sekunden, nach der ein Cache-Eintrag ungültig wird. Ein negativer Wert bedeutet, dass der Cache immer invalidiert wird. '0', leere oder ungültige Werte werden als 60.<br /> betrachtet </td> 
+   <td> Gültigkeitszeitraum des Ansichtscache: Zeitüberschreitung in Sekunden, nach der ein Cache-Eintrag ungültig wird. Ein negativer Wert bedeutet, dass der Cache immer invalidiert wird. „0“, leere oder ungültige Werte werden als 60 betrachtet.<br /> </td> 
    <td> Lang<br /> </td> 
    <td> 600<br /> </td> 
   </tr> 
   <tr> 
    <td> workingDirectory<br /> </td> 
-   <td> XPath des Arbeitsverzeichnisses.<br /> </td> 
+   <td> Pfad des Arbeitsverzeichnisses.<br /> </td> 
    <td> String <br /> </td> 
    <td> workingDirectory : Pfad des Arbeitsverzeichnisses. Standard: '$(XTK_INSTALL_DIR)/var/$(INSTANCE_NAME)/workspace/'<br /> </td> 
   </tr> 
@@ -267,7 +267,7 @@ Im Folgenden finden Sie die verschiedenen Parameter **Knotens „dataStore**. Hi
 
 ### proxyAdjust {#proxyadjust}
 
-Im Folgenden finden Sie die verschiedenen Parameter **Knotens „dataStore > proxyAdjust**. URLs, die mit dem regulären Ausdruck übereinstimmen, werden basierend auf der in urlBase definierten URL neu generiert.
+Im Folgenden finden Sie die verschiedenen Parameter des Knotens **dataStore > proxyAdjust**. URLs, die mit dem regulären Ausdruck übereinstimmen, werden basierend auf der in urlBase definierten URL neu generiert.
 
 <table> 
  <thead> 
@@ -293,7 +293,7 @@ Im Folgenden finden Sie die verschiedenen Parameter **Knotens „dataStore > pro
 
 ### dataSource {#datasource}
 
-Im Folgenden finden Sie die verschiedenen Parameter des **dataStore > dataSource**-Knotens.
+Im Folgenden finden Sie die verschiedenen Parameter des Knotens **dataStore > dataSource**.
 
 <table> 
  <thead> 
@@ -314,7 +314,7 @@ Im Folgenden finden Sie die verschiedenen Parameter des **dataStore > dataSource
  </tbody> 
 </table>
 
-Konfigurieren **im Knoten dataStore > dataSource > dbcnx** die Verbindungseinstellungen:
+Konfigurieren Sie im Knoten **dataStore > dataSource > dbcnx** die Verbindungseinstellungen:
 
 <table> 
  <thead> 
@@ -322,13 +322,13 @@ Konfigurieren **im Knoten dataStore > dataSource > dbcnx** die Verbindungseinste
    <th> Parameter </th> 
    <th> Beschreibung </th> 
    <th> Typ </th> 
-   <th> Standardwert<br /> </th> 
+   <th> Standardwert <br /> </th> 
   </tr> 
  </thead> 
  <tbody> 
   <tr> 
    <td> NChar<br /> </td> 
-   <td> Unicode-Speicherung<br /> </td> 
+   <td> Unicode-Speicher<br /> </td> 
    <td> Boolesch<br /> </td> 
    <td> </td> 
   </tr> 
@@ -339,20 +339,20 @@ Konfigurieren **im Knoten dataStore > dataSource > dbcnx** die Verbindungseinste
    <td> </td> 
   </tr> 
   <tr> 
-   <td> Verschlüsselte <br /> </td> 
-   <td> Verschlüsseltes Passwort<br /> </td> 
+   <td> Verschlüsselt<br /> </td> 
+   <td> Verschlüsseltes Kennwort <br /> </td> 
    <td> Boolesch<br /> </td> 
    <td> </td> 
   </tr> 
   <tr> 
-   <td> anmelden<br /> </td> 
+   <td> Anmelden<br /> </td> 
    <td> Konto<br /> </td> 
    <td> String <br /> </td> 
    <td> </td> 
   </tr> 
   <tr> 
    <td> Passwort<br /> </td> 
-   <td> Passwort<br /> </td> 
+   <td> Kennwort <br /> </td> 
    <td> String <br /> </td> 
    <td> </td> 
   </tr> 
@@ -369,7 +369,7 @@ Konfigurieren **im Knoten dataStore > dataSource > dbcnx** die Verbindungseinste
    <td> </td> 
   </tr> 
   <tr> 
-   <td> Zeitzone<br /> </td> 
+   <td> Zeitzone <br /> </td> 
    <td> Zeitzone: siehe <a href="../../installation/using/time-zone-management.md" target="_blank">Zeitzonenverwaltung</a>.<br /> </td> 
    <td> String <br /> </td> 
    <td> </td> 
@@ -389,7 +389,7 @@ Konfigurieren **im Knoten dataStore > dataSource > dbcnx** die Verbindungseinste
  </tbody> 
 </table>
 
-Konfigurieren **im Knoten dataStore > dataSource > sqlParams** die SQL-Parameter:
+Konfigurieren Sie im Knoten **dataStore > dataSource > sqlParams** die SQL-Parameter:
 
 <table> 
  <thead> 
@@ -402,13 +402,13 @@ Konfigurieren **im Knoten dataStore > dataSource > sqlParams** die SQL-Parameter
  <tbody> 
   <tr> 
    <td> funcPrefix<br /> </td> 
-   <td> Präfix für Funktionen<br /> </td> 
+   <td> Funktions-Präfix<br /> </td> 
    <td> String <br /> </td> 
   </tr> 
  </tbody> 
 </table>
 
-Konfigurieren **im Knoten dataStore > dataSource > Pool** die Parameter des zugeordneten Verbindungspools:
+Konfigurieren Sie im Knoten **dataStore > dataSource > Pool** die Parameter des zugeordneten Verbindungspools:
 
 <table> 
  <thead> 
@@ -444,9 +444,9 @@ Konfigurieren **im Knoten dataStore > dataSource > Pool** die Parameter des zuge
 
 ### virtualDir {#virtualdir}
 
-Im Folgenden finden Sie die verschiedenen Parameter **Knotens „dataStore > virtualDir**. Dies ist die Konfiguration des virtuellen Verzeichnisses für die Zuordnung von echten Verzeichnissen.
+Im Folgenden finden Sie die verschiedenen Parameter des Knotens **dataStore > virtualDir**. Dies ist die Konfiguration des virtuellen Verzeichnisses für die Zuordnung von echten Verzeichnissen.
 
-Weitere Informationen finden Sie unter &quot;[&#x200B; öffentlicher Ressourcen](file-res-management.md).
+Weitere Informationen finden Sie unter [Verwalten öffentlicher Ressourcen](file-res-management.md).
 
 <table> 
  <thead> 
@@ -463,7 +463,7 @@ Weitere Informationen finden Sie unter &quot;[&#x200B; öffentlicher Ressourcen]
    <td> String <br /> </td> 
   </tr> 
   <tr> 
-   <td> Pfad<br /> </td> 
+   <td> Pfad <br /> </td> 
    <td> Vollständiger Pfad des tatsächlichen Verzeichnisses<br /> </td> 
    <td> String <br /> </td> 
   </tr> 
@@ -480,7 +480,7 @@ Hier finden Sie die Standardkonfiguration:
 
 ### preprocessCommand {#preprocesscommand}
 
-Im Folgenden finden Sie die verschiedenen Parameter des **dataStore > preprocessCommand**-Knotens. Dies sind die zulässigen Befehle für die Vorab-Bearbeitung der Workflow-Aktivität „Datei laden“.
+Im Folgenden finden Sie die verschiedenen Parameter des Knotens **dataStore > preprocessCommand**. Dies sind die zulässigen Befehle für die Vorab-Bearbeitung der Workflow-Aktivität „Datei laden“.
 
 <table> 
  <thead> 
@@ -493,17 +493,17 @@ Im Folgenden finden Sie die verschiedenen Parameter des **dataStore > preprocess
  <tbody> 
   <tr> 
    <td> Befehl<br /> </td> 
-   <td> Befehlszeilen-<br /> </td> 
+   <td> Befehlszeile <br /> </td> 
    <td> String <br /> </td> 
   </tr> 
   <tr> 
-   <td> Bezeichnung<br /> </td> 
-   <td> Befehlszeilenbezeichnung<br /> </td> 
+   <td> Bezeichnung <br /> </td> 
+   <td> Befehlszeilenbezeichnung <br /> </td> 
    <td> String <br /> </td> 
   </tr> 
   <tr> 
    <td> Name<br /> </td> 
-   <td> Name der Befehlszeile<br /> </td> 
+   <td> Befehlszeilenname <br /> </td> 
    <td> String <br /> </td> 
   </tr> 
  </tbody> 
@@ -518,7 +518,7 @@ Hier finden Sie die Standardkonfiguration:
 
 ## dnsConfig {#dnsconfig}
 
-Im Folgenden finden Sie die verschiedenen Parameter des **dnsConfig**-Knotens (DNS-Konfiguration).
+Im Folgenden finden Sie die verschiedenen Parameter des Knotens **dnsConfig** (DNS-Konfiguration).
 
 Weitere Informationen finden Sie in diesem [Abschnitt](../../installation/using/configuring-campaign-server.md).
 
@@ -545,13 +545,13 @@ Weitere Informationen finden Sie in diesem [Abschnitt](../../installation/using/
    <td> <br /> </td> 
   </tr> 
   <tr> 
-   <td> Wiederholen<br /> </td> 
+   <td> <br /> erneut versuchen </td> 
    <td> Anzahl weiterer Versuche für eine DNS-Abfrage.<br /> </td> 
    <td> Lang<br /> </td> 
    <td> 4<br /> </td> 
   </tr> 
   <tr> 
-   <td> Zeitüberschreitung<br /> </td> 
+   <td> Zeitüberschreitung <br /> </td> 
    <td> Timeout in Millisekunden für eine DNS-Abfrage.<br /> </td> 
    <td> Lang<br /> </td> 
    <td> 5000<br /> </td> 
@@ -561,13 +561,13 @@ Weitere Informationen finden Sie in diesem [Abschnitt](../../installation/using/
 
 >[!NOTE]
 >
->Hinweis zu **nameSevers**: nutzt standardmäßig das Netzwerk
+>Hinweis für **nameSevers**: nutzt standardmäßig das Netzwerk
 >Parameter der ersten unter Windows deklarierten Netzwerkschnittstelle
 >nicht in UNIX definiert. Definiert die Domain Name Servers (DNS)
 >wird vom MTA verwendet, um den Mail Exchanger für zu deklarieren.
 >Eine Domain.
 >
->Wenn dieser Wert nicht definiert ist, sucht der MTA diese Informationen in der Host-Netzwerkkonfiguration. Wenn mehrere DNS möglich sind, müssen die verschiedenen DNS-Adressen durch ein Komma getrennt werden (Beispiel: 212.155.207.1,212.155.207.2). Wenn Ihr Versand-Server über mehrere Netzwerkschnittstellen verfügt, ist die vom MTA verwendete DNS-Liste die erste. In diesem Fall wird empfohlen, den Parameter **nameServer** anzugeben, um Unklarheiten zu vermeiden.
+>Wenn dieser Wert nicht definiert ist, sucht der MTA diese Informationen in der Host-Netzwerkkonfiguration. Wenn mehrere DNS möglich sind, müssen die verschiedenen DNS-Adressen durch ein Komma getrennt werden (Beispiel: 212.155.207.1,212.155.207.2). Wenn Ihr Versand-Server über mehrere Netzwerkschnittstellen verfügt, ist die vom MTA verwendete DNS-Liste die erste. In diesem Fall empfehlen wir, den Parameter **nameServer** anzugeben, um Unklarheiten zu vermeiden.
 
 >[!CAUTION]
 >
@@ -575,9 +575,9 @@ Weitere Informationen finden Sie in diesem [Abschnitt](../../installation/using/
 
 ## ausführen {#exec}
 
-Im Folgenden finden Sie die verschiedenen Parameter des **exec**-Knotens (Befehlsausführung).
+Im Folgenden finden Sie die verschiedenen Parameter des Knotens **exec** (Befehlsausführung).
 
-Weitere Informationen finden Sie unter [Einschränken autorisierter externer Befehle](../../installation/using/configuring-campaign-server.md#restricting-authorized-external-commands).
+Weitere Informationen finden Sie unter [Zulässige externe Befehle beschränken](../../installation/using/configuring-campaign-server.md#restricting-authorized-external-commands).
 
 <table> 
  <thead> 
@@ -589,7 +589,7 @@ Weitere Informationen finden Sie unter [Einschränken autorisierter externer Bef
  </thead> 
  <tbody> 
   <tr> 
-   <td> blacklistFile<br /> </td> 
+   <td> BlacklistFile<br /> </td> 
    <td> Pfad zur Datei mit den Befehlen, die der Zulassungsliste hinzugefügt werden sollen. <br /> </td> 
    <td> String <br /> </td> 
   </tr> 
@@ -603,7 +603,7 @@ Weitere Informationen finden Sie unter [Einschränken autorisierter externer Bef
 
 ## htmlToPDF {#htmltopdf}
 
-Im Folgenden finden Sie die verschiedenen Parameter des **htmlToPdf**-Knotens. Dies ist die Konfiguration des Service zum Konvertieren von Web-Seiten in PDF-Dokumente.
+Im Folgenden finden Sie die verschiedenen Parameter des Knotens **htmlToPdf**. Dies ist die Konfiguration des Service zum Konvertieren von Web-Seiten in PDF-Dokumente.
 
 <table> 
  <thead> 
@@ -617,25 +617,25 @@ Im Folgenden finden Sie die verschiedenen Parameter des **htmlToPdf**-Knotens. D
  <tbody> 
   <tr> 
    <td> Befehl<br /> </td> 
-   <td> In die Befehlszeile einzugebender Befehl, um die Konvertierung zu starten (im „other“-Modus).<br /> </td> 
+   <td> In die Befehlszeile einzugebender Befehl zum Ausführen der Konvertierung (im „other“-Modus).<br /> </td> 
    <td> String <br /> </td> 
    <td> <br /> </td> 
   </tr> 
   <tr> 
-   <td> maxProcessCount<br /> </td> 
+   <td> maxProcessusCount<br /> </td> 
    <td> Max. Anzahl der Konvertierungsprozesse, die gleichzeitig auf einem Computer zulässig sind.<br /> </td> 
    <td> Lang<br /> </td> 
    <td> 5<br /> </td> 
   </tr> 
   <tr> 
-   <td> <br /> </td> 
-   <td> Für die Konvertierung zu verwendendes Tool Mögliche Werte sind: phantomjs, wkhtmltopdf, other, disabled<br /> </td> 
+   <td> Modus <br /> </td> 
+   <td> Für die Konvertierung zu verwendendes Tool. Mögliche Werte sind: phantomjs, wkhtmltopdf, other, disabled<br /> </td> 
    <td> String <br /> </td> 
-   <td> 'PhantomJS'-<br /> </td> 
+   <td> 'phantomJS' <br /> </td> 
   </tr> 
   <tr> 
-   <td> Zeitüberschreitung<br /> </td> 
-   <td> Zeitüberschreitung für eine Konvertierung: Maximale Konvertierungszeit in Sekunden. Bei Überschreitung dieses Grenzwerts wird der Konvertierungsprozess angehalten und ein Fehler ausgegeben.<br /> </td> 
+   <td> Zeitüberschreitung <br /> </td> 
+   <td> Zeitüberschreitung für eine Konvertierung: Maximale Konvertierungszeit in Sekunden. Bei Überschreitung dieses Schwellenwerts wird der Konvertierungsprozess angehalten und ein Fehler ausgelöst.<br /> </td> 
    <td> Lang<br /> </td> 
    <td> 120<br /> </td> 
   </tr> 
@@ -662,7 +662,7 @@ phantomjs - -ignore-ssl-errors=true '$(XTK_INSTALL_DIR)/bin/htmlToPdf.js' '-out:
 
 ## IMS {#ims}
 
-Im Folgenden finden Sie die verschiedenen Parameter des **ims**-Knotens. Dies ist die Konfiguration für die Verbindung von Campaign mit einem anderen Service unter Verwendung von [IMS](../../integrations/using/about-adobe-id.md).
+Im Folgenden finden Sie die verschiedenen Parameter des Knotens **ims**. Dies ist die Konfiguration für Campaign, um mithilfe von [IMS](../../integrations/using/about-adobe-id.md) eine Verbindung zu einem anderen Service herzustellen.
 
 <table> 
  <thead> 
@@ -688,7 +688,7 @@ Im Folgenden finden Sie die verschiedenen Parameter des **ims**-Knotens. Dies is
   </tr> 
   <tr> 
    <td> authIMSCode<br /> </td> 
-   <td> Autorisierungs-Code (mit AES verschlüsselt)<br /> </td> 
+   <td> Autorisierungs-Code (in AES verschlüsselt)<br /> </td> 
    <td> String <br /> </td> 
    <td> <br /> </td> 
   </tr> 
@@ -700,19 +700,19 @@ Im Folgenden finden Sie die verschiedenen Parameter des **ims**-Knotens. Dies is
   </tr> 
   <tr> 
    <td> authIMSTAClientId<br /> </td> 
-   <td> Client-ID des technischen Kontos<br /> </td> 
+   <td> Client-ID <br /> des technischen Kontos </td> 
    <td> String <br /> </td> 
    <td> <br /> </td> 
   </tr> 
   <tr> 
    <td> authIMSTAClientSecret<br /> </td> 
-   <td> Geheimschlüssel des technischen Kontos (mit AES verschlüsselt)<br /> </td> 
+   <td> Geheimschlüssel des technischen Kontos (in AES verschlüsselt)<br /> </td> 
    <td> String <br /> </td> 
    <td> <br /> </td> 
   </tr> 
   <tr> 
    <td> authIMSTAId<br /> </td> 
-   <td> ID des technischen Kontos<br /> </td> 
+   <td> ID des technischen Kontos <br /> </td> 
    <td> String <br /> </td> 
    <td> <br /> </td> 
   </tr> 
@@ -727,9 +727,9 @@ Im Folgenden finden Sie die verschiedenen Parameter des **ims**-Knotens. Dies is
 
 ## JavaScript {#javascript}
 
-Im Folgenden finden Sie die verschiedenen Parameter des **javascript**-Knotens. Dies ist die Konfiguration des JavaScript-Interpreters.
+Im Folgenden finden Sie die verschiedenen Parameter des **JavaScript**-Knotens. Dies ist die Konfiguration des JavaScript-Interpreters.
 
-Weitere Informationen finden Sie in der [Reporting-Dokumentation](../../reporting/using/actions-on-reports.md#memory-allocation).
+Weitere Informationen finden Sie in der [Dokumentation zur Berichterstellung](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/creating-new-reports/actions-on-reports#memory-allocation){target="_blank"}.
 
 <table> 
  <thead> 
@@ -743,7 +743,7 @@ Weitere Informationen finden Sie in der [Reporting-Dokumentation](../../reportin
  <tbody> 
   <tr> 
    <td> maxMB<br /> </td> 
-   <td> Maximale Größe in Megabyte vor Ausführung der Garbage Collection.<br /> </td> 
+   <td> Maximale Größe in Megabyte, bevor die Garbage Collection ausgeführt wird.<br /> </td> 
    <td> Lang<br /> </td> 
    <td> 512 <br /> </td> 
   </tr> 
@@ -758,7 +758,7 @@ Weitere Informationen finden Sie in der [Reporting-Dokumentation](../../reportin
 
 ## MailExchange {#mailexchanger}
 
-Im Folgenden finden Sie die verschiedenen Parameter des **mailExchanger**-Knotens. Dies ist die Konfiguration des SMTP-Servers.
+Im Folgenden finden Sie die verschiedenen Parameter des Knotens **mailExchanger**. Dies ist die Konfiguration des SMTP-Servers.
 
 <table> 
  <thead> 
@@ -772,7 +772,7 @@ Im Folgenden finden Sie die verschiedenen Parameter des **mailExchanger**-Knoten
  <tbody> 
   <tr> 
    <td> mxAddress<br /> </td> 
-   <td> SMTP-Server: IP-Adresse des SMTP-Servers für die Übertragung von E-Mails.<br /> </td> 
+   <td> SMTP-Server: IP-Adresse des SMTP-Servers zur E-Mail-Übertragung.<br /> </td> 
    <td> String <br /> </td> 
    <td> <br /> </td> 
   </tr> 
@@ -787,7 +787,7 @@ Im Folgenden finden Sie die verschiedenen Parameter des **mailExchanger**-Knoten
 
 ## Modul {#module}
 
-Im Folgenden finden Sie die verschiedenen Parameter des **module**-Knotens. Dies ist die Konfiguration für das Modul Namespaces-Einschränkungen xtk.
+Im Folgenden finden Sie die verschiedenen Parameter des Knotens **Modul**. Dies ist die Konfiguration für das Modul Namespaces-Einschränkungen xtk.
 
 <table> 
  <thead> 
@@ -810,7 +810,7 @@ Im Folgenden finden Sie die verschiedenen Parameter des **module**-Knotens. Dies
 
 ## Überwachung {#monitoring}
 
-Im Folgenden finden Sie die verschiedenen Parameter **Knotens &quot;**&quot;. Dies ist die Konfiguration des Monitoring-Services.
+Im Folgenden finden Sie die verschiedenen Parameter des Knotens **Monitoring**. Dies ist die Konfiguration des Monitoring-Services.
 
 <table> 
  <thead> 
@@ -830,13 +830,13 @@ Im Folgenden finden Sie die verschiedenen Parameter **Knotens &quot;**&quot;. Di
   </tr> 
   <tr> 
    <td> unixScript<br /> </td> 
-   <td> Unix-Skript, das vom Überwachungsdienst ausgeführt wird.<br /> </td> 
+   <td> Vom Überwachungsdienst ausgeführtes Unix-Skript.<br /> </td> 
    <td> String <br /> </td> 
    <td> <br /> </td> 
   </tr> 
   <tr> 
    <td> winScript<br /> </td> 
-   <td> Windows-Skript, das vom Überwachungsdienst ausgeführt werden soll.<br /> </td> 
+   <td> Vom Überwachungsdienst auszuführendes Windows-Skript.<br /> </td> 
    <td> String <br /> </td> 
    <td> <br /> </td> 
   </tr> 
@@ -845,7 +845,7 @@ Im Folgenden finden Sie die verschiedenen Parameter **Knotens &quot;**&quot;. Di
 
 ## ooconv {#ooconv}
 
-Im Folgenden finden Sie die verschiedenen Parameter des **ooconv**-Knotens. Dies ist die Konfiguration des Dokumentenkonvertierungs-Servers.
+Im Folgenden finden Sie die verschiedenen Parameter des Knotens **oooconv**. Dies ist die Konfiguration des Dokumentenkonvertierungs-Servers.
 
 <table> 
  <thead> 
@@ -859,7 +859,7 @@ Im Folgenden finden Sie die verschiedenen Parameter des **ooconv**-Knotens. Dies
  <tbody> 
   <tr> 
    <td> maxConversions<br /> </td> 
-   <td> Maximale Anzahl an Konvertierungen, die ein OpenOffice-Server ausführen darf. Ist diese Anzahl überschritten, wird der Server neu gestartet.<br /> </td> 
+   <td> Maximale Anzahl an Konvertierungen, die ein OpenOffice-Server ausführen darf. Wenn diese Zahl überschritten wird, wird der Server neu gestartet.<br /> </td> 
    <td> Lang<br /> </td> 
    <td> 1000<br /> </td> 
   </tr> 
@@ -871,7 +871,7 @@ Im Folgenden finden Sie die verschiedenen Parameter des **ooconv**-Knotens. Dies
   </tr> 
   <tr> 
    <td> portRange<br /> </td> 
-   <td> Port-Intervall, auf dem die OpenOffice-Server lauschen.<br /> </td> 
+   <td> Intervall der Ports, an denen die OpenOffice-Server lauschen.<br /> </td> 
    <td> String <br /> </td> 
    <td> 8101-8110<br /> </td> 
   </tr> 
@@ -886,9 +886,9 @@ Im Folgenden finden Sie die verschiedenen Parameter des **ooconv**-Knotens. Dies
 
 ## proxyConfig {#proxyconfig}
 
-Im Folgenden finden Sie die verschiedenen Parameter **Knotens „proxyConfig**. Dies ist die Konfiguration der Proxy-Parameter.
+Im Folgenden finden Sie die verschiedenen Parameter des Knotens **proxyConfig**. Dies ist die Konfiguration der Proxy-Parameter.
 
-Weitere Informationen finden Sie unter [Proxy-Verbindungskonfiguration](file-res-management.md).
+Weitere Informationen finden Sie unter [Konfiguration der Proxy-Verbindung](file-res-management.md).
 
 <table> 
  <thead> 
@@ -907,10 +907,10 @@ Weitere Informationen finden Sie unter [Proxy-Verbindungskonfiguration](file-res
    <td> false<br /> </td> 
   </tr> 
   <tr> 
-   <td> überschreiben<br /> </td> 
+   <td> <br /> überschreiben </td> 
    <td> Ausnahmen: Liste der Adressen, für die Proxy-Parameter ignoriert werden sollen.<br /> </td> 
    <td> String <br /> </td> 
-   <td> 'localhost*'-<br /> </td> 
+   <td> 'localhost*' <br /> </td> 
   </tr> 
   <tr> 
    <td> useSingleProxy<br /> </td> 
@@ -923,9 +923,9 @@ Weitere Informationen finden Sie unter [Proxy-Verbindungskonfiguration](file-res
 
 ### HTTP-Proxy/Sicherer Proxy {#http-proxy---secure-proxy-}
 
-Konfigurieren **im Knoten proxyConfig > HTTP-Proxy / Sicherer Proxy** die folgenden Parameter.
+Konfigurieren Sie im Knoten **proxyConfig > HTTP-Proxy / Sicherer Proxy** die folgenden Parameter.
 
-Weitere Informationen finden Sie unter [Proxy-Verbindungskonfiguration](file-res-management.md).
+Weitere Informationen finden Sie unter [Konfiguration der Proxy-Verbindung](file-res-management.md).
 
 <table> 
  <thead> 
@@ -942,13 +942,13 @@ Weitere Informationen finden Sie unter [Proxy-Verbindungskonfiguration](file-res
    <td> String <br /> </td> 
   </tr> 
   <tr> 
-   <td> anmelden<br /> </td> 
-   <td> Melden Sie sich für die Verbindung zum Proxy-Server an<br /> </td> 
+   <td> Anmelden<br /> </td> 
+   <td> Anmeldung für die Verbindung zum Proxy-Server<br /> </td> 
    <td> String <br /> </td> 
   </tr> 
   <tr> 
    <td> Passwort<br /> </td> 
-   <td> Kennwort für die Verbindung mit dem Proxy-Server<br /> </td> 
+   <td> Passwort für die Verbindung mit dem Proxy-Server<br /> </td> 
    <td> String <br /> </td> 
   </tr> 
   <tr> 
@@ -961,7 +961,7 @@ Weitere Informationen finden Sie unter [Proxy-Verbindungskonfiguration](file-res
 
 ## ThreadPool {#threadpool}
 
-Im Folgenden finden Sie die verschiedenen Parameter **Knotens &quot;**&quot;.
+Im Folgenden finden Sie die verschiedenen Parameter des Knotens **threadPool**.
 
 <table> 
  <thead> 
@@ -984,7 +984,7 @@ Im Folgenden finden Sie die verschiedenen Parameter **Knotens &quot;**&quot;.
 
 ## urlPermission {#urlpermission}
 
-Im Folgenden finden Sie die verschiedenen Parameter des **urlPermission**-Knotens. Dies ist die Liste der URLs, auf die der JavaScript-Code zugreifen kann.
+Im Folgenden finden Sie die verschiedenen Parameter des Knotens **urlPermission**. Dies ist die Liste der URLs, auf die der JavaScript-Code zugreifen kann.
 
 Liste der Domains und regulären Ausdrücke, die angeben, ob eine im JavaScript-Code gefundene URL vom Adobe Campaign-Server verwendet werden kann oder nicht.
 
@@ -1006,7 +1006,7 @@ Weitere Informationen finden Sie unter [Schutz ausgehender Verbindungen](../../i
    <td> Aktion<br /> </td> 
    <td> Standardaktion, wenn sich die URL nicht in der autorisierten Liste befindet (Auflistung). Mögliche Werte sind „ignore“ (autorisieren ohne Warnmeldung, hierfür muss der Schutz deaktiviert werden), „warn“ (autorisieren und eine Warnmeldung ausgeben) und „deny“ (Zugriff auf die URL verweigern).<br /> </td> 
    <td> String <br /> </td> 
-   <td> Ablehnen<br /> </td> 
+   <td> <br /> verweigern </td> 
   </tr> 
   <tr> 
    <td> debugTrace<br /> </td> 
@@ -1056,19 +1056,19 @@ Weitere Informationen finden Sie unter [Schutz ausgehender Verbindungen](../../i
  </thead> 
  <tbody> 
   <tr> 
-   <td> dnsSuffix<br /> </td> 
+   <td> DnsSuffix<br /> </td> 
    <td> Von der URL betroffener Domain-Name oder übergeordnete Domain: Die zu verifizierende Domain der URL ganz oder teilweise, um die Verifizierung zu beschleunigen. Die URL wird nur dann in Bezug auf den regulären Ausdruck überprüft, wenn die Domain dsnSuffix enthält.<br /> </td> 
    <td> String <br /> </td> 
   </tr> 
   <tr> 
    <td> urlRegEx<br /> </td> 
-   <td> Regulärer Ausdruck zur Verfeinerung der Validierung von URLs, die zu dieser Domain gehören: Regulärer Ausdruck, den die URL überprüfen muss, falls er dnsSuffix entspricht.<br /> </td> 
+   <td> Regulärer Ausdruck zur Verfeinerung der Validierung von URLs, die zu dieser Domain gehören: Regulärer Ausdruck, den die URL überprüfen muss, falls er dem dnsSuffix entspricht.<br /> </td> 
    <td> String <br /> </td> 
   </tr> 
  </tbody> 
 </table>
 
-Wenn ein Datensatz das **dnsSuffix**, aber nicht **urlRegEx** erfüllt, wird der folgende Datensatz untersucht.
+Wenn ein Datensatz **dnsSuffix**, aber nicht **urlRegEx** erfüllt, wird der folgende Datensatz geprüft.
 
 Um beispielsweise den Zugriff auf alle URLs der Domain business.com zu autorisieren, können zwei Datensätze definiert werden:
 
@@ -1097,7 +1097,7 @@ Hier finden Sie die Standardkonfiguration:
 
 ## xtkJobs {#xtkjobs}
 
-Im Folgenden finden Sie die verschiedenen Parameter des **xtkJobs**-Knotens. Dies ist die Konfiguration der Server-Aufträge.
+Im Folgenden finden Sie die verschiedenen Parameter des Knotens **xtkJobs**. Dies ist die Konfiguration der Server-Aufträge.
 
 <table> 
  <thead> 
@@ -1111,7 +1111,7 @@ Im Folgenden finden Sie die verschiedenen Parameter des **xtkJobs**-Knotens. Die
  <tbody> 
   <tr> 
    <td> purgeLogsPeriod<br /> </td> 
-   <td> Speicherstatus-Aktualisierungszeitraum der Serververarbeitung (in ms).<br /> </td> 
+   <td> Zeitraum für die Aktualisierung des Speicherstatus der Serververarbeitung (in ms).<br /> </td> 
    <td> Lang<br /> </td> 
    <td> 500<br /> </td> 
   </tr> 
@@ -1120,7 +1120,7 @@ Im Folgenden finden Sie die verschiedenen Parameter des **xtkJobs**-Knotens. Die
 
 ## Archivierung {#archiving}
 
-Im Folgenden finden Sie die verschiedenen Parameter **Knotens &quot;**&quot;. Dies ist die Konfiguration der im Hintergrund ausgeführten Archivierungsvorgänge.
+Im Folgenden finden Sie die verschiedenen Parameter des Knotens **Archivierung**. Dies ist die Konfiguration der im Hintergrund ausgeführten Archivierungsvorgänge.
 
 Weitere Informationen finden Sie unter [Aktivieren der E-Mail-Archivierung (On-Premise)](../../installation/using/email-archiving.md#activating-email-archiving--on-premise-).
 
@@ -1135,15 +1135,15 @@ Weitere Informationen finden Sie unter [Aktivieren der E-Mail-Archivierung (On-P
  </thead> 
  <tbody> 
   <tr> 
-   <td> acquetlimit<br /> </td> 
-   <td> Anzahl der gleichzeitig zu bearbeitenden EMLs<br /> </td> 
+   <td> purchaseLimit<br /> </td> 
+   <td> Anzahl der gleichzeitig zu verarbeitenden EMLs<br /> </td> 
    <td> Lang<br /> </td> 
    <td> 100<br /> </td> 
   </tr> 
   <tr> 
    <td> archivingType<br /> </td> 
-   <td> Archivierungsstrategie der gesendeten Nachrichten (Auflistung). Mögliche Werte sind '0' (keine Archivierung) und '1' (Übertragung der Archivierung gesendeter Nachrichten an einen SMTP-Server).<br /> </td> 
-   <td> byte<br /> </td> 
+   <td> Archivierungsstrategie der gesendeten Nachrichten (Auflistung). Mögliche Werte sind „0“ (keine Archivierung) und „1“ (Übertragung der Archivierung gesendeter Nachrichten an einen SMTP-Server).<br /> </td> 
+   <td> Byte<br /> </td> 
    <td> 0<br /> </td> 
   </tr> 
   <tr> 
@@ -1166,8 +1166,8 @@ Weitere Informationen finden Sie unter [Aktivieren der E-Mail-Archivierung (On-P
   </tr> 
   <tr> 
    <td> compressionFormat<br /> </td> 
-   <td> Bei der Archivierung verwendetes Komprimierungsformat (Auflistung). Mögliche Werte sind '0' (keine Komprimierung) und '1' (gesendete Nachrichten im ZIP-Format komprimieren).<br /> </td> 
-   <td> byte<br /> </td> 
+   <td> Bei der Archivierung verwendetes Komprimierungsformat (Auflistung). Mögliche Werte sind „0“ (keine Komprimierung) und „1“ (gesendete Nachrichten im ZIP-Format komprimieren).<br /> </td> 
+   <td> Byte<br /> </td> 
    <td> 1<br /> </td> 
   </tr> 
   <tr> 
@@ -1184,19 +1184,19 @@ Weitere Informationen finden Sie unter [Aktivieren der E-Mail-Archivierung (On-P
   </tr> 
   <tr> 
    <td> maxProcessMemoryAlertMb<br /> </td> 
-   <td> Warnhinweis bezüglich des Speicherverbrauchs: Warnhinweis bezüglich der RAM-Menge, die von einem bestimmten Prozess verbraucht wird (in MB)<br /> </td> 
+   <td> Warnhinweis bezüglich des Speicherverbrauchs: Warnhinweis bezüglich der RAM-Menge, die von einem bestimmten Prozess verbraucht wird (in MB).<br /> </td> 
    <td> Lang<br /> </td> 
    <td> 1800<br /> </td> 
   </tr> 
   <tr> 
    <td> maxProcessMemoryWarningMb<br /> </td> 
-   <td> Warnung bezüglich des Speicherverbrauchs: Warnung bezüglich des RAM-Verbrauchs (in MB) durch einen bestimmten Prozess.<br /> </td> 
+   <td> Warnung bezüglich des Speicherverbrauchs: Warnung bezüglich der RAM-Menge, die von einem bestimmten Prozess verbraucht wird (in MB).<br /> </td> 
    <td> Lang<br /> </td> 
    <td> 1600<br /> </td> 
   </tr> 
   <tr> 
    <td> pollDelay<br /> </td> 
-   <td> Intervall in Sekunden zwischen den einzelnen Aktualisierungsereignissen.<br /> </td> 
+   <td> Verzögerung (in Sekunden) zwischen jedem Aktualisierungsereignis.<br /> </td> 
    <td> Lang<br /> </td> 
    <td> 60<br /> </td> 
   </tr> 
@@ -1208,13 +1208,13 @@ Weitere Informationen finden Sie unter [Aktivieren der E-Mail-Archivierung (On-P
   </tr> 
   <tr> 
    <td> purgeArchivesDelay<br /> </td> 
-   <td> Anzahl Tage vor der Löschung der nicht verarbeiteten E-Mails.<br /> </td> 
+   <td> Anzahl Tage vor dem Löschen nicht verarbeiteter E-Mails.<br /> </td> 
    <td> Lang<br /> </td> 
    <td> 7<br /> </td> 
   </tr> 
   <tr> 
    <td> runLevel<br /> </td> 
-   <td> Priorität beim Start. Module mit niedriger Priorität werden zuerst gestartet und zuletzt angehalten. Das Syslogd-Modul muss daher die Priorität 0.<br /> haben </td> 
+   <td> Priorität beim Start. Module mit niedriger Priorität werden zuerst gestartet und zuletzt angehalten. Das Syslogd-Modul muss daher die Priorität 0 haben.<br /> </td> 
    <td> Kurz<br /> </td> 
    <td> 10<br /> </td> 
   </tr> 
@@ -1226,7 +1226,7 @@ Weitere Informationen finden Sie unter [Aktivieren der E-Mail-Archivierung (On-P
   </tr> 
   <tr> 
    <td> smtpEnableTLS<br /> </td> 
-   <td> SMTPS-Unterstützung aktivieren : Aktiviert den Versand von E-Mails im abgesicherten Modus (STARTTLS/SMTPS), wenn er vom Remote-Server unterstützt wird.<br /> </td> 
+   <td> SMTPS-Unterstützung aktivieren: Aktiviert den Versand von E-Mails im abgesicherten Modus (STARTTLS/SMTPS), wenn er vom Remote-Server unterstützt wird.<br /> </td> 
    <td> Boolesch<br /> </td> 
    <td> false<br /> </td> 
   </tr> 
@@ -1253,7 +1253,7 @@ Weitere Informationen finden Sie unter [Aktivieren der E-Mail-Archivierung (On-P
 
 ## inMail {#inmail}
 
-Im Folgenden finden Sie die verschiedenen Parameter des **inMail**-Knotens. Dies ist die Konfiguration des Moduls zur Verwaltung eingehender E-Mails.
+Im Folgenden finden Sie die verschiedenen Parameter des Knotens **inMail**. Dies ist die Konfiguration des Moduls zur Verwaltung eingehender E-Mails.
 
 <table> 
  <thead> 
@@ -1281,7 +1281,7 @@ Im Folgenden finden Sie die verschiedenen Parameter des **inMail**-Knotens. Dies
    <td> checkInstanceName<br /> </td> 
    <td> Instanzname überprüfen: Wenn „true“, muss der in den Message-ID-Headern enthaltene Name der Adobe Campaign-Instanz mit dem der aktuellen Instanz übereinstimmen. <br /> </td> 
    <td> Boolesch<br /> </td> 
-   <td> Ja<br /> </td> 
+   <td> true<br /> </td> 
   </tr> 
   <tr> 
    <td> defaultForwardAddress<br /> </td> 
@@ -1321,25 +1321,25 @@ Im Folgenden finden Sie die verschiedenen Parameter des **inMail**-Knotens. Dies
   </tr> 
   <tr> 
    <td> maxMsgPerSession<br /> </td> 
-   <td> Maximale Anzahl an Nachrichten, die während einer POP3-Sitzung gelesen werden können.<br /> </td> 
+   <td> Maximale Anzahl an Nachrichten, die während einer POP3-Sitzung gelesen werden sollen.<br /> </td> 
    <td> Lang<br /> </td> 
    <td> 200<br /> </td> 
   </tr> 
   <tr> 
    <td> maxProcessMemoryAlertMb<br /> </td> 
-   <td> Warnhinweis bezüglich des Speicherverbrauchs: Warnhinweis bezüglich der RAM-Menge, die von einem bestimmten Prozess verbraucht wird (in MB)<br /> </td> 
+   <td> Warnhinweis bezüglich des Speicherverbrauchs: Warnhinweis bezüglich der RAM-Menge, die von einem bestimmten Prozess verbraucht wird (in MB).<br /> </td> 
    <td> Lang<br /> </td> 
    <td> 1800<br /> </td> 
   </tr> 
   <tr> 
    <td> maxProcessMemoryWarningMb<br /> </td> 
-   <td> Warnung bezüglich des Speicherverbrauchs: Warnung bezüglich des RAM-Verbrauchs (in MB) durch einen bestimmten Prozess.<br /> </td> 
+   <td> Warnung bezüglich des Speicherverbrauchs: Warnung bezüglich der RAM-Menge, die von einem bestimmten Prozess verbraucht wird (in MB).<br /> </td> 
    <td> Lang<br /> </td> 
    <td> 1600<br /> </td> 
   </tr> 
   <tr> 
    <td> maxSessionTTLSec<br /> </td> 
-   <td> Sitzungsdauer: Maximale Dauer einer Nachrichtenverarbeitungssitzung.<br /> </td> 
+   <td> Sitzungsdauer: Maximale Dauer der Nachrichtenverarbeitungssitzung.<br /> </td> 
    <td> Lang<br /> </td> 
    <td> 100<br /> </td> 
   </tr> 
@@ -1369,13 +1369,13 @@ Im Folgenden finden Sie die verschiedenen Parameter des **inMail**-Knotens. Dies
   </tr> 
   <tr> 
    <td> reloadPeriodSec<br /> </td> 
-   <td> Intervall, in der die Konten neu geladen werden, die abgefragt werden sollen.<br /> </td> 
+   <td> Intervall, in der Konten erneut abgefragt werden.<br /> </td> 
    <td> Lang<br /> </td> 
    <td> 600<br /> </td> 
   </tr> 
   <tr> 
    <td> runLevel<br /> </td> 
-   <td> Priorität beim Start. Module mit niedriger Priorität werden zuerst gestartet und zuletzt angehalten. Das Syslogd-Modul muss daher die Priorität 0.<br /> haben </td> 
+   <td> Priorität beim Start. Module mit niedriger Priorität werden zuerst gestartet und zuletzt angehalten. Das Syslogd-Modul muss daher die Priorität 0 haben.<br /> </td> 
    <td> Kurz<br /> </td> 
    <td> 10<br /> </td> 
   </tr> 
@@ -1384,7 +1384,7 @@ Im Folgenden finden Sie die verschiedenen Parameter des **inMail**-Knotens. Dies
 
 ### msgDump {#msgdump}
 
-Konfigurieren **im Knoten inMail > msgDump** die folgenden Parameter. Dies ist die Konfiguration des Speicherauszugs verarbeiteter Nachrichten.
+Konfigurieren Sie im Knoten **inMail > msgDump** die folgenden Parameter. Dies ist die Konfiguration des Speicherauszugs verarbeiteter Nachrichten.
 
 <table> 
  <thead> 
@@ -1397,7 +1397,7 @@ Konfigurieren **im Knoten inMail > msgDump** die folgenden Parameter. Dies ist d
  </thead> 
  <tbody> 
   <tr> 
-   <td> Speicherauszug<br /> </td> 
+   <td> Dump<br /> </td> 
    <td> Speichert alle eingehenden Nachrichten im Textformat. <br /> </td> 
    <td> Boolesch<br /> </td> 
    <td> false<br /> </td> 
@@ -1413,9 +1413,9 @@ Konfigurieren **im Knoten inMail > msgDump** die folgenden Parameter. Dies ist d
 
 ## Interaktionen {#interactiond}
 
-Im Folgenden finden Sie die verschiedenen Parameter des **interactiond**-Knotens. Dies ist die Konfiguration des Schreib-Daemon für eingehende Interaction-Ereignisse.
+Im Folgenden finden Sie die verschiedenen Parameter des Knotens **interactiond**. Dies ist die Konfiguration des Schreib-Daemon für eingehende Interaction-Ereignisse.
 
-Weitere Informationen finden Sie unter [Interaction - Datenpuffer](../../installation/using/interaction-data-buffer.md).
+Weitere Informationen finden Sie unter [Interaktion - Datenpuffer](../../installation/using/interaction-data-buffer.md).
 
 <table> 
  <thead> 
@@ -1447,19 +1447,19 @@ Weitere Informationen finden Sie unter [Interaction - Datenpuffer](../../install
   </tr> 
   <tr> 
    <td> initScript<br /> </td> 
-   <td> ID der JavaScript, die beim Starten des Prozesses ausgeführt werden soll<br /> </td> 
+   <td> ID der beim Starten des Prozesses auszuführenden JavaScript<br /> </td> 
    <td> String <br /> </td> 
    <td> <br /> </td> 
   </tr> 
   <tr> 
    <td> maxProcessMemoryAlertMb<br /> </td> 
-   <td> Warnhinweis bezüglich des Speicherverbrauchs: Warnhinweis bezüglich der RAM-Menge, die von einem bestimmten Prozess verbraucht wird (in MB)<br /> </td> 
+   <td> Warnhinweis bezüglich des Speicherverbrauchs: Warnhinweis bezüglich der RAM-Menge, die von einem bestimmten Prozess verbraucht wird (in MB).<br /> </td> 
    <td> Lang<br /> </td> 
    <td> 1800<br /> </td> 
   </tr> 
   <tr> 
    <td> maxProcessMemoryWarningMb<br /> </td> 
-   <td> Warnung bezüglich des Speicherverbrauchs: Warnung bezüglich des RAM-Verbrauchs (in MB) durch einen bestimmten Prozess.<br /> </td> 
+   <td> Warnung bezüglich des Speicherverbrauchs: Warnung bezüglich der RAM-Menge, die von einem bestimmten Prozess verbraucht wird (in MB).<br /> </td> 
    <td> Lang<br /> </td> 
    <td> 1600<br /> </td> 
   </tr> 
@@ -1483,19 +1483,19 @@ Weitere Informationen finden Sie unter [Interaction - Datenpuffer](../../install
   </tr> 
   <tr> 
    <td> runLevel<br /> </td> 
-   <td> Priorität beim Start. Module mit niedriger Priorität werden zuerst gestartet und zuletzt angehalten. Das Syslogd-Modul muss daher die Priorität 0.<br /> haben </td> 
+   <td> Priorität beim Start. Module mit niedriger Priorität werden zuerst gestartet und zuletzt angehalten. Das Syslogd-Modul muss daher die Priorität 0 haben.<br /> </td> 
    <td> Kurz<br /> </td> 
    <td> 10<br /> </td> 
   </tr> 
   <tr> 
    <td> statsPeriod<br /> </td> 
-   <td> Aggregationsdauer in Sekunden für die Antwortzeit-Statistiken. 0 bedeutet, dass die Speicherung der Statistiken deaktiviert wurde.<br /> </td> 
+   <td> Aggregationsdauer in Sekunden für die Antwortzeit-Statistiken. 0 bedeutet, dass der Statistikspeicher deaktiviert wurde.<br /> </td> 
    <td> Lang<br /> </td> 
    <td> 600<br /> </td> 
   </tr> 
   <tr> 
    <td> targetKeySize<br /> </td> 
-   <td> Max. Anzahl der Zeichen, die im gemeinsamen Speicher zur Identifizierung von Personen gespeichert sind.<br /> </td> 
+   <td> Max. Anzahl der im gemeinsamen Speicher gespeicherten Zeichen zur Identifizierung von Personen.<br /> </td> 
    <td> Lang<br /> </td> 
    <td> 16<br /> </td> 
   </tr> 
@@ -1520,7 +1520,7 @@ Im Folgenden finden Sie die verschiedenen Parameter des **mta**-Knotens. Dies is
    <td> args<br /> </td> 
    <td> Startparameter<br /> </td> 
    <td> String <br /> </td> 
-   <td> '-tracefilter:nlmta' <br /> </td> 
+   <td> '-traceFilter:nlmta' <br /> </td> 
   </tr> 
   <tr> 
    <td> autoStart<br /> </td> 
@@ -1560,9 +1560,9 @@ Im Folgenden finden Sie die verschiedenen Parameter des **mta**-Knotens. Dies is
   </tr> 
   <tr> 
    <td> logEmailErrors<br /> </td> 
-   <td> Erzeugt Fehlerstatistiken und speichert sie in der Datenbank.<br /> </td> 
+   <td> Fehlerstatistiken generieren und in der Datenbank speichern.<br /> </td> 
    <td> Boolesch<br /> </td> 
-   <td> Ja<br /> </td> 
+   <td> true<br /> </td> 
   </tr> 
   <tr> 
    <td> logLevel<br /> </td> 
@@ -1578,25 +1578,25 @@ Im Folgenden finden Sie die verschiedenen Parameter des **mta**-Knotens. Dies is
   </tr> 
   <tr> 
    <td> maxProcessMemoryAlertMb<br /> </td> 
-   <td> Warnhinweis bezüglich des Speicherverbrauchs: Warnhinweis bezüglich der RAM-Menge, die von einem bestimmten Prozess verbraucht wird (in MB)<br /> </td> 
+   <td> Warnhinweis bezüglich des Speicherverbrauchs: Warnhinweis bezüglich der RAM-Menge, die von einem bestimmten Prozess verbraucht wird (in MB).<br /> </td> 
    <td> Lang<br /> </td> 
    <td> 1800<br /> </td> 
   </tr> 
   <tr> 
    <td> maxProcessMemoryWarningMb<br /> </td> 
-   <td> Warnung bezüglich des Speicherverbrauchs: Warnung bezüglich des RAM-Verbrauchs (in MB) durch einen bestimmten Prozess.<br /> </td> 
+   <td> Warnung bezüglich des Speicherverbrauchs: Warnung bezüglich der RAM-Menge, die von einem bestimmten Prozess verbraucht wird (in MB).<br /> </td> 
    <td> Lang<br /> </td> 
    <td> 1600<br /> </td> 
   </tr> 
   <tr> 
    <td> minConnectionsToLog<br /> </td> 
-   <td> Zu berücksichtigender Verbindungsschwellenwert Fehlerstatistiken werden für einen bestimmten Pfad nicht erzeugt, wenn die Gesamtzahl an Verbindungen seit der von errorPeriodSec bestimmten Dauer streng kleiner als diese Schwelle ist.<br /> </td> 
+   <td> Zu berücksichtigender Verbindungsschwellenwert Fehlerstatistiken werden für einen bestimmten Pfad nicht generiert, wenn die Gesamtzahl an Verbindungen seit der von errorPeriodSec bestimmten Dauer streng kleiner als diese Schwelle ist.<br /> </td> 
    <td> Lang<br /> </td> 
    <td> 100<br /> </td> 
   </tr> 
   <tr> 
    <td> minErrorsToLog<br /> </td> 
-   <td> Zu berücksichtigender Fehlerschwellenwert: Fehlerstatistiken werden für einen bestimmten Pfad nicht erzeugt, wenn die Gesamtzahl an Fehlern seit der von errorPeriodSec bestimmten Dauer streng kleiner als diese Schwelle ist.<br /> </td> 
+   <td> Zu berücksichtigender Fehlerschwellenwert: Fehlerstatistiken werden für einen bestimmten Pfad nicht generiert, wenn die Gesamtzahl an Fehlern seit der von errorPeriodSec bestimmten Dauer streng kleiner als diese Schwelle ist.<br /> </td> 
    <td> Lang<br /> </td> 
    <td> 1<br /> </td> 
   </tr> 
@@ -1620,7 +1620,7 @@ Im Folgenden finden Sie die verschiedenen Parameter des **mta**-Knotens. Dies is
   </tr> 
   <tr> 
    <td> purgeDataLogDelay<br /> </td> 
-   <td> Verzögerung vor dem Löschen archivierter E-Mails: Anzahl der Tage, nach denen archivierte E-Mails in dem in dataLogPath angegebenen Verzeichnis gelöscht werden.<br /> </td> 
+   <td> Verzögerung vor dem Löschen archivierter E-Mails: Die Anzahl der Tage, nach denen archivierte E-Mails in dem in dataLogPath angegebenen Verzeichnis gelöscht werden.<br /> </td> 
    <td> Lang<br /> </td> 
    <td> 15<br /> </td> 
   </tr> 
@@ -1628,19 +1628,19 @@ Im Folgenden finden Sie die verschiedenen Parameter des **mta**-Knotens. Dies is
    <td> retryLostMessages<br /> </td> 
    <td> Verlorene Nachrichten erneut versuchen: Versandkontingente werden erneut versucht, wenn der untergeordnete Prozess tot ist.<br /> </td> 
    <td> Boolesch<br /> </td> 
-   <td> Ja<br /> </td> 
+   <td> true<br /> </td> 
   </tr> 
   <tr> 
    <td> runLevel<br /> </td> 
-   <td> Priorität beim Start. Module mit niedriger Priorität werden zuerst gestartet und zuletzt angehalten. Das Syslogd-Modul muss daher die Priorität 0.<br /> haben </td> 
+   <td> Priorität beim Start. Module mit niedriger Priorität werden zuerst gestartet und zuletzt angehalten. Das Syslogd-Modul muss daher die Priorität 0 haben.<br /> </td> 
    <td> Kurz<br /> </td> 
    <td> 10<br /> </td> 
   </tr> 
   <tr> 
    <td> signEmailLinks<br /> </td> 
-   <td> Aktivieren Sie den Signaturmechanismus. Dies verbessert die Sicherheit beim Tracking von Links in E-Mails.<br /> </td> 
+   <td> Aktivieren Sie den Signaturmechanismus. Dies verbessert die Sicherheit bei Tracking-Links in E-Mails.<br /> </td> 
    <td> Boolesch<br /> </td> 
-   <td> Ja<br /> </td> 
+   <td> true<br /> </td> 
   </tr>
   <tr> 
    <td> statServerAddress<br /> </td> 
@@ -1653,13 +1653,13 @@ Im Folgenden finden Sie die verschiedenen Parameter des **mta**-Knotens. Dies is
       <br /> 
      </td> 
    <td> String <br /> </td> 
-   <td> Wenn nicht anders angegeben, lautet der Standardport 7777.<br /> </td> 
+   <td> Wenn nicht anders definiert, lautet der Standardport 7777.<br /> </td> 
   </tr> 
   <tr> 
    <td> statServerTLSSupport<br /> </td> 
-   <td> TLS nach Domain aktivieren: Aktiviert die per MX konfigurierbare TLS (erfordert einen aktualisierten Statistikserver).<br /> </td> 
+   <td> TLS nach Domain aktivieren: Aktiviert das von MX konfigurierbare TLS (erfordert einen aktualisierten Statistikserver).<br /> </td> 
    <td> Boolesch<br /> </td> 
-   <td> wahre <br /> </td> 
+   <td> Wahr <br /> </td> 
   </tr> 
   <!--
   tr> 
@@ -1671,19 +1671,19 @@ Im Folgenden finden Sie die verschiedenen Parameter des **mta**-Knotens. Dies is
   --> 
   <tr> 
    <td> useMomentum<br /> </td> 
-   <td> Wenn dies auf „true“ festgelegt ist, verwendet Ihre Instanz den <a href="../../delivery/using/sending-with-enhanced-mta.md" target="_blank">Enhanced MTA</a>.<br /> </td> 
+   <td> Wenn auf „true“ gesetzt, verwendet Ihre Instanz den <a href="../../delivery/using/sending-with-enhanced-mta.md" target="_blank">Enhanced MTA</a>.<br />. </td> 
    <td> Boolesch<br /> </td> 
    <td> <br /> </td>b 
   </tr>
   <tr> 
    <td> verifyMode<br /> </td> 
-   <td> Überprüfungsmodus: Aktiviert den Überprüfungsmodus (keine physische Übertragung von Nachrichten; wird für Simulationen und Tests verwendet).<br /> </td> 
+   <td> Überprüfungsmodus: Aktiviert den Überprüfungsmodus (keine physische Übertragung von Nachrichten; wird für Simulation und Tests verwendet).<br /> </td> 
    <td> Boolesch<br /> </td> 
    <td> false<br /> </td> 
   </tr> 
   <tr> 
-   <td> workingPath<br /> </td> 
-   <td> Arbeitsverzeichnis : Speicherort der temporären Dateien, die vom MTA zur Kommunikation mit den untergeordneten Prozessen verwendet werden.<br /> </td> 
+   <td> WorkingPath<br /> </td> 
+   <td> Arbeitsverzeichnis: Speicherort der temporären Dateien, die vom MTA zur Kommunikation mit den untergeordneten Prozessen verwendet werden.<br /> </td> 
    <td> String <br /> </td> 
    <td> '$(XTK_INSTALL_DIR)/var/$(INSTANCE_NAME)/mta/' <br /> </td> 
   </tr> 
@@ -1698,7 +1698,7 @@ Im Folgenden finden Sie die verschiedenen Parameter des **mta**-Knotens. Dies is
 
 ### cache {#cache}
 
-Konfigurieren Sie im **cache**-Knoten die folgenden Parameter. Dies ist die Konfiguration des lokalen Datei-Caches.
+Konfigurieren Sie im Knoten **cache** die folgenden Parameter. Dies ist die Konfiguration des lokalen Datei-Caches.
 
 <table> 
  <thead> 
@@ -1733,11 +1733,11 @@ Konfigurieren Sie im **cache**-Knoten die folgenden Parameter. Dies ist die Konf
 
 ### weiterleiten {#relay}
 
-Konfigurieren **im Knoten** mta > relais“ die folgenden Parameter. Dies ist die Konfiguration des Mailservers für den Nachrichtenversand.
+Konfigurieren Sie im Knoten **mta > relais** die folgenden Parameter. Dies ist die Konfiguration des Mailservers für den Nachrichtenversand.
 
 Die Liste wird wie eine MX-Liste gehandhabt, die von einer MX-DNS-Abfrage zurückgegeben wird. Normalerweise wird die erste MX verwendet, solange sie verfügbar ist, dann wird die nächste verwendet usw.
 
-Weitere Informationen finden Sie unter [SMTP-](../../installation/using/configuring-campaign-server.md#smtp-relay).
+Weitere Informationen finden Sie unter [SMTP-Relais](../../installation/using/configuring-campaign-server.md#smtp-relay).
 
 <table> 
  <thead> 
@@ -1766,7 +1766,7 @@ Weitere Informationen finden Sie unter [SMTP-](../../installation/using/configur
 
 ### Vorlage {#master}
 
-Konfigurieren **im Knoten** mta > master“ die folgenden Parameter. Dies ist die Konfiguration des Haupt-Servers.
+Konfigurieren Sie im Knoten **mta > master** die folgenden Parameter. Dies ist die Konfiguration des Haupt-Servers.
 
 Weitere Informationen finden Sie in diesem [Abschnitt](../../installation/using/configuring-campaign-server.md#mta-child-processes).
 
@@ -1800,7 +1800,7 @@ Weitere Informationen finden Sie in diesem [Abschnitt](../../installation/using/
   </tr> 
   <tr> 
    <td> maxSpareServers<br /> </td> 
-   <td> Maximale Anzahl an untergeordneten Servern Stellt die maximale Anzahl an laufenden Servern dar. Es wird empfohlen, diese Zahl auf ein Optimum zu beschränken, das mit den Speicherressourcen des Servers kompatibel ist. Dies kann während eines Versands überprüft werden. Der belegte Speicher sollte ein Drittel des verfügbaren physischen Speichers nicht überschreiten, da andernfalls der Swap verwendet wird. Siehe <a href="../../installation/using/configuring-campaign-server.md#mta-child-processes" target="_blank">Untergeordnete MTA-Prozesse</a>.<br /> </td> 
+   <td> Maximale Anzahl an untergeordneten Servern Stellt die maximale Anzahl an laufenden Servern dar. Es wird empfohlen, diese Zahl auf ein Optimum zu beschränken, das mit den Speicherressourcen des Servers kompatibel ist. Dies kann während eines Versands überprüft werden. Der belegte Speicher sollte ein Drittel des verfügbaren physischen Speichers nicht überschreiten, da andernfalls der Swap verwendet wird. Siehe <a href="../../installation/using/configuring-campaign-server.md#mta-child-processes" target="_blank">untergeordnete MTA-Prozesse</a>.<br /> </td> 
    <td> Lang<br /> </td> 
    <td> 2<br /> </td> 
   </tr> 
@@ -1812,7 +1812,7 @@ Weitere Informationen finden Sie in diesem [Abschnitt](../../installation/using/
   </tr> 
   <tr> 
    <td> startSpareServers<br /> </td> 
-   <td> Anzahl an untergeordneten Servern beim Start Die Anzahl der untergeordneten Server wird dynamisch überwacht. Beim Starten des MTAs werden so viele untergeordnete Server erstellt, wie in diesem Wert angegeben. Normalerweise können untergeordnete Server nicht schneller als ein Server pro Sekunde gestartet werden, um Host-Ressourcen zu sparen. Beim Start des MTAs wird diese Einschränkung jedoch aufgehoben, sodass untergeordnete Server so bald wie möglich verfügbar sind.<br /> </td> 
+   <td> Anzahl an untergeordneten Servern beim Start Die Anzahl der untergeordneten Server wird dynamisch überwacht. Beim Starten des MTAs werden so viele untergeordnete Server erstellt, wie in diesem Wert angegeben. Normalerweise können untergeordnete Server nicht schneller als ein Server pro Sekunde gestartet werden, um Host-Ressourcen zu sparen. Wenn der MTA jedoch gestartet wird, wird diese Einschränkung außer Kraft gesetzt, sodass untergeordnete Server so bald wie möglich verfügbar sind.<br /> </td> 
    <td> Lang<br /> </td> 
    <td> 0<br /> </td> 
   </tr> 
@@ -1821,7 +1821,7 @@ Weitere Informationen finden Sie in diesem [Abschnitt](../../installation/using/
 
 ### Kind {#child}
 
-Konfigurieren Sie im Knoten **mta >** untergeordnet“ die folgenden Parameter. Dies ist die Konfiguration untergeordneter Server.
+Konfigurieren Sie im Knoten **mta > child** die folgenden Parameter. Dies ist die Konfiguration untergeordneter Server.
 
 Weitere Informationen finden Sie unter [Optimierung des E-Mail-Versands](../../installation/using/email-deliverability.md#email-sending-optimization).
 
@@ -1837,7 +1837,7 @@ Weitere Informationen finden Sie unter [Optimierung des E-Mail-Versands](../../i
  <tbody> 
   <tr> 
    <td> extraArgs<br /> </td> 
-   <td> Optionale <br /> für Befehlszeilenargumente </td> 
+   <td> Optionale Befehlszeilenargumente <br /> </td> 
    <td> String <br /> </td> 
    <td> <br /> </td> 
   </tr> 
@@ -1849,7 +1849,7 @@ Weitere Informationen finden Sie unter [Optimierung des E-Mail-Versands](../../i
   </tr> 
   <tr> 
    <td> maxAgeSec<br /> </td> 
-   <td> Maximale Rückhaltedauer einer Nachricht Wenn eine vorbereitete Nachricht aufgrund einer Drosselung nicht gesendet werden konnte oder keine Verbindung zum Ziel-MTA herstellen konnte, wird die Nachricht abgebrochen und beim nächsten Versuch verarbeitet.<br /> </td> 
+   <td> Maximale Rückhaltedauer einer Nachricht Wenn eine vorbereitete Nachricht aufgrund von Einschränkungen nicht gesendet werden konnte oder keine Verbindung zum Ziel-MTA herstellen konnte, wird die Nachricht abgebrochen und beim nächsten Versuch verarbeitet.<br /> </td> 
    <td> Lang<br /> </td> 
    <td> 600<br /> </td> 
   </tr> 
@@ -1898,7 +1898,7 @@ Weitere Informationen finden Sie unter [Optimierung des E-Mail-Versands](../../i
  </tbody> 
 </table>
 
-Konfigurieren **im Knoten mta > child > smtp** die folgenden Parameter. Dies ist die Konfiguration von SMTP-Sitzungen.
+Konfigurieren Sie im Knoten **mta > child > smtp** die folgenden Parameter. Dies ist die Konfiguration von SMTP-Sitzungen.
 
 <table> 
  <thead> 
@@ -1924,7 +1924,7 @@ Konfigurieren **im Knoten mta > child > smtp** die folgenden Parameter. Dies ist
   </tr> 
   <tr> 
    <td> initialDelaySec<br /> </td> 
-   <td> Anfangswartezeit vor einem erneuten Verbindungsversuch. Diese Verzögerung wird bei Verbindungsfehlern verdoppelt.<br /> </td> 
+   <td> Anfangswartezeit vor einem erneuten Verbindungsversuch. Diese Verzögerung verdoppelt sich bei jedem Verbindungsfehler.<br /> </td> 
    <td> Lang<br /> </td> 
    <td> 4<br /> </td> 
   </tr> 
@@ -1939,7 +1939,7 @@ Konfigurieren **im Knoten mta > child > smtp** die folgenden Parameter. Dies ist
 
 Konfigurieren Sie im Knoten **mta > child > smtp > IPAffinity** die folgenden Parameter. Dies ist die Konfiguration der Verwaltung von IP-Adressaffinitäten für optimierten ausgehenden SMTP-Traffic.
 
-Weitere Informationen finden Sie unter [Liste der zu verwendenden IP](../../installation/using/email-deliverability.md#list-of-ip-addresses-to-use) und [Verwalten des ausgehenden SMTP-Traffics mit Affinitäten](../../installation/using/configuring-campaign-server.md#managing-outbound-smtp-traffic-with-affinities).
+Weitere Informationen finden Sie unter [Liste der zu verwendenden IP-Adressen](../../installation/using/email-deliverability.md#list-of-ip-addresses-to-use) und [Verwalten des ausgehenden SMTP-Traffics mit Affinitäten](../../installation/using/configuring-campaign-server.md#managing-outbound-smtp-traffic-with-affinities).
 
 <table> 
  <thead> 
@@ -1957,15 +1957,15 @@ Weitere Informationen finden Sie unter [Liste der zu verwendenden IP](../../inst
   </tr> 
   <tr> 
    <td> Name<br /> </td> 
-   <td> Logischer Name: Namen, die von Benutzern mit der Affinität verknüpft werden. Namen werden durch Semikolons getrennt<br /> </td> 
+   <td> Logischer Name: Namen, die von Benutzern mit der Affinität verknüpft werden. Namen werden durch Semikolons getrennt.<br /> </td> 
    <td> String <br /> </td> 
   </tr> 
  </tbody> 
 </table>
 
-Konfigurieren **im Knoten mta > child > smtp > IP** die folgenden Parameter.
+Konfigurieren Sie im Knoten **mta > child > smtp > IP** die folgenden Parameter.
 
-Weitere Informationen finden Sie unter [Liste der zu verwendenden IP](../../installation/using/email-deliverability.md#list-of-ip-addresses-to-use).
+Weitere Informationen finden Sie in der [Liste der zu verwendenden IP-Adressen](../../installation/using/email-deliverability.md#list-of-ip-addresses-to-use).
 
 <table> 
  <thead> 
@@ -1987,8 +1987,8 @@ Weitere Informationen finden Sie unter [Liste der zu verwendenden IP](../../inst
    <td> Lang<br /> </td> 
   </tr> 
   <tr> 
-   <td> Gewicht<br /> </td> 
-   <td> Gibt die Verwendungsfrequenz dieser IP-Adresse im Vergleich zu anderen IP-Adressen an (höhere Gewichtung führt zu höheren Frequenzen).<br /> </td> 
+   <td> Gewichtung<br /> </td> 
+   <td> Gibt die Benutzungshäufigkeit für diese IP im Vergleich zu anderen IPs an (höhere Gewichtungen führen zu höheren Häufigkeiten).<br /> </td> 
    <td> Lang<br /> </td> 
   </tr> 
   <tr> 
@@ -1998,7 +1998,7 @@ Weitere Informationen finden Sie unter [Liste der zu verwendenden IP](../../inst
   </tr> 
   <tr> 
    <td> excludeDomains<br /> </td> 
-   <td> Maske für auszuschließende Domains, durch Kommata getrennt<br /> </td> 
+   <td> Liste der auszuschließenden Domain-Masken, durch Kommata getrennt.<br /> </td> 
    <td> String <br /> </td> 
   </tr> 
   <tr> 
@@ -2011,7 +2011,7 @@ Weitere Informationen finden Sie unter [Liste der zu verwendenden IP](../../inst
 
 ## NMAC {#nmac}
 
-Im Folgenden finden Sie die verschiedenen Parameter des **nmac**-Knotens. Dies ist die Konfiguration von für Push-Benachrichtigungs-Sendungen.
+Im Folgenden finden Sie die verschiedenen Parameter des Knotens **nmac**. Dies ist die Konfiguration von für Push-Benachrichtigungs-Sendungen.
 
 <table> 
  <thead> 
@@ -2025,7 +2025,7 @@ Im Folgenden finden Sie die verschiedenen Parameter des **nmac**-Knotens. Dies i
  <tbody> 
   <tr> 
    <td> useHTTPProxy<br /> </td> 
-   <td> Verwenden Sie den in shared/proxyHTTP definierten HTTP-Proxy. <br /> </td> 
+   <td> Use HTTP proxy defined in shared/proxyHTTP. <br /> </td> 
    <td> Boolesch<br /> </td> 
    <td> false<br /> </td> 
   </tr> 
@@ -2034,7 +2034,7 @@ Im Folgenden finden Sie die verschiedenen Parameter des **nmac**-Knotens. Dies i
 
 ### weiterleiten {#relay-1}
 
-Im Folgenden finden Sie die verschiedenen Parameter des **nmac >**. Dadurch wird die Verwendung eines Relais für den Nachrichtenversand konfiguriert (iOS-HTTP2-Connector).
+Im Folgenden finden Sie die verschiedenen Parameter des Knotens **nmac > relais**. Dadurch wird die Verwendung eines Relais für den Nachrichtenversand konfiguriert (iOS-HTTP2-Connector).
 
 <table> 
  <thead> 
@@ -2069,7 +2069,7 @@ Im Folgenden finden Sie die verschiedenen Parameter des **nmac >**. Dadurch wird
 
 ## Pipeline {#pipelined}
 
-Im Folgenden finden Sie die verschiedenen Parameter **Knotens &quot;**&quot;. Dies ist die Konfiguration des Ereignisverarbeitungsmoduls für Pipeline-Services.
+Im Folgenden finden Sie die verschiedenen Parameter des **Pipelined**-Knotens. Dies ist die Konfiguration des Ereignisverarbeitungsmoduls für Pipeline-Services.
 
 <table> 
  <thead> 
@@ -2101,13 +2101,13 @@ Im Folgenden finden Sie die verschiedenen Parameter **Knotens &quot;**&quot;. Di
   </tr> 
   <tr> 
    <td> authPrivateKey<br /> </td> 
-   <td> Privater Schlüssel für den Erhalt der Token (in AES mit der Option XtkKey verschlüsselt).<br /> </td> 
+   <td> Privater Schlüssel zum Abrufen von Token (in AES mit der Option XtkKey verschlüsselt).<br /> </td> 
    <td> String <br /> </td> 
    <td> <br /> </td> 
   </tr> 
   <tr> 
    <td> autoStart<br /> </td> 
-   <td> Automatischer <br /> </td> 
+   <td> Automatischer Start <br /> </td> 
    <td> Boolesch<br /> </td> 
    <td> false<br /> </td> 
   </tr> 
@@ -2143,19 +2143,19 @@ Im Folgenden finden Sie die verschiedenen Parameter **Knotens &quot;**&quot;. Di
   </tr> 
   <tr> 
    <td> maxProcessMemoryAlertMb<br /> </td> 
-   <td> Warnhinweis bezüglich des Speicherverbrauchs: Warnhinweis bezüglich der RAM-Menge, die von einem bestimmten Prozess verbraucht wird (in MB)<br /> </td> 
+   <td> Warnhinweis bezüglich des Speicherverbrauchs: Warnhinweis bezüglich der RAM-Menge, die von einem bestimmten Prozess verbraucht wird (in MB).<br /> </td> 
    <td> Lang<br /> </td> 
    <td> 1800<br /> </td> 
   </tr> 
   <tr> 
    <td> maxProcessMemoryWarningMb<br /> </td> 
-   <td> Warnung bezüglich des Speicherverbrauchs: Warnung bezüglich des RAM-Verbrauchs (in MB) durch einen bestimmten Prozess.<br /> </td> 
+   <td> Warnung bezüglich des Speicherverbrauchs: Warnung bezüglich der RAM-Menge, die von einem bestimmten Prozess verbraucht wird (in MB).<br /> </td> 
    <td> Lang<br /> </td> 
    <td> 1600<br /> </td> 
   </tr> 
   <tr> 
    <td> monitorServerPort<br /> </td> 
-   <td> Status-Server-Port: HTTP-Server-Port, über den Sie den Status des Prozesses abfragen können. Inaktiv bei 0,<br /> </td> 
+   <td> Status-Server-Port: HTTP-Server-Port, über den Sie den Status des Prozesses abfragen können. Inaktiv, wenn 0.<br /> </td> 
    <td> Lang<br /> </td> 
    <td> 7781<br /> </td> 
   </tr> 
@@ -2167,7 +2167,7 @@ Im Folgenden finden Sie die verschiedenen Parameter **Knotens &quot;**&quot;. Di
   </tr> 
   <tr> 
    <td> pointerFlushPeriodSec<br /> </td> 
-   <td> Zeitspanne vor Speicherung des Zeigers: Der Zeiger wird mindestens einmal während dieses Zeitraums in der Datenbank gespeichert (nützlich bei geringer Aktivität).<br /> </td> 
+   <td> Zeitspanne vor Speicherung des Zeigers: Der Zeiger wird mindestens einmal in diesem Zeitraum in der Datenbank gespeichert (nützlich bei geringer Aktivität).<br /> </td> 
    <td> Lang<br /> </td> 
    <td> 5<br /> </td> 
   </tr> 
@@ -2178,13 +2178,13 @@ Im Folgenden finden Sie die verschiedenen Parameter **Knotens &quot;**&quot;. Di
    <td> '06:00:00' <br /> </td> 
   </tr> 
   <tr> 
-   <td> processingJSThreads<br /> </td> 
-   <td> Anzahl der Threads für die Ereignisverarbeitung mit einem personalisierten JavaScript-Connector.<br /> </td> 
+   <td> ProcessingJSThreads<br /> </td> 
+   <td> Anzahl an Threads für die Ereignisverarbeitung mit einem personalisierten JavaScript-Connector.<br /> </td> 
    <td> Lang<br /> </td> 
    <td> 4<br /> </td> 
   </tr> 
   <tr> 
-   <td> processingThreads<br /> </td> 
+   <td> Verarbeitungs-Threads<br /> </td> 
    <td> Anzahl an Threads für die Ereignisverarbeitung.<br /> </td> 
    <td> Lang<br /> </td> 
    <td> 4<br /> </td> 
@@ -2197,13 +2197,13 @@ Im Folgenden finden Sie die verschiedenen Parameter **Knotens &quot;**&quot;. Di
   </tr> 
   <tr> 
    <td> retryValiditySec<br /> </td> 
-   <td> Nach diesem Zeitraum abbrechen : Ereignis wird abgebrochen, wenn die Verarbeitung nach diesem Zeitraum noch immer fehlschlägt.<br /> </td> 
+   <td> Nach diesem Zeitraum abbrechen: Ereignis abbrechen, wenn die Verarbeitung nach diesem Zeitraum noch immer fehlschlägt.<br /> </td> 
    <td> Lang<br /> </td> 
    <td> 300<br /> </td> 
   </tr> 
   <tr> 
    <td> runLevel<br /> </td> 
-   <td> Priorität beim Start. Module mit niedriger Priorität werden zuerst gestartet und zuletzt angehalten. Das Syslogd-Modul muss daher die Priorität 0.<br /> haben </td> 
+   <td> Priorität beim Start. Module mit niedriger Priorität werden zuerst gestartet und zuletzt angehalten. Das Syslogd-Modul muss daher die Priorität 0 haben.<br /> </td> 
    <td> Kurz<br /> </td> 
    <td> 10<br /> </td> 
   </tr> 
@@ -2212,7 +2212,7 @@ Im Folgenden finden Sie die verschiedenen Parameter **Knotens &quot;**&quot;. Di
 
 ## Reparatur {#repair}
 
-Im Folgenden finden Sie die verschiedenen Parameter **Knotens &quot;**&quot;. Dies ist die Konfiguration des Datenbankreparaturmoduls.
+Im Folgenden finden Sie die verschiedenen Parameter des Knotens **reparieren**. Dies ist die Konfiguration des Datenbankreparaturmoduls.
 
 <table> 
  <thead> 
@@ -2235,9 +2235,9 @@ Im Folgenden finden Sie die verschiedenen Parameter **Knotens &quot;**&quot;. Di
 
 ## Sicherheitszone {#securityzone}
 
-Im Folgenden finden Sie die verschiedenen Parameter des **securityZone**-Knotens.
+Im Folgenden finden Sie die verschiedenen Parameter des Knotens **securityZone**.
 
-Weitere Informationen finden Sie unter [&#x200B; von Sicherheitszonen](../../installation/using/security-zones.md).
+Weitere Informationen finden Sie unter [Definieren von Sicherheitszonen](../../installation/using/security-zones.md).
 
 <table> 
  <thead> 
@@ -2263,7 +2263,7 @@ Weitere Informationen finden Sie unter [&#x200B; von Sicherheitszonen](../../ins
   </tr> 
   <tr> 
    <td> allowHTTP<br /> </td> 
-   <td> Verwendung von HTTP bei der Benutzeranmeldung zulassen.<br /> </td> 
+   <td> Verwendung von HTTP für die Benutzeranmeldung zulassen.<br /> </td> 
    <td> Boolesch<br /> </td> 
    <td> false<br /> </td> 
   </tr> 
@@ -2280,14 +2280,14 @@ Weitere Informationen finden Sie unter [&#x200B; von Sicherheitszonen](../../ins
    <td> false<br /> </td> 
   </tr> 
   <tr> 
-   <td> Bezeichnung<br /> </td> 
-   <td> Bezeichnung<br /> </td> 
+   <td> Bezeichnung <br /> </td> 
+   <td> Bezeichnung <br /> </td> 
    <td> String <br /> </td> 
    <td> NewLabel()<br /> </td> 
   </tr> 
   <tr> 
    <td> Name<br /> </td> 
-   <td> Interner <br /> </td> 
+   <td> Interner Name<br /> </td> 
    <td> String <br /> </td> 
    <td> NewName() <br /> </td> 
   </tr> 
@@ -2333,9 +2333,9 @@ Hier finden Sie die Standardkonfiguration:
 
 ### SubNetwork {#subnetwork}
 
-Im Folgenden finden Sie die verschiedenen Parameter **Knotens „securityZone > subNetwork**.
+Im Folgenden finden Sie die verschiedenen Parameter des Knotens **securityZone > subNetwork**.
 
-Weitere Informationen finden Sie unter [&#x200B; von Sicherheitszonen](../../installation/using/security-zones.md).
+Weitere Informationen finden Sie unter [Definieren von Sicherheitszonen](../../installation/using/security-zones.md).
 
 <table> 
  <thead> 
@@ -2348,8 +2348,8 @@ Weitere Informationen finden Sie unter [&#x200B; von Sicherheitszonen](../../ins
  </thead> 
  <tbody> 
   <tr> 
-   <td> Bezeichnung<br /> </td> 
-   <td> Bezeichnung<br /> </td> 
+   <td> Bezeichnung <br /> </td> 
+   <td> Bezeichnung <br /> </td> 
    <td> String <br /> </td> 
    <td> NewLabel()<br /> </td> 
   </tr> 
@@ -2361,7 +2361,7 @@ Weitere Informationen finden Sie unter [&#x200B; von Sicherheitszonen](../../ins
   </tr> 
   <tr> 
    <td> Name<br /> </td> 
-   <td> Interner <br /> </td> 
+   <td> Interner Name<br /> </td> 
    <td> String <br /> </td> 
    <td> NewName() <br /> </td> 
   </tr> 
@@ -2376,7 +2376,7 @@ Weitere Informationen finden Sie unter [&#x200B; von Sicherheitszonen](../../ins
 
 ## sms {#sms}
 
-Im Folgenden finden Sie die verschiedenen Parameter des **sms**-Knotens. Dies ist die Konfiguration des Verwaltungsmoduls für eingehende SMS.
+Im Folgenden finden Sie die verschiedenen Parameter des Knotens **sms**. Dies ist die Konfiguration des Verwaltungsmoduls für eingehende SMS.
 
 <table> 
  <thead> 
@@ -2420,19 +2420,19 @@ Im Folgenden finden Sie die verschiedenen Parameter des **sms**-Knotens. Dies is
   </tr> 
   <tr> 
    <td> keepAlivePeriod<br /> </td> 
-   <td> Intervall des Kontinuitätsrahmens der Sitzung: max. Intervall in Sekunden zwischen zwei Frames, um anzuzeigen, dass die Empfangssitzung noch aktiviert ist.<br /> </td> 
+   <td> Intervall des Kontinuitätsrahmens der Sitzung: max. Zeitraum in Sekunden zwischen zwei Frames, um anzuzeigen, dass die Empfangssitzung noch aktiviert ist.<br /> </td> 
    <td> Lang<br /> </td> 
    <td> 25<br /> </td> 
   </tr> 
   <tr> 
    <td> maxProcessMemoryAlertMb<br /> </td> 
-   <td> Warnhinweis bezüglich des Speicherverbrauchs: Warnhinweis bezüglich der RAM-Menge, die von einem bestimmten Prozess verbraucht wird (in MB)<br /> </td> 
+   <td> Warnhinweis bezüglich des Speicherverbrauchs: Warnhinweis bezüglich der RAM-Menge, die von einem bestimmten Prozess verbraucht wird (in MB).<br /> </td> 
    <td> Lang<br /> </td> 
    <td> 1800<br /> </td> 
   </tr> 
   <tr> 
    <td> maxProcessMemoryWarningMb<br /> </td> 
-   <td> Warnung bezüglich des Speicherverbrauchs: Warnung bezüglich des RAM-Verbrauchs (in MB) durch einen bestimmten Prozess.<br /> </td> 
+   <td> Warnung bezüglich des Speicherverbrauchs: Warnung bezüglich der RAM-Menge, die von einem bestimmten Prozess verbraucht wird (in MB).<br /> </td> 
    <td> Lang<br /> </td> 
    <td> 1600<br /> </td> 
   </tr> 
@@ -2450,13 +2450,13 @@ Im Folgenden finden Sie die verschiedenen Parameter des **sms**-Knotens. Dies is
   </tr> 
   <tr> 
    <td> reloadPeriod<br /> </td> 
-   <td> Häufigkeit der Kontoneuladung: Häufigkeit der Datenbankneuladung der abzufragenden Konten.<br /> </td> 
+   <td> Häufigkeit der Kontoneuladung: Häufigkeit der Datenbankneuladung von abzurufenden Konten.<br /> </td> 
    <td> Lang<br /> </td> 
    <td> 600<br /> </td> 
   </tr> 
   <tr> 
    <td> runLevel<br /> </td> 
-   <td> Priorität beim Start. Module mit niedriger Priorität werden zuerst gestartet und zuletzt angehalten. Das Syslogd-Modul muss daher die Priorität 0.<br /> haben </td> 
+   <td> Priorität beim Start. Module mit niedriger Priorität werden zuerst gestartet und zuletzt angehalten. Das Syslogd-Modul muss daher die Priorität 0 haben.<br /> </td> 
    <td> Kurz<br /> </td> 
    <td> 10<br /> </td> 
   </tr> 
@@ -2467,8 +2467,8 @@ Im Folgenden finden Sie die verschiedenen Parameter des **sms**-Knotens. Dies is
    <td> 600<br /> </td> 
   </tr> 
   <tr> 
-   <td> Zeitüberschreitung<br /> </td> 
-   <td> Kommunikations-Timeout mit SMS-Gateway.<br /> </td> 
+   <td> Zeitüberschreitung <br /> </td> 
+   <td> Kommunikations-Timeout mit dem SMS-Gateway.<br /> </td> 
    <td> Lang<br /> </td> 
    <td> 300<br /> </td> 
   </tr> 
@@ -2500,7 +2500,7 @@ Im Folgenden finden Sie die verschiedenen Parameter des Knotens **sms > netsize*
 
 ## Bundesland {#stat}
 
-Im Folgenden finden Sie die verschiedenen Parameter des **stat**-Knotens. Dies ist die Konfiguration des Statistikmoduls des MTA.
+Im Folgenden finden Sie die verschiedenen Parameter des Knotens **stat**. Dies ist die Konfiguration des Statistikmoduls des MTA.
 
 <table> 
  <thead> 
@@ -2532,13 +2532,13 @@ Im Folgenden finden Sie die verschiedenen Parameter des **stat**-Knotens. Dies i
   </tr> 
   <tr> 
    <td> maxProcessMemoryAlertMb<br /> </td> 
-   <td> Warnhinweis bezüglich des Speicherverbrauchs: Warnhinweis bezüglich der RAM-Menge, die von einem bestimmten Prozess verbraucht wird (in MB)<br /> </td> 
+   <td> Warnhinweis bezüglich des Speicherverbrauchs: Warnhinweis bezüglich der RAM-Menge, die von einem bestimmten Prozess verbraucht wird (in MB).<br /> </td> 
    <td> Lang<br /> </td> 
    <td> 1800<br /> </td> 
   </tr> 
   <tr> 
    <td> maxProcessMemoryWarningMb<br /> </td> 
-   <td> Warnung bezüglich des Speicherverbrauchs: Warnung bezüglich des RAM-Verbrauchs (in MB) durch einen bestimmten Prozess.<br /> </td> 
+   <td> Warnung bezüglich des Speicherverbrauchs: Warnung bezüglich der RAM-Menge, die von einem bestimmten Prozess verbraucht wird (in MB).<br /> </td> 
    <td> Lang<br /> </td> 
    <td> 1600<br /> </td> 
   </tr> 
@@ -2556,7 +2556,7 @@ Im Folgenden finden Sie die verschiedenen Parameter des **stat**-Knotens. Dies i
   </tr> 
   <tr> 
    <td> runLevel<br /> </td> 
-   <td> Priorität beim Start. Module mit niedriger Priorität werden zuerst gestartet und zuletzt angehalten. Das Syslogd-Modul muss daher die Priorität 0.<br /> haben </td> 
+   <td> Priorität beim Start. Module mit niedriger Priorität werden zuerst gestartet und zuletzt angehalten. Das Syslogd-Modul muss daher die Priorität 0 haben.<br /> </td> 
    <td> Kurz<br /> </td> 
    <td> 10<br /> </td> 
   </tr> 
@@ -2565,7 +2565,7 @@ Im Folgenden finden Sie die verschiedenen Parameter des **stat**-Knotens. Dies i
 
 ## syslogd {#syslogd}
 
-Im Folgenden finden Sie die verschiedenen Parameter des **syslogd**-Knotens. Dies ist die Konfiguration des Log-Management-Moduls.
+Im Folgenden finden Sie die verschiedenen Parameter des Knotens **syslogd**. Dies ist die Konfiguration des Log-Management-Moduls.
 
 <table> 
  <thead> 
@@ -2609,13 +2609,13 @@ Im Folgenden finden Sie die verschiedenen Parameter des **syslogd**-Knotens. Die
   </tr> 
   <tr> 
    <td> maxProcessMemoryAlertMb<br /> </td> 
-   <td> Warnhinweis bezüglich des Speicherverbrauchs: Warnhinweis bezüglich der RAM-Menge, die von einem bestimmten Prozess verbraucht wird (in MB)<br /> </td> 
+   <td> Warnhinweis bezüglich des Speicherverbrauchs: Warnhinweis bezüglich der RAM-Menge, die von einem bestimmten Prozess verbraucht wird (in MB).<br /> </td> 
    <td> Lang<br /> </td> 
    <td> 1800<br /> </td> 
   </tr> 
   <tr> 
    <td> maxProcessMemoryWarningMb<br /> </td> 
-   <td> Warnung bezüglich des Speicherverbrauchs: Warnung bezüglich des RAM-Verbrauchs (in MB) durch einen bestimmten Prozess.<br /> </td> 
+   <td> Warnung bezüglich des Speicherverbrauchs: Warnung bezüglich der RAM-Menge, die von einem bestimmten Prozess verbraucht wird (in MB).<br /> </td> 
    <td> Lang<br /> </td> 
    <td> 1600<br /> </td> 
   </tr> 
@@ -2627,7 +2627,7 @@ Im Folgenden finden Sie die verschiedenen Parameter des **syslogd**-Knotens. Die
   </tr> 
   <tr> 
    <td> runLevel<br /> </td> 
-   <td> Priorität beim Start. Module mit niedriger Priorität werden zuerst gestartet und zuletzt angehalten. Das Syslogd-Modul muss daher die Priorität 0.<br /> haben </td> 
+   <td> Priorität beim Start. Module mit niedriger Priorität werden zuerst gestartet und zuletzt angehalten. Das Syslogd-Modul muss daher die Priorität 0 haben.<br /> </td> 
    <td> Kurz<br /> </td> 
    <td> 10<br /> </td> 
   </tr> 
@@ -2636,7 +2636,7 @@ Im Folgenden finden Sie die verschiedenen Parameter des **syslogd**-Knotens. Die
 
 ## tracking {#tracking}
 
-Im Folgenden finden Sie die verschiedenen Parameter des **tracking**-Knotens. Dies ist die Konfiguration des Tracking-Servers.
+Im Folgenden finden Sie die verschiedenen Parameter des Knotens **Tracking**. Dies ist die Konfiguration des Tracking-Servers.
 
 <table> 
  <thead> 
@@ -2681,7 +2681,7 @@ Im Folgenden finden Sie die verschiedenen Parameter des **tracking**-Knotens. Di
   <tr> 
    <td> errorIgnorePercent<br /> </td> 
    <td> Bis zu X % der Fehler ignorieren: Die Tracking-Indikatoren werden nicht aktualisiert, solange der nicht berücksichtigte Anteil der Journale diesen Wert nicht erreicht. <br /> </td> 
-   <td> byte<br /> </td> 
+   <td> Byte<br /> </td> 
    <td> 1<br /> </td> 
   </tr> 
   <tr> 
@@ -2692,31 +2692,31 @@ Im Folgenden finden Sie die verschiedenen Parameter des **tracking**-Knotens. Di
   </tr> 
   <tr> 
    <td> indicatorsDuration<br /> </td> 
-   <td> Indikatoren berechnen während: Dauer nach dem Gültigkeitsdatum eines Versands, nach der konsolidierte Indikatoren nicht mehr berechnet werden.<br /> </td> 
+   <td> Indikatoren berechnen während: Dauer nach dem Gültigkeitsdatum eines Versands, nach dem konsolidierte Indikatoren nicht mehr berechnet werden.<br /> </td> 
    <td> Lang<br /> </td> 
    <td> 2592000<br /> </td> 
   </tr> 
   <tr> 
    <td> initScript<br /> </td> 
-   <td> ID des JavaScript, der beim Starten des Prozesses ausgeführt werden soll<br /> </td> 
+   <td> ID der beim Starten des Prozesses auszuführenden JavaScript <br /> </td> 
    <td> String <br /> </td> 
    <td> <br /> </td> 
   </tr> 
   <tr> 
    <td> logCountPerRequest<br /> </td> 
-   <td> Anzahl der pro Aufruf des Remote-Trackingservers abgerufenen Logs.<br /> </td> 
+   <td> Anzahl der pro Aufruf an den Remote-Trackingserver angeforderten Logs.<br /> </td> 
    <td> Lang<br /> </td> 
    <td> 1000<br /> </td> 
   </tr> 
   <tr> 
    <td> maxProcessMemoryAlertMb<br /> </td> 
-   <td> Warnhinweis bezüglich des Speicherverbrauchs: Warnhinweis bezüglich der RAM-Menge, die von einem bestimmten Prozess verbraucht wird (in MB)<br /> </td> 
+   <td> Warnhinweis bezüglich des Speicherverbrauchs: Warnhinweis bezüglich der RAM-Menge, die von einem bestimmten Prozess verbraucht wird (in MB).<br /> </td> 
    <td> Lang<br /> </td> 
    <td> 1800<br /> </td> 
   </tr> 
   <tr> 
    <td> maxProcessMemoryWarningMb<br /> </td> 
-   <td> Warnung bezüglich des Speicherverbrauchs: Warnung bezüglich des RAM-Verbrauchs (in MB) durch einen bestimmten Prozess.<br /> </td> 
+   <td> Warnung bezüglich des Speicherverbrauchs: Warnung bezüglich der RAM-Menge, die von einem bestimmten Prozess verbraucht wird (in MB).<br /> </td> 
    <td> Lang<br /> </td> 
    <td> 1600<br /> </td> 
   </tr> 
@@ -2727,7 +2727,7 @@ Im Folgenden finden Sie die verschiedenen Parameter des **tracking**-Knotens. Di
    <td> <br /> </td> 
   </tr> 
   <tr> 
-   <td> phishbowlServiceEndpoint<br /> </td> 
+   <td> PhishbowlServiceEndpoint<br /> </td> 
    <td> Endpunkt für die Integration des Phishbowl-Service-Endpunkts. Dadurch wird die Weiterleitung von fehlerhaften URLs geschützt, die von älteren Builds generiert wurden.<br /> </td> 
    <td> Lang<br /> </td> 
    <td> <br /> </td> 
@@ -2740,14 +2740,14 @@ Im Folgenden finden Sie die verschiedenen Parameter des **tracking**-Knotens. Di
   </tr> 
   <tr> 
    <td> runLevel<br /> </td> 
-   <td> Priorität beim Start. Module mit niedriger Priorität werden zuerst gestartet und zuletzt angehalten. Das Syslogd-Modul muss daher die Priorität 0.<br /> haben </td> 
+   <td> Priorität beim Start. Module mit niedriger Priorität werden zuerst gestartet und zuletzt angehalten. Das Syslogd-Modul muss daher die Priorität 0 haben.<br /> </td> 
    <td> Kurz<br /> </td> 
    <td> 10<br /> </td> 
   </tr> 
   <tr> 
    <td> trackingIgnorePercent<br /> </td> 
-   <td> Bis zu X % des Trackings ignorieren: Die Trackingindikatoren werden nicht aktualisiert, solange der nicht berücksichtigte Anteil an den Journalen diesen Wert nicht erreicht.<br /> </td> 
-   <td> byte<br /> </td> 
+   <td> Bis zu X % des Trackings ignorieren: Die Trackingindikatoren werden erst aktualisiert, wenn das Verhältnis der noch nicht berücksichtigten Journale diesen Wert erreicht.<br /> </td> 
+   <td> Byte<br /> </td> 
    <td> 1<br /> </td> 
   </tr> 
   <tr> 
@@ -2767,7 +2767,7 @@ Im Folgenden finden Sie die verschiedenen Parameter des **tracking**-Knotens. Di
 
 ## trackingLog {#trackinglogd}
 
-Im Folgenden finden Sie die verschiedenen Parameter **Knotens** trackinglogd“. Dies ist die Konfiguration des Schreibdämons für Trackinglogs.
+Im Folgenden finden Sie die verschiedenen Parameter des Knotens **trackinglogd**. Dies ist die Konfiguration des Schreibdämons für Trackinglogs.
 
 <table> 
  <thead> 
@@ -2793,7 +2793,7 @@ Im Folgenden finden Sie die verschiedenen Parameter **Knotens** trackinglogd“.
   </tr> 
   <tr> 
    <td> initScript<br /> </td> 
-   <td> ID des JavaScript, der beim Starten des Prozesses ausgeführt werden soll<br /> </td> 
+   <td> ID der beim Starten des Prozesses auszuführenden JavaScript <br /> </td> 
    <td> String <br /> </td> 
    <td> <br /> </td> 
   </tr> 
@@ -2811,19 +2811,19 @@ Im Folgenden finden Sie die verschiedenen Parameter **Knotens** trackinglogd“.
   </tr> 
   <tr> 
    <td> maxProcessMemoryAlertMb<br /> </td> 
-   <td> Warnhinweis bezüglich des Speicherverbrauchs: Warnhinweis bezüglich der RAM-Menge, die von einem bestimmten Prozess verbraucht wird (in MB)<br /> </td> 
+   <td> Warnhinweis bezüglich des Speicherverbrauchs: Warnhinweis bezüglich der RAM-Menge, die von einem bestimmten Prozess verbraucht wird (in MB).<br /> </td> 
    <td> Lang<br /> </td> 
    <td> 1800<br /> </td> 
   </tr> 
   <tr> 
    <td> maxProcessMemoryWarningMb<br /> </td> 
-   <td> Warnung bezüglich des Speicherverbrauchs: Warnung bezüglich des RAM-Verbrauchs (in MB) durch einen bestimmten Prozess.<br /> </td> 
+   <td> Warnung bezüglich des Speicherverbrauchs: Warnung bezüglich der RAM-Menge, die von einem bestimmten Prozess verbraucht wird (in MB).<br /> </td> 
    <td> Lang<br /> </td> 
    <td> 1600<br /> </td> 
   </tr> 
   <tr> 
    <td> maxSharedLogs<br /> </td> 
-   <td> Maximale Log-Anzahl: Maximale Anzahl von Logs, die im gemeinsamen Speicher gespeichert werden. Darf nicht weniger sein als 10000. <br /> </td> 
+   <td> Maximale Log-Anzahl: Maximale Anzahl von Logs, die im gemeinsamen Speicher gespeichert werden. Darf nicht weniger als 10000 sein. <br /> </td> 
    <td> Lang<br /> </td> 
    <td> 25000<br /> </td> 
   </tr> 
@@ -2841,7 +2841,7 @@ Im Folgenden finden Sie die verschiedenen Parameter **Knotens** trackinglogd“.
   </tr> 
   <tr> 
    <td> runLevel<br /> </td> 
-   <td> Priorität beim Start. Module mit niedriger Priorität werden zuerst gestartet und zuletzt angehalten. Das Syslogd-Modul muss daher die Priorität 0.<br /> haben </td> 
+   <td> Priorität beim Start. Module mit niedriger Priorität werden zuerst gestartet und zuletzt angehalten. Das Syslogd-Modul muss daher die Priorität 0 haben.<br /> </td> 
    <td> Kurz<br /> </td> 
    <td> 10<br /> </td> 
   </tr> 
@@ -2856,7 +2856,7 @@ Im Folgenden finden Sie die verschiedenen Parameter **Knotens** trackinglogd“.
 
 ## Web {#web}
 
-Im Folgenden finden Sie die verschiedenen Parameter des **web**-Knotens. Dies ist die Konfiguration des Web-Moduls.
+Im Folgenden finden Sie die verschiedenen Parameter des Knotens **web**. Dies ist die Konfiguration des Web-Moduls.
 
 Weitere Informationen finden Sie in diesem [Abschnitt](configuring-campaign-server.md#default-port-for-tomcat).
 
@@ -2902,13 +2902,13 @@ Weitere Informationen finden Sie in diesem [Abschnitt](configuring-campaign-serv
   </tr> 
   <tr> 
    <td> controlPort<br /> </td> 
-   <td> Tomcat Listening Control Port: siehe <a href="configure-tomcat.md" target="_blank">Konfigurieren von Tomcat</a>.<br /> </td> 
+   <td> Tomcat Listening Control-Port: siehe <a href="configure-tomcat.md" target="_blank">Konfigurieren von Tomcat</a>.<br /> </td> 
    <td> Kurz<br /> </td> 
    <td> 8005<br /> </td> 
   </tr> 
   <tr> 
    <td> httpPort<br /> </td> 
-   <td> Tomcat HTTP Listening-Port: siehe <a href="configure-tomcat.md" target="_blank">Konfigurieren von Tomcat</a>.<br /> </td> 
+   <td> Tomcat HTTP-Überwachungs-Port: siehe <a href="configure-tomcat.md" target="_blank">Konfigurieren von Tomcat</a>.<br /> </td> 
    <td> Kurz<br /> </td> 
    <td> 8080<br /> </td> 
   </tr> 
@@ -2926,19 +2926,19 @@ Weitere Informationen finden Sie in diesem [Abschnitt](configuring-campaign-serv
   </tr> 
   <tr> 
    <td> maxProcessMemoryAlertMb<br /> </td> 
-   <td> Warnhinweis bezüglich des Speicherverbrauchs: Warnhinweis bezüglich der RAM-Menge, die von einem bestimmten Prozess verbraucht wird (in MB)<br /> </td> 
+   <td> Warnhinweis bezüglich des Speicherverbrauchs: Warnhinweis bezüglich der RAM-Menge, die von einem bestimmten Prozess verbraucht wird (in MB).<br /> </td> 
    <td> Lang<br /> </td> 
    <td> 1800<br /> </td> 
   </tr> 
   <tr> 
    <td> maxProcessMemoryWarningMb<br /> </td> 
-   <td> Warnung bezüglich des Speicherverbrauchs: Warnung bezüglich des RAM-Verbrauchs (in MB) durch einen bestimmten Prozess<br /> </td> 
+   <td> Warnung bezüglich des Speicherverbrauchs: Warnung bezüglich des RAM-Speicherbedarfs (in MB) eines Prozesses<br /> </td> 
    <td> Lang<br /> </td> 
    <td> 1600<br /> </td> 
   </tr> 
   <tr> 
    <td> notifRelay<br /> </td> 
-   <td> Benachrichtigungsrelais: HostName:Port, das das Weiterleiten von Benachrichtigungen aktiviert.<br /> </td> 
+   <td> Benachrichtigungsrelais: HostName:Port, der das Benachrichtigungsrelais aktiviert.<br /> </td> 
    <td> String <br /> </td> 
    <td> <br /> </td> 
   </tr> 
@@ -2950,7 +2950,7 @@ Weitere Informationen finden Sie in diesem [Abschnitt](configuring-campaign-serv
   </tr> 
   <tr> 
    <td> runLevel<br /> </td> 
-   <td> Priorität beim Start. Module mit niedriger Priorität werden zuerst gestartet und zuletzt angehalten. Das Syslogd-Modul muss daher die Priorität 0.<br /> haben </td> 
+   <td> Priorität beim Start. Module mit niedriger Priorität werden zuerst gestartet und zuletzt angehalten. Das Syslogd-Modul muss daher die Priorität 0 haben.<br /> </td> 
    <td> Kurz<br /> </td> 
    <td> 10<br /> </td> 
   </tr> 
@@ -2965,7 +2965,7 @@ Weitere Informationen finden Sie in diesem [Abschnitt](configuring-campaign-serv
 
 ### JSP {#jsp}
 
-Im Folgenden finden Sie die verschiedenen Parameter **Knotens „web > jsp**. Dies ist die Konfiguration der von den JSPs verwendeten Parameter.
+Im Folgenden finden Sie die verschiedenen Parameter des Knotens **web > jsp**. Dies ist die Konfiguration der von den JSPs verwendeten Parameter.
 
 <table> 
  <thead> 
@@ -2978,8 +2978,8 @@ Im Folgenden finden Sie die verschiedenen Parameter **Knotens „web > jsp**. Di
  </thead> 
  <tbody> 
   <tr> 
-   <td> DEBUG<br /> </td> 
-   <td> JSP-Ausführung im Debug-Modus oder nicht.<br /> </td> 
+   <td> <br /> debuggen </td> 
+   <td> JSP-Ausführung im Debug-Modus (oder nicht).<br /> </td> 
    <td> Boolesch<br /> </td> 
    <td> <br /> </td> 
   </tr> 
@@ -3004,7 +3004,7 @@ Im Folgenden finden Sie die verschiedenen Parameter **Knotens „web > jsp**. Di
  </tbody> 
 </table>
 
-Der Knoten **web > jsp >** enthält die Liste aller beim Starten von JVM zu verwendenden Klassenpfade. Hier finden Sie die Standardkonfiguration:
+Der Knoten **web > jsp > classpath** enthält die Liste aller beim Starten von JVM zu verwendenden Klassenpfade. Hier finden Sie die Standardkonfiguration:
 
 ```
 '$(XTK_INSTALL_DIR)/tomcat-X/bin/bootstrap.jar
@@ -3044,7 +3044,7 @@ Der Knoten **web > jsp >** enthält die Liste aller beim Starten von JVM zu verw
 
 ### JSSP {#jssp}
 
-Im Folgenden finden Sie die verschiedenen Parameter **Knotens „web > jssp**. Dies ist die Konfiguration der von den JSSPs verwendeten Parameter.
+Im Folgenden finden Sie die verschiedenen Parameter des Knotens **web > jssp**. Dies ist die Konfiguration der von den JSSPs verwendeten Parameter.
 
 <table> 
  <thead> 
@@ -3060,7 +3060,7 @@ Im Folgenden finden Sie die verschiedenen Parameter **Knotens „web > jssp**. D
    <td> collectGarbageAfterRequest<br /> </td> 
    <td> Aktiviert die Garbage Collection des JavaScript-Kontexts nach jeder Abfrage.<br /> </td> 
    <td> Boolesch<br /> </td> 
-   <td> Ja<br /> </td> 
+   <td> true<br /> </td> 
   </tr> 
   <tr> 
    <td> timeToLive<br /> </td> 
@@ -3071,11 +3071,11 @@ Im Folgenden finden Sie die verschiedenen Parameter **Knotens „web > jssp**. D
  </tbody> 
 </table>
 
-Der Knoten **web > jsp >** enthält die Liste aller beim Starten von JVM zu verwendenden Klassenpfade.
+Der Knoten **web > jsp > classpath** enthält die Liste aller beim Starten von JVM zu verwendenden Klassenpfade.
 
 ### weiterleiten {#relay-2}
 
-Im Folgenden finden Sie die verschiedenen Parameter **Knotens „web >**&quot;. Dies ist die Konfiguration des Relais für HTTP-Anfragen zwischen zwei Zonen.
+Im Folgenden finden Sie die verschiedenen Parameter des Knotens **web > relais**. Dies ist die Konfiguration des Relais für HTTP-Anfragen zwischen zwei Zonen.
 
 Weitere Informationen finden Sie in diesem [Abschnitt](../../installation/using/deploying-an-instance.md#synchronizing-public-resources).
 
@@ -3091,7 +3091,7 @@ Weitere Informationen finden Sie in diesem [Abschnitt](../../installation/using/
  <tbody> 
   <tr> 
    <td> debugRelay<br /> </td> 
-   <td> Starten Sie das HTTP-Weiterleitungsmodul im Webserver im Debug-Modus.<br /> </td> 
+   <td> Startet das HTTP-Weiterleitungsmodul im Webserver im Debug-Modus.<br /> </td> 
    <td> Boolesch<br /> </td> 
    <td> false<br /> </td> 
   </tr> 
@@ -3103,15 +3103,15 @@ Weitere Informationen finden Sie in diesem [Abschnitt](../../installation/using/
   </tr> 
   <tr> 
    <td> forbiddenCharsInPath<br /> </td> 
-   <td> Unzulässige(s) Zeichen (Pfad): Liste der unzulässigen Zeichen im 'Pfad'-Abschnitt eines URI.<br /> </td> 
+   <td> Unzulässige(s) Zeichen (Pfad): Liste der unzulässigen Zeichen im Abschnitt „Pfad“ eines URI.<br /> </td> 
    <td> String <br /> </td> 
    <td> '?#/'<br /> </td> 
   </tr> 
   <tr> 
    <td> modDir<br /> </td> 
-   <td> Wert der Option des 'mod_dir'-Moduls: Liste der Dateien, die während einer Abfrage eines Ordners verwendet werden sollen.<br /> </td> 
+   <td> Wert der Option des 'mod_dir'-Moduls: Liste der Dateien, die bei einer Ordnerabfrage verwendet werden sollen.<br /> </td> 
    <td> String <br /> </td> 
-   <td> 'index.md'-<br /> </td> 
+   <td> 'index.md' <br /> </td> 
   </tr> 
   <tr> 
    <td> startRelay<br /> </td> 
@@ -3123,10 +3123,10 @@ Weitere Informationen finden Sie in diesem [Abschnitt](../../installation/using/
    <td> startRelayInModule<br /> </td> 
    <td> Startet das HTTP-Weiterleitungsmodul im Webserver. <br /> </td> 
    <td> Boolesch<br /> </td> 
-   <td> Ja<br /> </td> 
+   <td> true<br /> </td> 
   </tr> 
   <tr> 
-   <td> Zeitüberschreitung<br /> </td> 
+   <td> Zeitüberschreitung <br /> </td> 
    <td> Wartezeit vor Löschung der gesperrten URL.<br /> </td> 
    <td> String <br /> </td> 
    <td> '60'<br /> </td> 
@@ -3134,9 +3134,9 @@ Weitere Informationen finden Sie in diesem [Abschnitt](../../installation/using/
  </tbody> 
 </table>
 
-Fügen Sie für jede weiterzuleitende URL **Knoten** web > relais > url“ (die Einfügereihenfolge definiert die Priorität) mit den folgenden Parametern hinzu.
+Fügen Sie für jede weiterzuleitende URL einen Knoten **web > relais > url** mit den folgenden Parametern hinzu (die Einfügereihenfolge definiert die Priorität).
 
-Weitere Informationen finden Sie unter [Dynamische Seitensicherheit und -](../../installation/using/configuring-campaign-server.md#dynamic-page-security-and-relays)) [Abschnitt](../../installation/using/deploying-an-instance.md#synchronizing-public-resources).
+Weitere Informationen finden Sie unter [Dynamische Seitensicherheit und -relais](../../installation/using/configuring-campaign-server.md#dynamic-page-security-and-relays) und [Abschnitt](../../installation/using/deploying-an-instance.md#synchronizing-public-resources).
 
 <table> 
  <thead> 
@@ -3150,13 +3150,13 @@ Weitere Informationen finden Sie unter [Dynamische Seitensicherheit und -](../..
  <tbody> 
   <tr> 
    <td> IPMask<br /> </td> 
-   <td> Autorisierte IPs: Durch Kommas getrennte Liste von Quell-IP-Adressen, die das -Relais für diese Maske verwenden dürfen.<br /> </td> 
+   <td> Zulässige IPs: Durch Kommas getrennte Liste der Quell-IP-Adressen, die das Relais für diese Maske verwenden dürfen.<br /> </td> 
    <td> String <br /> </td> 
    <td> <br /> </td> 
   </tr> 
   <tr> 
-   <td> Ablehnen<br /> </td> 
-   <td> Verweigern des Zugriffs auf diese URLs (gibt einen HTTP 403-Fehler zurück)<br /> </td> 
+   <td> <br /> verweigern </td> 
+   <td> Zugriff auf diese URLs verweigern (HTTP 403-Fehler zurückgeben)<br /> </td> 
    <td> Boolesch<br /> </td> 
    <td> <br /> </td> 
   </tr> 
@@ -3174,19 +3174,19 @@ Weitere Informationen finden Sie unter [Dynamische Seitensicherheit und -](../..
   </tr> 
   <tr> 
    <td> relaisHost<br /> </td> 
-   <td> Ursprünglichen Host hinzufügen: Verwendet den HTTP-'Host'-Header der weiterzuleitenden ursprünglichen Anfrage.<br /> </td> 
+   <td> Ursprünglichen Host hinzufügen: Verwendet den HTTP-„Host“-Header der weiterzuleitenden ursprünglichen Anfrage.<br /> </td> 
    <td> Boolesch<br /> </td> 
    <td> <br /> </td> 
   </tr> 
   <tr> 
-   <td> relaisPath<br /> </td> 
+   <td> relaispfad<br /> </td> 
    <td> Anfänglichen URL-Pfad hinzufügen: Hängt den vollständigen Pfad der URLs an, die an die URL der Zielseite weitergeleitet werden sollen. <br /> </td> 
    <td> Boolesch<br /> </td> 
    <td> <br /> </td> 
   </tr> 
   <tr> 
-   <td> Status<br /> </td> 
-   <td> Synchronisierungsstatus einer öffentlichen Ressource (Auflistung). Mögliche Werte sind „normal“ (normale Ausführung), „blacklist“ (URL bei Fehler 404 zur Blockierungsliste hinzugefügt) und „spare“ (Datei-Upload auf Spare-Server, falls vorhanden).<br /> </td> 
+   <td> Status <br /> </td> 
+   <td> Synchronisierungsstatus einer öffentlichen Ressource (Auflistung). Mögliche Werte sind „normal“ (normale Ausführung), „schwarze Liste“ (URL bei Fehler 404 zur Blockierungsliste hinzugefügt) und „Ersatz“ (Datei-Upload auf Ersatz-Server, falls vorhanden).<br /> </td> 
    <td> String <br /> </td> 
    <td> normal<br /> </td> 
   </tr> 
@@ -3197,8 +3197,8 @@ Weitere Informationen finden Sie unter [Dynamische Seitensicherheit und -](../..
    <td> <br /> </td> 
   </tr> 
   <tr> 
-   <td> Zeitüberschreitung<br /> </td> 
-   <td> Maximale Ausführungsdauer der weiterzuleitenden Anforderung (in Sekunden)<br /> </td> 
+   <td> Zeitüberschreitung <br /> </td> 
+   <td> Maximale Ausführungsdauer der weitergeleiteten Anfrage (in Sekunden).<br /> </td> 
    <td> Lang<br /> </td> 
    <td> <br /> </td> 
   </tr> 
@@ -3276,9 +3276,9 @@ Hier finden Sie die Standardkonfiguration:
      timeout="" status="spare" httpAllowed="true" urlPath="/*.jpg"/>
 ```
 
-Fügen Sie für jeden HTTP **Header einen Knoten („web“ > „relais** > „responseHeader„) hinzu, um ihn den an das Relais weitergeleiteten Antworten hinzuzufügen.
+Fügen Sie für jeden HTTP-Header einen Knoten **web > relais > responseHeader** hinzu, um ihn den an das Relais weitergeleiteten Antworten hinzuzufügen.
 
-Weitere Informationen finden Sie unter [&#x200B; von HTTP-Kopfzeilen](../../installation/using/configuring-campaign-server.md#managing-http-headers).
+Weitere Informationen finden Sie unter [Verwalten von HTTP-Kopfzeilen](../../installation/using/configuring-campaign-server.md#managing-http-headers).
 
 <table> 
  <thead> 
@@ -3291,12 +3291,12 @@ Weitere Informationen finden Sie unter [&#x200B; von HTTP-Kopfzeilen](../../inst
  <tbody> 
   <tr> 
    <td> Name<br /> </td> 
-   <td> Header-Name<br /> </td> 
+   <td> Kopfzeilenname <br /> </td> 
    <td> String <br /> </td> 
   </tr> 
   <tr> 
    <td> Wert<br /> </td> 
-   <td> Header-Wert <br /> </td> 
+   <td> Kopfzeilenwert <br /> </td> 
    <td> String <br /> </td> 
   </tr> 
  </tbody> 
@@ -3310,7 +3310,7 @@ Hier finden Sie die Standardkonfiguration:
 
 ### Umleitung {#redirection}
 
-Im Folgenden finden Sie die verschiedenen Parameter **Knotens „web >**&quot;. Dies ist die Konfiguration des Weiterleitungsmoduls.
+Im Folgenden finden Sie die verschiedenen Parameter des Knotens **Web > Umleitung**. Dies ist die Konfiguration des Weiterleitungsmoduls.
 
 Weitere Informationen finden Sie in diesem [Abschnitt](../../installation/using/deploying-an-instance.md#synchronizing-public-resources).
 
@@ -3326,7 +3326,7 @@ Weitere Informationen finden Sie in diesem [Abschnitt](../../installation/using/
  <tbody> 
   <tr> 
    <td> IMSOrgId<br /> </td> 
-   <td> Organisations-ID: Eindeutige Organisationskennung innerhalb der Adobe CX Enterprise, die insbesondere für den VisitorID-Service und das IMS SSO verwendet wird. <br /> </td> 
+   <td> Organisations-ID: Eindeutige Organisationskennung innerhalb der Adobe CX Enterprise, die insbesondere für den VisitorID-Service und das IMS-SSO verwendet wird. <br /> </td> 
    <td> String <br /> </td> 
    <td> <br /> </td> 
   </tr> 
@@ -3344,13 +3344,13 @@ Weitere Informationen finden Sie in diesem [Abschnitt](../../installation/using/
   </tr> 
   <tr> 
    <td> databaseId<br /> </td> 
-   <td> Datenbankkennung der Trackinginstanz.<br /> </td> 
+   <td> Der Trackinginstanz zugeordnete Datenbankkennung.<br /> </td> 
    <td> String <br /> </td> 
    <td> <br /> </td> 
   </tr> 
   <tr> 
    <td> defLogCount<br /> </td> 
-   <td> Protokollanzahl nach Aufruf: Anzahl der Protokolle, die bei einem Aufruf der GetTrackingLogs-Methode standardmäßig zurückgegeben werden<br /> </td> 
+   <td> Protokollanzahl nach Aufruf: Anzahl der standardmäßig bei einem Aufruf der GetTrackingLogs-Methode zurückgegebenen Protokolle.<br /> </td> 
    <td> Lang<br /> </td> 
    <td> 30<br /> </td> 
   </tr> 
@@ -3370,19 +3370,19 @@ Weitere Informationen finden Sie in diesem [Abschnitt](../../installation/using/
    <td> showSourceIP<br /> </td> 
    <td> Bei Festlegung auf „false“ ist der Wert der Quell-IP in der von r/test zurückgegebenen Antwort eine leere Zeichenfolge. <br /> </td> 
    <td> Boolesch<br /> </td> 
-   <td> Ja<br /> </td> 
+   <td> true<br /> </td> 
   </tr> 
   <tr> 
-   <td> startRedirection<br /> </td> 
-   <td> Starten Sie den Weiterleitungsdienst.<br /> </td> 
+   <td> startRedirect<br /> </td> 
+   <td> Startet den Weiterleitungsdienst.<br /> </td> 
    <td> Boolesch<br /> </td> 
-   <td> Ja<br /> </td> 
+   <td> true<br /> </td> 
   </tr> 
   <tr> 
    <td> startRedirectionInModule<br /> </td> 
-   <td> Starten Sie den Weiterleitungsdienst im Modulmodus.<br /> </td> 
+   <td> Startet den Weiterleitungsdienst im Modulmodus.<br /> </td> 
    <td> Boolesch<br /> </td> 
-   <td> Ja<br /> </td> 
+   <td> true<br /> </td> 
   </tr> 
   <tr> 
    <td> trackWebVisitors<br /> </td> 
@@ -3399,7 +3399,7 @@ Weitere Informationen finden Sie in diesem [Abschnitt](../../installation/using/
  </tbody> 
 </table>
 
-Im Folgenden finden Sie die verschiedenen Parameter des Knotens **web > redirect > saveServer**.
+Im Folgenden finden Sie die verschiedenen Parameter des Knotens **Web > Umleitung > SpareServer**.
 
 Weitere Informationen finden Sie unter [Redundantes Tracking](../../installation/using/configuring-campaign-server.md#redundant-tracking).
 
@@ -3427,7 +3427,7 @@ Weitere Informationen finden Sie unter [Redundantes Tracking](../../installation
   </tr> 
   <tr> 
    <td> URL<br /> </td> 
-   <td> URL des zusätzlichen Weiterleitungsservers<br /> </td> 
+   <td> URL des zusätzlichen Weiterleitungsservers <br /> </td> 
    <td> String <br /> </td> 
    <td> <br /> </td> 
   </tr> 
@@ -3436,9 +3436,9 @@ Weitere Informationen finden Sie unter [Redundantes Tracking](../../installation
 
 ### spamCheck {#spamcheck}
 
-Im Folgenden finden Sie die verschiedenen Parameter **Knotens „web > spamCheck**. Dies ist die Konfiguration der Bewertungsparameter für die Anti-Spam-Punktzahl in E-Mails.
+Im Folgenden finden Sie die verschiedenen Parameter des Knotens **web > spamCheck**. Dies ist die Konfiguration der Bewertungsparameter für die Anti-Spam-Punktzahl in E-Mails.
 
-Weitere Informationen finden Sie unter [&#x200B; von SpamAssassin](../../installation/using/configuring-spamassassin.md).
+Weitere Informationen finden Sie unter [Konfigurieren von SpamAssassin](../../installation/using/configuring-spamassassin.md).
 
 <table> 
  <thead> 
@@ -3451,7 +3451,7 @@ Weitere Informationen finden Sie unter [&#x200B; von SpamAssassin](../../install
  <tbody> 
   <tr> 
    <td> Befehl<br /> </td> 
-   <td> Zur Auswertung der Anti-Spam-Punktzahl einer E-Mail auszuführender Befehl (z. B. 'perl spamcheck.pl').<br /> </td> 
+   <td> Zur Auswertung der Anti-Spam-Punktzahl einer E-Mail auszuführender Befehl (z. B. „perl spamcheck.pl„).<br /> </td> 
    <td> String <br /> </td> 
   </tr> 
  </tbody> 
@@ -3459,7 +3459,7 @@ Weitere Informationen finden Sie unter [&#x200B; von SpamAssassin](../../install
 
 ## wfserver {#wfserver}
 
-Im Folgenden finden Sie die verschiedenen Parameter des **wfserver**-Knotens. Dies ist die Konfiguration des Workflow-Prozesses.
+Im Folgenden finden Sie die verschiedenen Parameter des Knotens **wfserver**. Dies ist die Konfiguration des Workflow-Prozesses.
 
 Weitere Informationen finden Sie unter [Workflows und Affinitäten mit hoher Verfügbarkeit](../../installation/using/configuring-campaign-server.md#high-availability-workflows-and-affinities).
 
@@ -3505,19 +3505,19 @@ Weitere Informationen finden Sie unter [Workflows und Affinitäten mit hoher Ver
   </tr> 
   <tr> 
    <td> maxProcessMemoryAlertMb<br /> </td> 
-   <td> Warnhinweis bezüglich des Speicherverbrauchs: Warnhinweis bezüglich der RAM-Menge, die von einem bestimmten Prozess verbraucht wird (in MB)<br /> </td> 
+   <td> Warnhinweis bezüglich des Speicherverbrauchs: Warnhinweis bezüglich der RAM-Menge, die von einem bestimmten Prozess verbraucht wird (in MB).<br /> </td> 
    <td> Lang<br /> </td> 
    <td> 1800<br /> </td> 
   </tr> 
   <tr> 
    <td> maxProcessMemoryWarningMb<br /> </td> 
-   <td> Warnung bezüglich des Speicherverbrauchs: Warnung bezüglich des RAM-Verbrauchs (in MB) durch einen bestimmten Prozess.<br /> </td> 
+   <td> Warnung bezüglich des Speicherverbrauchs: Warnung bezüglich der RAM-Menge, die von einem bestimmten Prozess verbraucht wird (in MB).<br /> </td> 
    <td> Lang<br /> </td> 
    <td> 1600<br /> </td> 
   </tr> 
   <tr> 
    <td> notifRelay<br /> </td> 
-   <td> Benachrichtigungsrelais: HostName:Port, das das Weiterleiten von Benachrichtigungen aktiviert.<br /> </td> 
+   <td> Benachrichtigungsrelais: HostName:Port, der das Benachrichtigungsrelais aktiviert.<br /> </td> 
    <td> String <br /> </td> 
    <td> <br /> </td> 
   </tr> 
@@ -3529,7 +3529,7 @@ Weitere Informationen finden Sie unter [Workflows und Affinitäten mit hoher Ver
   </tr> 
   <tr> 
    <td> runLevel<br /> </td> 
-   <td> Priorität beim Start. Module mit niedriger Priorität werden zuerst gestartet und zuletzt angehalten. Das Syslogd-Modul muss daher die Priorität 0.<br /> haben </td> 
+   <td> Priorität beim Start. Module mit niedriger Priorität werden zuerst gestartet und zuletzt angehalten. Das Syslogd-Modul muss daher die Priorität 0 haben.<br /> </td> 
    <td> Kurz<br /> </td> 
    <td> 10<br /> </td> 
   </tr> 
