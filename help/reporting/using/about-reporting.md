@@ -47,7 +47,7 @@ Mit Adobe Campaign können Sie Statistiken zu den Datenbankdaten mit integrierte
 * [Integrierte Berichte](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/analytics/reports/ac-reports/built-in-reports){target="_blank"}: Wie Sie darauf zugreifen können und [Globale Berichte](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/analytics/reports/ac-reports/global-reports){target="_blank"} und [Versandberichte](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/analytics/reports/ac-reports/delivery-reports){target="_blank"}.
 * [Best Practices für das Reporting](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/best-practices){target="_blank"}: Analysieren Sie Ihre Anforderungen und optimieren Sie das Design Ihrer Berichte.
 * [Populationen analysieren](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/analyzing-populations/about-descriptive-analysis){target="_blank"}: Erstellen Sie mit dem Assistenten beschreibende Analyseberichte, verwalten Sie diese und verwenden Sie Anwendungsfälle.
-* [Neue Berichte erstellen](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/custom-reports){target="_blank"}: Die wichtigsten Schritte zum Erstellen eines benutzerdefinierten Berichts und zum [Erstellen eines neuen Berichts](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/creating-new-reports/creating-a-new-report){target="_blank"}, zum Erfassen von Daten, Tabellen, Diagrammen, Layouts, bedingten Inhalten, erweiterten Funktionen, Eigenschaften, Zugriff und Aktionen.
+* [Neue Berichte erstellen](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/analytics/reports/custom-reports){target="_blank"}: Die wichtigsten Schritte zum Erstellen eines benutzerdefinierten Berichts und zum [Erstellen eines neuen Berichts](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/creating-new-reports/creating-a-new-report){target="_blank"}, zum Erfassen von Daten, Tabellen, Diagrammen, Layouts, bedingten Inhalten, erweiterten Funktionen, Eigenschaften, Zugriff und Aktionen.
 * [Erste Schritte mit Cubes](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/analytics/reports/cubes/gs-cubes){target="_blank"}: Erstellen Sie Cubes und Indikatoren und verwenden Sie Pivot-Tabellen, um Daten zu untersuchen.
 
 ## Spezifische Berichte in Campaign v7 {#v7-specificities}
@@ -71,7 +71,7 @@ In Campaign v7 entwickelt sich die Erfolgsrate **1&rbrace; eines E-Mail-Versands
 * Wenn der erneute Versuch eines temporären Bounces erfolgreich ist, ändert sich die Rate nicht und das Protokoll wird **gesendet**.
 * Wenn der erneute Versuch fehlschlägt, sinkt die Rate und das Protokoll ist **Fehlgeschlagen**.
 
-In Campaign v8 unterscheidet sich die Berechnung beim Umgang mit E-Mail-Feedback durch den E-Mail-Feedback-Service (EFS). Weitere Informationen finden Sie unter [Datenfrische und E-Mail-Versandraten](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/ac-reports/built-in-reports#data-freshness){target="_blank"}.
+In Campaign v8 unterscheidet sich die Berechnung beim Umgang mit E-Mail-Feedback durch den E-Mail-Feedback-Service (EFS). Weitere Informationen finden Sie unter [Datenfrische und E-Mail-Versandraten](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/analytics/reports/ac-reports/built-in-reports#data-freshness){target="_blank"}.
 
 ### Aktualität der Daten {#data-freshness}
 
