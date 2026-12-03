@@ -8,9 +8,9 @@ user-guide-description: Produktdokumentation für Adobe Campaign Classic v7.
 sub-product: adobe campaign classic
 type: Documentation
 nudge: false
-source-git-commit: c91e1492fa82d528f1f69892a1714787bb592e19
+source-git-commit: 64e07f44352a5e0f6463e61cd3352c2193e553f3
 workflow-type: tm+mt
-source-wordcount: '1217'
+source-wordcount: '1129'
 ht-degree: 99%
 ---
 
@@ -41,6 +41,7 @@ ht-degree: 99%
     + [Über Profile](platform/using/about-profiles.md)
     + [Aktualisieren von Daten](platform/using/updating-data.md)
   + [Importieren und Exportieren von Daten](platform/using/import-and-export-data.md)
+  + [Erste Schritte mit Berichten](reporting/using/about-reporting.md)
   + Berechtigungen {#permissions}
     + [Erste Schritte mit Berechtigungen](platform/using/access-management.md)
     + Native Authentifizierung (veraltet) {#native}
@@ -345,30 +346,6 @@ ht-degree: 99%
     + [Ändern des Standardverhaltens der Engine](interaction/using/hooks.md)
     + [Verteilte Architekturmodelle](interaction/using/distributed-architectures.md)
     + [Konfiguration des Datenpuffers](installation/using/interaction-data-buffer.md)
-+ Entwerfen und Freigeben von Berichten {#reporting}
-  + Erste Schritte mit Berichten {#reporting-in-adobe-campaign}
-    + [Best Practices für das Reporting](reporting/using/best-practices.md)
-  + Zugriff auf native Berichte {#accessing-built-in-reports}
-    + [Über native Berichte](reporting/using/about-campaign-built-in-reports.md)
-  + Analysieren von Populationen {#analyzing-populations}
-    + [Informationen zur deskriptiven Analyse](reporting/using/about-descriptive-analysis.md)
-    + [Erstellen des ersten deskriptiven Analyseberichts](reporting/using/using-the-descriptive-analysis-wizard.md)
-    + [Verwalten und Konfigurieren des Analyseberichts](reporting/using/processing-a-report.md)
-    + [Anwendungsfälle für das Analyse-Reporting](reporting/using/use-cases.md)
-  + Erstellen neuer Berichte {#creating-new-reports}
-    + [Wichtige Schritte zum Entwurf eines Berichts](reporting/using/about-reports-creation-in-campaign.md)
-    + [Erstellen eines neuen Berichts](reporting/using/creating-a-new-report.md)
-    + [Daten zur Analyse erfassen](reporting/using/collecting-data-to-analyze.md)
-    + [Verwenden des Kontextes](reporting/using/using-the-context.md)
-    + [Tabelle erstellen](reporting/using/creating-a-table.md)
-    + [Diagramm erstellen](reporting/using/creating-a-chart.md)
-    + [Elemente anordnen](reporting/using/element-layout.md)
-    + [Bedingte Inhalte definieren](reporting/using/defining-a-conditional-content.md)
-    + [Erweiterte Funktionen](reporting/using/advanced-functionalities.md)
-    + [Berichteigenschaften](reporting/using/properties-of-the-report.md)
-    + [Zugriff auf den Bericht konfigurieren](reporting/using/configuring-access-to-the-report.md)
-    + [Mit Berichten arbeiten](reporting/using/actions-on-reports.md)
-  + [Berichte mit Cubes erstellen](reporting/using/ac-cubes.md)
 + Integration mit [!DNL Adobe CX Enterprise] {#integrating-with-adobe-experience-cloud}
   + [Erste Schritte mit Campaign-Integrationen](integrations/using/about-campaign-integrations.md)
   + [Erstellen eines technischen Adobe-Kontos](integrations/using/oauth-technical-account.md)

@@ -40,12 +40,18 @@ topic_v2:
     internal-label: Security
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: c91e1492fa82d528f1f69892a1714787bb592e19
+source-git-commit: 64e07f44352a5e0f6463e61cd3352c2193e553f3
 workflow-type: tm+mt
-source-wordcount: '295'
-ht-degree: 38%
+source-wordcount: '358'
+ht-degree: 46%
 ---
 # Datenschutz und Einverständniserklärung{#privacy-and-recommendations}
+
+>[!NOTE]
+>
+>Im Zuge der Umstellung von Campaign v7 auf v8 wurde die Campaign Classic-Dokumentation optimiert und neu organisiert. Allgemeine Funktionen sind jetzt nur noch in der Dokumentation zu Campaign v8 verfügbar. Weitere Informationen zur Datenschutzverwaltung finden Sie in der [Dokumentation zu Campaign v8](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/privacy/security){target=_blank}.
+>
+>[![Bild](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/privacy/security){target="_blank"}
 
 ## Allgemeine Empfehlungen {#general-recommendations}
 
@@ -61,10 +67,10 @@ Lesen Sie auch die [Checkliste zu Sicherheit und Datenschutz](../../installation
 
 Die folgenden Themen zum Datenschutz sind in Campaign v7 und v8 häufig. Sie sind in der Dokumentation zu Campaign v8 dokumentiert:
 
-* [Datenschutzverwaltung](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/privacy/security#privacy-management){target="_blank"}: Vorschriften (DSGVO, CCPA, PDPA, LGPD, CASL, VCDPA und CPA), Recht auf Zugriff und Recht auf Vergessenwerden, Einverständnisverwaltung, Datenspeicherung und Rechteverwaltung.
-* [Personenbezogene Daten und Rollen](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/privacy/security#personal-data){target="_blank"}: Datenverantwortlicher, Auftragsverarbeiter und betroffene Person.
-* [Opt-out aus dem Verkauf personenbezogener Daten (CCPA)](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/privacy/privacy-ccpa){target="_blank"}: Speichern und verfolgen Sie die Opt-out-Option für den Verkauf personenbezogener Daten.
-* [Tracking-Funktionen](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/privacy/security#tracking-capabilities){target="_blank"}: Cookies, Nachrichten-Tracking und Web-Tracking.
+* [Datenschutzverwaltung](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/privacy/security#privacy-management){target="_blank"}: Vorschriften (DSGVO, CCPA, PDPA, LGPD, CASL, VCDPA und CPA), Recht auf Zugriff und Recht auf Vergessenwerden, Einverständnisverwaltung, Datenspeicherung und Rechteverwaltung.
+* [Personenbezogene Daten und Rollen](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/privacy/security#personal-data){target="_blank"}: Datenverantwortlicher, Auftragsverarbeiter und betroffene Person.
+* [Opt-out aus dem Verkauf personenbezogener Daten (CCPA)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/privacy/privacy-ccpa){target="_blank"}: Speichern und verfolgen Sie die Opt-out-Option für den Verkauf personenbezogener Daten.
+* [Tracking-Funktionen](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/privacy/security#tracking-capabilities){target="_blank"}: Cookies, Nachrichten-Tracking und Web-Tracking.
 
 ## Datenschutz in Campaign v7 {#v7-documentation}
 

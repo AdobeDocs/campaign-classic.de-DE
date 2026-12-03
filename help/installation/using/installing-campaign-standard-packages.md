@@ -26,10 +26,10 @@ topic_v2:
     internal-label: Optimization
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 503b0c03759c7ca69626252699555a1c7724c324
+source-git-commit: 64e07f44352a5e0f6463e61cd3352c2193e553f3
 workflow-type: tm+mt
-source-wordcount: '1503'
-ht-degree: 17%
+source-wordcount: '1515'
+ht-degree: 18%
 ---
 # Installieren von integrierten Campaign Classic-Packages{#installing-campaign-standard-packages}
 
@@ -84,7 +84,7 @@ In der folgenden Tabelle sind alle nativen Campaign-Packages aufgeführt.
    <td> Alle</td> 
   </tr> 
   <tr> 
-   <td> Marketing-Kampagnen (Campaign)<br /> </td> 
+   <td> Marketing-Kampagnen (Kampagne)<br /> </td> 
    <td> Definiert, optimiert, führt aus und analysiert Kommunikations- und Marketing-Kampagnen. <a href="https://experienceleague.adobe.com/docs/campaign/campaign-v8/campaigns/campaigns.html?lang=de" target="_blank">Weitere Informationen</a><br /> </td> 
    <td> Marketing</td>
   </tr> 
@@ -94,7 +94,7 @@ In der folgenden Tabelle sind alle nativen Campaign-Packages aufgeführt.
    <td> Marketing</td> 
   </tr> 
   <tr> 
-   <td> Angebotsmodul (Interaction)<br /> </td> 
+   <td> Angebotsmodul (Interaktion)<br /> </td> 
    <td> Reagiert in Echtzeit während einer Interaktion mit einem bestimmten Kontakt (einem Kunden oder einer Zielgruppe), indem es ihm ein oder mehrere angepasste Angebote unterbreitet.  Optional. <a href="../../interaction/using/interaction-and-offer-management.md#packages-configuration">Weitere Informationen</a> <br /> </td> 
    <td> Alle<br /> </td> 
   </tr> 
@@ -106,7 +106,7 @@ In der folgenden Tabelle sind alle nativen Campaign-Packages aufgeführt.
   <tr> 
    <td> Angebotsmodul für Ausführungsinstanzen Optional.<br /> </td> 
    <td> Auf den Ausführungsinstanzen zu installierendes Package für das Angebotsmodul (Interaction) <a href="../../interaction/using/distributed-architectures.md">Weitere Informationen</a> </td> 
-   <td> MID, <br /> </td>  
+   <td> Mid, Ausführung <br /> </td>  
   </tr> 
   <!--
   tr> 
@@ -127,7 +127,7 @@ In der folgenden Tabelle sind alle nativen Campaign-Packages aufgeführt.
    <td> Marketing<br /> </td> 
   </tr> 
   <tr> 
-   <td> Ausführung von Transaktionsnachrichten (Message Center - Ausführung) <br /> </td> 
+   <td> Ausführung der Transaktionsnachricht (Message Center - Ausführung) <br /> </td> 
    <td> Stellt höhere Verfügbarkeit und besseres Load-Management sicher. Optional. <a href="../../message-center/using/about-transactional-messaging.md">Weitere Informationen</a><br /> </td> 
    <td> Ausführung<br /> </td>
   </tr> 
@@ -137,12 +137,12 @@ In der folgenden Tabelle sind alle nativen Campaign-Packages aufgeführt.
    <td> Alle<br /> </td> 
   </tr> 
   <tr> 
-   <td> Briefpost-Kanal<br /> </td> 
+   <td> Briefpostkanal<br /> </td> 
    <td> Versendet Sendungen über den Briefpostkanal mit Adobe Campaign. Optional. <a href="../../delivery/using/about-direct-mail-channel.md">Weitere Informationen</a><br /> </td> 
    <td> Alle<br /> </td>
   </tr> 
   <tr> 
-   <td> Mobile-Kanal (SMS)-<br /> </td> 
+   <td> Mobile-Kanal (SMS) <br /> </td> 
    <td> Versendet Sendungen über den Mobile-/SMS-Kanal mit Adobe Campaign. Optional. <a href="https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/send/sms/sms" target="_blank">Weitere Informationen</a> (Dokumentation zu Campaign v8) <br /> </td> 
    <td> Alle<br /> </td> 
   </tr> 
@@ -157,28 +157,28 @@ In der folgenden Tabelle sind alle nativen Campaign-Packages aufgeführt.
    <td> Alle<br /> </td> 
   </tr> 
   <tr> 
-   <td> Content Manager<br /> </td> 
+   <td> Inhalts-Manager<br /> </td> 
    <td> Erstellt wiederkehrende Newsletter oder Websites und validiert und veröffentlicht Ihre Nachrichten. <a href="../../delivery/using/about-content-management.md">Weitere Informationen</a> <br /> </td> 
    <td> </td>
   </tr> 
   <tr> 
    <td> Online-Umfragen (Survey Manager)<br /> </td> 
-   <td> Erstellt und verwaltet Online-Formulare zum Hinzufügen oder Ändern von Profilinformationen, zum Abonnieren, Abmelden oder Teilnehmen an einem Gewinnspiel. Optional. <a href="https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/content/surveys/about-surveys" target="_blank">Weitere Informationen</a> (Dokumentation zu Campaign v8) <br /> </td> 
+   <td> Erstellt und verwaltet Online-Formulare zum Hinzufügen oder Ändern von Profilinformationen, zum Abonnieren, Abmelden oder Teilnehmen an einem Gewinnspiel. Optional. <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/content/surveys/about-surveys" target="_blank">Weitere Informationen</a> (Dokumentation zu Campaign v8) <br /> </td> 
    <td> Marketing<br /> </td> 
   </tr> 
   <tr> 
    <td> Marketing-Analyse<br /> </td> 
-   <td> Ermöglicht die Analyse und Messung von Daten, die Berechnung von Statistiken sowie die Vereinfachung und Optimierung der Berichterstellung. Außerdem können Sie Berichte erstellen und Zielpopulationen erstellen. Optional. <a href="../../reporting/using/ac-cubes.md">Weitere Informationen</a><br /> </td> 
+   <td> Ermöglicht die Analyse und Messung von Daten, die Berechnung von Statistiken sowie die Vereinfachung und Optimierung der Berichterstellung. Außerdem können Sie Berichte erstellen und Zielpopulationen erstellen. Optional. <a href="https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/analytics/reports/cubes/gs-cubes" target="_blank">Weitere Informationen</a><br /> </td> 
    <td> Marketing<br /> </td> 
   </tr> 
   <tr> 
    <td> Reaktionsverwaltung<br /> </td> 
-   <td> Misst den Erfolg und die Rentabilität von Marketing-Kampagnen oder Angebotsvorschlägen für alle Kommunikationskanäle.  Optional. <a href="https://experienceleague.adobe.com/de/docs/campaign/automation/response-manager/about-response-manager" target="_blank">Weitere Informationen</a> (Dokumentation zu Campaign v8) <br /> </td> 
+   <td> Misst den Erfolg und die Rentabilität von Marketing-Kampagnen oder Angebotsvorschlägen für alle Kommunikationskanäle.  Optional. <a href="https://experienceleague.adobe.com/en/docs/campaign/automation/response-manager/about-response-manager" target="_blank">Weitere Informationen</a> (Dokumentation zu Campaign v8) <br /> </td> 
    <td> Marketing<br /> </td> 
   </tr> 
   <tr> 
    <td> Zugriff auf externe Daten (Federated Data Access)<br /> </td> 
-   <td> Bietet die Option Federated Data Access (FDA) , um in einer oder mehreren externen Datenbanken gespeicherte Informationen zu verarbeiten, sodass Sie auf externe Daten zugreifen können, ohne die Datenstruktur in Adobe Campaign zu ändern.  Optional. <a href="https://experienceleague.adobe.com/docs/campaign/automation/workflows/advanced-management/accessing-an-external-database-fda.html?lang=de" target="_blank">Weitere Informationen</a> <br /> </td> 
+   <td> Bietet die Option Federated Data Access (FDA) , um in einer oder mehreren externen Datenbanken gespeicherte Informationen zu verarbeiten, sodass Sie auf externe Daten zugreifen können, ohne die Datenstruktur in Adobe Campaign zu ändern.  Optional. <a href="https://experienceleague.adobe.com/docs/campaign/automation/workflows/advanced-management/accessing-an-external-database-fda.html" target="_blank">Weitere Informationen</a> <br /> </td> 
    <td> Alle<br /> </td> 
   </tr> 
   <tr> 
@@ -193,7 +193,7 @@ In der folgenden Tabelle sind alle nativen Campaign-Packages aufgeführt.
   </tr> 
   <tr> 
    <td> Couponverwaltung<br /> </td> 
-   <td> Erstellt einen Couponsatz, der künftigen Marketing-Angeboten hinzugefügt wird. Optional. <a href="https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/personalize/personalized-coupons.html?lang=de" target="_blank">Weitere Informationen</a> <br /> </td> 
+   <td> Erstellt einen Couponsatz, der künftigen Marketing-Angeboten hinzugefügt wird. Optional. <a href="https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/personalize/personalized-coupons.html" target="_blank">Weitere Informationen</a> <br /> </td> 
    <td> Marketing<br /> </td> 
   </tr> 
   <tr> 
@@ -202,7 +202,7 @@ In der folgenden Tabelle sind alle nativen Campaign-Packages aufgeführt.
    <td> Marketing<br /> </td> 
   </tr> 
   <tr> 
-   <td> Zentrales/lokales Marketing (dezentrales Marketing)<br /> </td> 
+   <td> Zentrales/lokales Marketing (Verteiltes Marketing)<br /> </td> 
    <td> Durchführung von Kooperationskampagnen zwischen zentralen Entitäten (Hauptsitz, Marketing-Abteilungen usw.) und Lokalstellen (Verkaufsstellen, regionale Agenturen usw.). Optional. <a href="https://experienceleague.adobe.com/docs/campaign/automation/distributed-marketing/about-distributed-marketing.html?lang=de" target="_blank">Weitere Informationen</a><br /> </td> 
    <td> Marketing </td> 
   </tr> 
@@ -223,7 +223,7 @@ In der folgenden Tabelle sind alle nativen Campaign-Packages aufgeführt.
   </tr> 
   <tr> 
    <td> Integration mit freigegebenen Adobe Experience Cloud-Zielgruppen<br /> </td> 
-   <td> Ermöglicht den Austausch und die Freigabe von Audiences/Segmenten mit Adobe CX Enterprise-Lösungen und -Programmen. IMS erforderlich. <a href="https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/audience/create-audiences/shared-audiences" target="_blank">Weitere Informationen</a> (Dokumentation zu Campaign v8) <br /> </td> 
+   <td> Ermöglicht den Austausch und die Freigabe von Audiences/Segmenten mit Adobe CX Enterprise-Lösungen und -Programmen. IMS erforderlich. <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/audience/create-audiences/shared-audiences" target="_blank">Weitere Informationen</a> (Dokumentation zu Campaign v8) <br /> </td> 
    <td> Marketing<br /> </td> 
   </tr> 
   <tr> 
@@ -237,7 +237,7 @@ In der folgenden Tabelle sind alle nativen Campaign-Packages aufgeführt.
    <td> Alle</td> 
   </tr> 
   <tr> 
-   <td> Weiterleitung an Mid-Sourcing-<br /> </td> 
+   <td> Weiterleitung an Mid-Sourcing <br /> </td> 
    <td> Beschreibt die Installation und Konfiguration eines Mid-Sourcing-Servers sowie die Bereitstellung einer Instanz, die es Dritten ermöglicht, Nachrichten im Mid-Sourcing-Modus zu senden. Optional. <a href="../../installation/using/mid-sourcing-server.md">Weitere Informationen</a> <br /> </td> 
    <td> Marketing </td> 
   </tr> 
@@ -247,7 +247,7 @@ In der folgenden Tabelle sind alle nativen Campaign-Packages aufgeführt.
    <td> Mid-Sourcing </td> 
   </tr> 
   <tr> 
-   <td> AMP-<br /> </td> 
+   <td> AMP-Unterstützung<br /> </td> 
    <td> Ermöglicht die Verwendung des neuen interaktiven AMP für das E-Mail-Format und das Senden dynamischer E-Mails. Optional. <a href="https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/emails/defining-interactive-content.html?lang=de" target="_blank">Weitere Informationen</a> <br /> </td> 
    <td> Alle </td> 
   </tr> 
@@ -263,30 +263,30 @@ In der folgenden Tabelle sind alle nativen Campaign-Packages aufgeführt.
 
 Sie müssen die Versandkanäle (E-Mail, Mobile-Kanal, Mobile-App-Kanal, LINE usw.) installieren vor der Installation von Transaktionsnachrichten (Message Center-Paket). Wenn Sie ein reines E-Mail-Message-Center-Projekt gestartet haben und anschließend einen neuen Kanal hinzufügen müssen, müssen Sie die folgenden Schritte ausführen:
 
-1. Installieren Sie den neuen Kanal, z. B. **Mobile-Kanal** mithilfe des Package Import-Assistenten ( **[!UICONTROL Tools > Erweitert > Package importieren > Adobe Campaign-Paket]**).
-1. Importieren Sie die Datei **[!UICONTROL Tools > Erweitert > Paket importieren > Datei]** und wählen Sie:
+1. Installieren Sie den neuen Kanal, z. B. den **Mobile-Kanal**, mithilfe des Package-Import-Assistenten ( **[!UICONTROL Tools > Erweitert > Package importieren > Adobe Campaign-Package]**).
+1. Importieren Sie die Datei ( **[!UICONTROL Tools > Erweitert > Paket importieren > Datei]**) und wählen Sie:
 
    ```
    \datakit\nms\[Your language]\package\messageCenter.xml
    ```
 
-1. Behalten Sie unter **[!UICONTROL Zu importierender XML-Dateninhalt]** nur die Message-Center-Versandvorlage bei, die dem zugehörigen Kanal entspricht. Wenn Sie beispielsweise den Kanal **Mobile** hinzugefügt haben, behalten Sie nur das Element **entities** bei, das der Vorlage **[!UICONTROL Mobile-Transaktionsnachricht]** (smsTriggerMessage) entspricht. Wenn Sie den **Mobile-App-Kanal** hinzugefügt haben, behalten Sie nur die Vorlagen **iOS-Transaktionsnachricht** (iosTriggerMessage) und **Android-Transaktionsnachricht** (androidTriggerMessage) bei.
+1. Behalten Sie im zu importierenden **[!UICONTROL XML-Dateninhalt]** nur die Message-Center-Versandvorlage bei, die dem zugehörigen Kanal entspricht. Wenn Sie beispielsweise den **Mobile-Kanal** hinzugefügt haben, behalten Sie nur das Element **entities** bei, das der Vorlage **[!UICONTROL Mobile-Transaktionsnachricht]** (smsTriggerMessage) entspricht. Wenn Sie den **Mobile-App-Kanal** hinzugefügt haben, behalten Sie nur die **iOS-Transaktionsnachrichtenvorlagen** (iosTriggerMessage) und **Android-Transaktionsnachrichten** (androidTriggerMessage) bei.
 
    ![](assets/messagecenter_install_channel.png)
 
 
 ### [!DNL LINE] Kanaleinrichtung{#line-package}
 
-Um den [!DNL LINE] Kanal einzurichten, müssen Sie zunächst das [!DNL LINE] installieren.
+Um den Kanal [!DNL LINE] einzurichten, müssen Sie zunächst das Paket [!DNL LINE] installieren.
 
 Im Kontext einer Mid-Sourcing-Konfiguration ist Folgendes erforderlich:
 
-* Installieren Sie das [!DNL LINE]-Paket sowohl auf der Marketing- als auch auf der MID-Instanz
+* Installieren Sie das Paket [!DNL LINE] sowohl auf der Marketing- als auch auf der MID-Instanz
 
-* Richten Sie das externe [!DNL LINE]-Konto auf der MKT-Instanz so ein, dass es auf die MID-Instanz verweist, indem Sie den Versandmodus ändern. [Mehr erfahren](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/send/other-channels/line#configure-line-external){target="_blank"} (Dokumentation zu Campaign v8)
+* Richten Sie das externe Konto [!DNL LINE] auf der MKT-Instanz so ein, dass es auf die MID-Instanz verweist, indem Sie den Versandmodus ändern. [Mehr erfahren](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/other-channels/line#configure-line-external){target="_blank"} (Dokumentation zu Campaign v8)
 
-* Richten Sie die [!DNL LINE] Anmeldeinformationen im externen Konto auf der MID-Instanz ein.
+* Richten Sie die [!DNL LINE]-Anmeldeinformationen im externen Konto auf der MID-Instanz ein.
 
 >[!CAUTION]
 >
->Die Message-Center-Versandvorlagen für [!DNL LINE] Kanal sind nicht verfügbar, wenn die Message-Center-Pakete vor dem [!DNL LINE] installiert wurden.
+>Die Message-Center-Versandvorlagen für den Kanal [!DNL LINE] sind nicht verfügbar, wenn die Message-Center-Pakete vor [!DNL LINE] installiert sind.

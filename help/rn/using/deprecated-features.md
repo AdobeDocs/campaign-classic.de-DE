@@ -43,10 +43,10 @@ topic_v2:
     internal-label: Security
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: 503b0c03759c7ca69626252699555a1c7724c324
+source-git-commit: 64e07f44352a5e0f6463e61cd3352c2193e553f3
 workflow-type: tm+mt
-source-wordcount: '1846'
-ht-degree: 98%
+source-wordcount: '1862'
+ht-degree: 97%
 ---
 # Eingestellte und entfernte Funktionen {#deprecated-and-removed-features}
 
@@ -135,7 +135,7 @@ In diesem Abschnitt werden Funktionen und Leistungsmerkmale aufgelistet, die aus
   </td>
   </tr>
    <td>Reporting<br></td>
-   <td><p>Nach dem End-of-Life von Adobe Flash Player sind der Tacho-Bericht und die Rendering-Engine für Grafiken nicht mehr verfügbar. <a href="../../reporting/using/creating-a-new-report.md">Weitere Informationen</a></p>
+   <td><p>Nach dem End-of-Life von Adobe Flash Player sind der Tacho-Bericht und die Rendering-Engine für Grafiken nicht mehr verfügbar. <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/creating-new-reports/creating-a-new-report" target="_blank">Weitere Informationen</a></p>
   </tr>
   <tr>  
    <td>Fax-Kanal<br></td>
@@ -143,7 +143,7 @@ In diesem Abschnitt werden Funktionen und Leistungsmerkmale aufgelistet, die aus
   </tr>
   <tr>
   <td>Demdex-Domain<br></td>
-  <td><p> Ab der Version Campaign 21.1.3 ist die demdex-Domain, die für den Import und Export von Zielgruppen in Adobe CX Enterprise verwendet wurde, nicht mehr verfügbar. <a href="https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/audience/create-audiences/configuring-shared-audiences-integration-in-adobe-campaign" target="_blank">Mehr erfahren</a> (Dokumentation zu Campaign v8)</p> 
+  <td><p> Ab der Version Campaign 21.1.3 ist die demdex-Domain, die für den Import und Export von Zielgruppen in Adobe CX Enterprise verwendet wurde, nicht mehr verfügbar. <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/audience/create-audiences/configuring-shared-audiences-integration-in-adobe-campaign" target="_blank">Mehr erfahren</a> (Dokumentation zu Campaign v8)</p> 
   </td>
   </tr>
    <tr> 
