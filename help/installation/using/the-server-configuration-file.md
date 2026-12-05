@@ -729,7 +729,7 @@ Im Folgenden finden Sie die verschiedenen Parameter des Knotens **ims**. Dies is
 
 Im Folgenden finden Sie die verschiedenen Parameter des **JavaScript**-Knotens. Dies ist die Konfiguration des JavaScript-Interpreters.
 
-Weitere Informationen finden Sie in der [Dokumentation zur Berichterstellung](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/creating-new-reports/actions-on-reports#memory-allocation){target="_blank"}.
+Weitere Informationen finden Sie in der [Dokumentation zur Berichterstellung](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/analytics/reports/creating-new-reports/actions-on-reports#memory-allocation){target="_blank"}.
 
 <table> 
  <thead> 

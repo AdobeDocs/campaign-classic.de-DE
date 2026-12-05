@@ -43,9 +43,9 @@ Marketer und Operatoren verwenden Eingabeformulare, um Datensätze zu erstellen,
 >
 >Im Zuge der Umstellung von Campaign v7 auf v8 wurde die Campaign Classic-Dokumentation optimiert und neu organisiert. Allgemeine Funktionen sind jetzt nur noch in der Dokumentation zu Campaign v8 verfügbar. Informationen zum Erstellen, Ändern und Validieren von Eingabeformularen finden Sie in der Dokumentation zu Campaign v8 .
 >
->[![Bild](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/editing-forms){target="_blank"}
+>[![Bild](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/developer/schemas-forms/editing-forms){target="_blank"}
 
 ## Formulare in der Dokumentation zu Campaign v8 {#v8-documentation}
 
-* [Formulare bearbeiten](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/editing-forms){target="_blank"} (Dokumentation zu Campaign v8): Formulartypen, Bilder, Erstellen eines einfachen oder mehrseitigen Formulars, Ändern eines Werksformulars und Validieren von Formularen.
+* [Formulare bearbeiten](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/developer/schemas-forms/editing-forms){target="_blank"} (Dokumentation zu Campaign v8): Formulartypen, Bilder, Erstellen eines einfachen oder mehrseitigen Formulars, Ändern eines Werksformulars und Validieren von Formularen.
 * [Eingabeformulare](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/developer/schemas-forms/forms){target="_blank"} (Dokumentation zu Campaign v8): Struktur, Formatierung, Container und Steuerelemente von Eingabeformularen.
