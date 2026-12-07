@@ -32,7 +32,7 @@ topic_v2:
 source-git-commit: 75d65377f93a40be104f7ec817e6a7609cccaf93
 workflow-type: tm+mt
 source-wordcount: '739'
-ht-degree: 0%
+ht-degree: 2%
 ---
 # Migrationstests{#testing-the-migration}
 
@@ -48,7 +48,7 @@ Sie sollten über eine Test-/Entwicklungsumgebung verfügen, um Migrationstests 
 1. Erstellen Sie eine Sicherungskopie der Datenbank der Entwicklungsumgebung.
 1. Beenden Sie alle Adobe Campaign-Prozesse auf der Entwicklungsinstanz.
 1. Erstellen Sie ein Backup der Datenbank der Produktionsumgebung und stellen Sie sie als Entwicklungsumgebung wieder her.
-1. Bevor Sie die Adobe Campaign-Services starten, führen Sie das Skript **freezeInstance.js** aus, mit dem Sie die Datenbank von allen Objekten löschen können, die beim Starten des Backups ausgeführt wurden.
+1. Bevor Sie die Adobe Campaign-Services starten, führen Sie das Skript **freezeInstance.js** zur Kauterisierung aus. Damit können Sie die Datenbank von allen Objekten löschen, die beim Starten des Backups ausgeführt wurden.
 
    ```
    nlserver javascript nms:freezeInstance.js -instance:<instance> -arg:<run|dry>
@@ -56,7 +56,7 @@ Sie sollten über eine Test-/Entwicklungsumgebung verfügen, um Migrationstests 
 
    >[!NOTE]
    >
-   >Der Befehl wird standardmäßig im **-**-Modus gestartet und listet alle Anforderungen auf, die von diesem Befehl ausgeführt wurden, ohne sie zu starten. Verwenden Sie zum Ausführen von Kauterisierungsanfragen **Befehl** run“.
+   >Der Befehl wird standardmäßig im **trockenen** Modus gestartet und listet alle Anforderungen auf, die von diesem Befehl ausgeführt wurden, ohne sie zu starten. Verwenden Sie **run** im Befehl, um Ausscheidungsanfragen auszuführen.
 
 1. Stellen Sie sicher, dass Ihre Backups korrekt sind, indem Sie versuchen, sie wiederherzustellen. Stellen Sie sicher, dass Sie auf Ihre Datenbank, Ihre Tabellen, Ihre Daten usw. zugreifen können.
 1. Testen Sie das Migrationsverfahren in der Entwicklungsumgebung.
@@ -85,12 +85,12 @@ Verschiedene Optionen ermöglichen es Ihnen, die Auswirkungen einer Migration zu
 
 >[!NOTE]
 >
->* Sie müssen die Option **-instance:`<instanceame>`** verwenden. Es wird davon abgeraten, die Option **-allInstances** zu verwenden.
->* Mit dem Adobe Campaign-Aktualisierungsbefehl **postupgrade** können Sie Ressourcen synchronisieren und Schemas und die Datenbank aktualisieren. Dieser Vorgang kann nur einmal und nur auf dem Anwendungsserver ausgeführt werden. Nach der Synchronisierung von Ressourcen können Sie mit **Befehl** postupgrade“ erkennen, ob die Synchronisierung Fehler oder Warnungen erzeugt.
+>* Sie müssen die Option **-instance:`<instanceame>`** verwenden. Die Verwendung der Option **-allinstances** wird nicht empfohlen.
+>* Mit dem Adobe Campaign-Aktualisierungsbefehl (**postupgrade**) können Sie Ressourcen synchronisieren und Schemata und die Datenbank aktualisieren. Dieser Vorgang kann nur einmal und nur auf dem Anwendungsserver ausgeführt werden. Nach dem Synchronisieren der Ressourcen können Sie mit dem Befehl **postupgrade** erkennen, ob die Synchronisierung Fehler oder Warnungen erzeugt.
 
 ### Nicht standardmäßige oder fehlende Objekte
 
-* Mit der Option **-showCustomEntities** wird die Liste aller nicht standardmäßigen Objekte angezeigt:
+* Die Option **-showCustomEntities** zeigt die Liste aller nicht standardmäßigen Objekte an:
 
   ```
   nlserver.exe config -showCustomEntities -instance:<instance-name>
@@ -153,30 +153,30 @@ Bei den folgenden Ausdrücken wird nach gesucht (von Schreibweise abhängig):
    <td> Diese Bibliothek darf nicht verwendet werden.<br /> </td> 
   </tr> 
   <tr> 
-   <td> LOGON(<br /> </td> 
+   <td> Logon(<br /> </td> 
    <td> PU-0003<br /> </td> 
    <td> Warnung<br /> </td> 
    <td> Diese Verbindungsmethode darf nicht mehr verwendet werden.<br /> </td> 
   </tr> 
   <tr> 
-   <td> new SoapMethodCall(<br /> </td> 
+   <td> new SoapMethodCall(<br />) </td> 
    <td> PU-0004<br /> </td> 
    <td> Warnung<br /> </td> 
-   <td> Diese Funktion wird nur unterstützt, wenn sie in JavaScript-Code verwendet wird, der von einer Sicherheitszone im Modus <strong>sessionTokenOnly</strong> ausgeführt wird<br /> </td> 
+   <td> Diese Funktion wird nur unterstützt, wenn sie im JavaScript-Code verwendet wird, der in einer Sicherheitszone ausgeführt wird, die sich im Modus <strong>sessionTokenOnly</strong> befindet.<br /> </td> 
   </tr> 
   <tr> 
    <td> SQL=<br /> </td> 
    <td> PU-0005<br /> </td> 
    <td> Fehler<br /> </td> 
-   <td> Diese Art von Fehler führt zu einem Migrationsfehler.<br /> </td> 
+   <td> Dieser Fehlertyp führt zu einem Migrationsfehler.<br /> </td> 
   </tr> 
   <tr> 
    <td> crmDeploymentType=„OnPremise“<br /> </td> 
    <td> PU-0007<br /> </td> 
    <td> Fehler<br /> </td> 
    <td> Diese Art der Bereitstellung wird nicht mehr unterstützt. Der Bereitstellungstyp für Office 365- und On-Premise-Microsoft CRM-Connectoren wird jetzt nicht mehr unterstützt. 
-   </br>Wenn Sie einen dieser veralteten Bereitstellungstypen in einem externen Konto verwenden, sollte dieses externe Konto gelöscht werden und Sie sollten dann den Befehl <b>postupgrade</b> ausführen. 
-   </br>Informationen zum Ändern der Web-API-Bereitstellung finden Sie unter <a href="../../platform/using/crm-connectors.md">Web-Anwendungen</a>.<br /> </td>
+   </br>Wenn Sie einen dieser veralteten Bereitstellungstypen in einem externen Konto verwenden, sollte dieses externe Konto gelöscht werden, und Sie sollten dann den Befehl <b>Postupgrade</b> ausführen. 
+   </br>Informationen zur Änderung der Web-API-Bereitstellung finden Sie unter <a href="../../platform/using/crm-connectors.md">Web-Anwendungen</a>.<br /> </td>
   </tr> 
   <tr> 
    <td> CRM v1(mscrmWorkflow/sfdcWorkflow)<br /> </td> 
