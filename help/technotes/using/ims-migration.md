@@ -35,7 +35,7 @@ topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
 source-git-commit: a43e591a565a18d79f583d975e3e812c5435b0c0
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '1842'
 ht-degree: 100%
 ---
@@ -192,7 +192,7 @@ Sie müssen jetzt alle API-Integrationen aktualisieren, die Aufrufe an Adobe Cam
 
 Weitere Informationen zu den Schritten zur API-Integration finden Sie in den folgenden Code-Beispielen.
 
-Wenn Sie die Authentifizierung über das Adobe Identity Management System (IMS) verwenden, sollten Sie zum Generieren einer WSDL-Datei die Autorisierung hinzufügen: Bearer &lt;IMS_Technical_Token_Token> im Postman-Aufruf:
+Wenn Sie die Authentifizierung über das Adobe-Identitäts-Management-System (IMS) verwenden, sollten Sie zum Generieren einer WSDL-Datei die Autorisierung hinzufügen: Bearer &lt;IMS_Technical_Token_Token> im Postman-Aufruf:
 
 ```
 curl --location --request POST 'https://<instance_url>/nl/jsp/schemawsdl.jsp?schema=nms:rtEvent' \--header 'Authorization: Bearer <Technical account access token>'
