@@ -70,7 +70,7 @@ Select ist die Datenbank-Engine unter den in der Dropdown-Liste aufgeführten.
 
 ![](assets/s_ncs_install_db_select_engine.png)
 
-Die unterstützten Datenbanken sind in der Kompatibilitätsmatrix für Campaign [&#128279;](../../rn/using/compatibility-matrix.md) aufgeführt.
+Die unterstützten Datenbanken sind in der Kompatibilitätsmatrix für Campaign [](../../rn/using/compatibility-matrix.md) aufgeführt.
 
 Identifizieren Sie den Server und wählen Sie den auszuführenden Vorgangstyp aus. In diesem Fall **[!UICONTROL Datenbank erstellen oder wiederverwenden]**.
 
@@ -160,7 +160,7 @@ In der letzten Phase des Assistenten können Sie die Datenbank erstellen. Klicke
 
 Nachdem die Datenbank erstellt wurde, können Sie erneut eine Verbindung herstellen, um die Konfiguration der Instanz abzuschließen.
 
-Sie müssen jetzt den Bereitstellungsassistenten starten, um die Konfiguration der Instanz abzuschließen. Siehe Bereitstellungsassistent für [&#128279;](../../installation/using/deploying-an-instance.md#deployment-assistant).
+Sie müssen jetzt den Bereitstellungsassistenten starten, um die Konfiguration der Instanz abzuschließen. Siehe Bereitstellungsassistent für [](../../installation/using/deploying-an-instance.md#deployment-assistant).
 
 Die Verbindungseinstellungen für die mit der Instanz verknüpfte Datenbank werden in der Datei **`/conf/config-<instance>.xml`** im Adobe Campaign-Installationsverzeichnis gespeichert.
 
@@ -251,7 +251,7 @@ In der letzten Phase des Assistenten können Sie die Datenbank erstellen. Klicke
 
 Sobald die Datenbankerstellung abgeschlossen ist, können Sie die Verbindung wiederherstellen, um die Instanzkonfiguration abzuschließen.
 
-Sie müssen jetzt den Bereitstellungsassistenten starten, um die Konfiguration der Instanz abzuschließen. Siehe Bereitstellungsassistent für [&#128279;](../../installation/using/deploying-an-instance.md#deployment-assistant).
+Sie müssen jetzt den Bereitstellungsassistenten starten, um die Konfiguration der Instanz abzuschließen. Siehe Bereitstellungsassistent für [](../../installation/using/deploying-an-instance.md#deployment-assistant).
 
 Die Verbindungseinstellungen für die mit der Instanz verknüpfte Datenbank werden in der Datei **`/conf/config-<instance>.xml`** im Adobe Campaign-Installationsverzeichnis gespeichert.
 
