@@ -1,6 +1,6 @@
 ---
 product: campaign
-title: Interaktion und Angebotsverwaltung
+title: Erste Schritte mit Interaction
 description: Erfahren Sie, wie Sie Ihren Kontakten die besten Angebote auf der Grundlage von Eignungsregeln senden können
 feature: Interaction, Offers
 exl-id: 62b8fdcd-8423-496c-8407-ab89a3a70721
@@ -22,14 +22,12 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 77efa1dcdb82a478e93565e84099d568f6a5f5fe
-workflow-type: ht
+source-git-commit: 7935eb10dc9985046ba216788ddf56ca379f726b
+workflow-type: tm+mt
 source-wordcount: '545'
 ht-degree: 100%
 ---
-# Interaction und Angebotsverwaltung{#interaction-and-offer-management}
-
-
+# Erste Schritte mit Interaction{#interaction-and-offer-management}
 
 Interaction ermöglicht es Ihnen, während einer Interaktion mit einem bestimmten Kontakt (einer Kundin bzw. einem Kunden oder einer Zielgruppe) in Echtzeit zu reagieren, indem Sie ein einzelnes oder mehrere angepasste Angebote unterbreiten. Bei diesen Angeboten kann es sich beispielsweise um einfache Kommunikationsnachrichten, Sonderangebote für ein oder mehrere Produkte oder einen Service handeln.
 

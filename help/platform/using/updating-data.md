@@ -32,10 +32,10 @@ subfeature_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 62ea0fc1f8ee3e06d1edb6b6f5fc412e6120a4fc
+source-git-commit: 42177a5a7f07ed7b20667a89fddaa734ffb150ac
 workflow-type: tm+mt
-source-wordcount: '811'
-ht-degree: 98%
+source-wordcount: '837'
+ht-degree: 96%
 ---
 # Aktualisieren von Daten{#updating-data}
 
@@ -122,7 +122,7 @@ Der Inhalt einer Liste kann exportiert werden. So konfigurieren Sie den Export u
 
 ## Für einen Service anmelden {#subscribing-to-a-service}
 
-Normalerweise melden sich Empfangende über eine spezielle Landingpage für einen Newsletter an, wie [in diesem Abschnitt](../../delivery/using/managing-subscriptions.md) beschrieben. Für die Profile von gefilterten Empfängerinnen und Empfänger kann jedoch manuell ein Dienst (Newsletter oder viraler Dienst) abonniert werden. Gehen Sie dazu wie folgt vor:
+Normalerweise melden sich Empfangende über eine spezielle Landingpage für einen Newsletter an, wie [in diesem Abschnitt](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"} beschrieben. Für die Profile von gefilterten Empfängerinnen und Empfänger kann jedoch manuell ein Dienst (Newsletter oder viraler Dienst) abonniert werden. Gehen Sie dazu wie folgt vor:
 
 1. Markieren Sie die gewünschten Empfänger und wählen Sie sie mit der rechten Maustaste aus.
 1. Wählen Sie **[!UICONTROL Aktionen > Auswahl für einen Dienst anmelden...]**.
@@ -146,10 +146,10 @@ In der oberen Hälfte des Assistenten werden Informationen bezüglich der Ausfü
 
 Wenn Sie die Option **[!UICONTROL Auftrag nicht in der Datenbank protokollieren]** abwählen, ist die Auswahl oder Erstellung eines Ausführungsordners erforderlich, in dem die den Auftrag betreffenden Protokollnachrichten gespeichert werden.
 
-Im Tab **[!UICONTROL Abonnements]**&#x200B;**&#x200B;**, zugänglich über die vom Vorgang betroffenen Empfängerprofile oder den Verzeichnisknoten **[!UICONTROL Profile und Zielgruppen > Dienste und Abonnements]** kann das Ergebnis der Anmeldung geprüft werden.
+Im Tab **[!UICONTROL Abonnements]******, zugänglich über die vom Vorgang betroffenen Empfängerprofile oder den Verzeichnisknoten **[!UICONTROL Profile und Zielgruppen > Dienste und Abonnements]** kann das Ergebnis der Anmeldung geprüft werden.
 
 ![](assets/s_ncs_user_selection_subscribe_service_4.png)
 
 >[!NOTE]
 >
->Näheres zur Konfiguration der Informationsdienste wird auf [dieser Seite](../../delivery/using/managing-subscriptions.md) erläutert.
+>Näheres zur Konfiguration der Informationsdienste wird auf [dieser Seite](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"} erläutert.

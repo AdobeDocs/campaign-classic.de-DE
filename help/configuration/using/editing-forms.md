@@ -1,6 +1,6 @@
 ---
 product: campaign
-title: Bearbeiten von Formularen
+title: Eingabeformulare
 description: Bearbeiten von Formularen
 feature: Configuration
 role: Developer
@@ -29,13 +29,13 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: fbec0d30371fa85a6a3097c79dc25eff5652fd1c
+source-git-commit: 7935eb10dc9985046ba216788ddf56ca379f726b
 workflow-type: tm+mt
 source-wordcount: '150'
 ht-degree: 33%
 ---
 
-# Bearbeiten von Formularen{#editing-forms}
+# Eingabeformulare{#editing-forms}
 
 Marketer und Operatoren verwenden Eingabeformulare, um Datensätze zu erstellen, zu ändern und in der Vorschau anzuzeigen. Forms zeigt eine visuelle Darstellung von Informationen an.
 
@@ -43,9 +43,9 @@ Marketer und Operatoren verwenden Eingabeformulare, um Datensätze zu erstellen,
 >
 >Im Zuge der Umstellung von Campaign v7 auf v8 wurde die Campaign Classic-Dokumentation optimiert und neu organisiert. Allgemeine Funktionen sind jetzt nur noch in der Dokumentation zu Campaign v8 verfügbar. Informationen zum Erstellen, Ändern und Validieren von Eingabeformularen finden Sie in der Dokumentation zu Campaign v8 .
 >
->[![Bild](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/developer/schemas-forms/editing-forms){target="_blank"}
+>[![Bild](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/editing-forms){target="_blank"}
 
 ## Formulare in der Dokumentation zu Campaign v8 {#v8-documentation}
 
-* [Formulare bearbeiten](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/developer/schemas-forms/editing-forms){target="_blank"} (Dokumentation zu Campaign v8): Formulartypen, Bilder, Erstellen eines einfachen oder mehrseitigen Formulars, Ändern eines Werksformulars und Validieren von Formularen.
+* [Formulare bearbeiten](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/editing-forms){target="_blank"} (Dokumentation zu Campaign v8): Formulartypen, Bilder, Erstellen eines einfachen oder mehrseitigen Formulars, Ändern eines Werksformulars und Validieren von Formularen.
 * [Eingabeformulare](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/developer/schemas-forms/forms){target="_blank"} (Dokumentation zu Campaign v8): Struktur, Formatierung, Container und Steuerelemente von Eingabeformularen.

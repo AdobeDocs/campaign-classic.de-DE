@@ -41,8 +41,8 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d7e5f68c0d2e0b94fd5cfdf2981bed29f33d9f62
-workflow-type: ht
+source-git-commit: 42177a5a7f07ed7b20667a89fddaa734ffb150ac
+workflow-type: tm+mt
 source-wordcount: '1797'
 ht-degree: 100%
 ---
@@ -57,7 +57,7 @@ ht-degree: 100%
 >
 >Auf dieser Seite wird die **Campaign Classic v7-spezifische Konfiguration** für die Bounce-E-Mail- und Quarantäneverwaltung in Hybrid- und On-Premise-Bereitstellungen dokumentiert.
 
-## Ursachen von fehlgeschlagenen Sendungen
+## Ursachen von fehlgeschlagenen Sendungen {#understanding-delivery-failures}
 
 Informationen zu häufigen Konzepten bei fehlgeschlagenen Sendungen, Fehlertypen und Anleitungen zur Fehlerbehebung finden Sie in der [Dokumentation zu Versandfehlern in Campaign v8](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/send/monitor/delivery-failures){target="_blank"}.
 
@@ -143,7 +143,7 @@ Bei On-Premise-Installationen wendet der MTA eine einzige **Domain-Verwaltungsre
 <!--![](assets/tech_quarant_domain_rules_02.png)-->
 
 * Sie haben die Möglichkeit, gewisse Authentifizierungsnormen und Verschlüsselungsschlüssel zu aktivieren, um den Domain-Namen zu prüfen: **Sender ID**, **DomainKeys**, **DKIM**, **S/MIME**.
-* Mit den **SMTP-Relais**-Parametern können Sie die IP-Adresse und den Port eines Relais-Servers für eine bestimmte Domain konfigurieren. Weiterführende Informationen hierzu finden Sie in [diesem Abschnitt](../../installation/using/configuring-campaign-server.md#smtp-relay).
+* Mit den **SMTP-Relais**-Parametern können Sie die IP-Adresse und den Port eines Relais-Servers für eine bestimmte Domain konfigurieren. Weiterführende Informationen hierzu finden Sie in [diesem Abschnitt](../../installation/using/configuring-campaign-server.md).
 
 Wenn Ihre Nachrichten mit **[!UICONTROL im Namen von]** in der Absenderadresse angezeigt werden, vergewissern Sie sich, dass Sie Ihre E-Mails nicht mit der **Sender ID** signieren, dem veralteten proprietären Authentifizierungsstandard für E-Mails von Microsoft. Wenn die Option **[!UICONTROL Sender ID]** aktiviert ist, deaktivieren Sie das entsprechende Feld und wenden Sie sich an die [Adobe-Kundenunterstützung](https://helpx.adobe.com/de/enterprise/admin-guide.html/enterprise/using/support-for-experience-cloud.ug.html). Ihre Zustellbarkeit wird nicht beeinträchtigt.
 

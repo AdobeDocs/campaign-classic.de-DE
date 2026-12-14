@@ -45,8 +45,8 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 586c6688e2abd3b6e55389bd1fa219d2c596d07d
-workflow-type: ht
+source-git-commit: 42177a5a7f07ed7b20667a89fddaa734ffb150ac
+workflow-type: tm+mt
 source-wordcount: '1023'
 ht-degree: 100%
 ---
@@ -111,8 +111,8 @@ In Adobe Campaign Classic wird das **Zustellbarkeits-Monitoring** über den Wo
 **Für On-Premise-Installationen** finden Sie hier einige zusätzliche Richtlinien zum Monitoring der Zustellbarkeit:
 
 * Prüfen Sie regelmäßig den [Versanddurchsatz](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/analytics/reports/ac-reports/global-reports#delivery-throughput){target="_blank"} (Dokumentation zu Campaign v8) für die gesamte Plattform, um festzustellen, ob er der ursprünglichen Einstellung entspricht.
-* Achten Sie darauf, dass [weitere Zustellversuche](delivery-failures-quarantine.md#retries-after-a-delivery-temporary-failure) in den Versandvorlagen korrekt eingerichtet sind (30 Minuten für das Versuchsintervall und mehr als 20 weitere Versuche).
-* Prüfen Sie regelmäßig, ob das [Bounce](delivery-failures-quarantine.md#bounce-mail-management)-Postfach zugänglich ist, und sorgen Sie dafür, dass die Gültigkeit des Kontos nicht abläuft.
+* Achten Sie darauf, dass [weitere Zustellversuche](communication-channels.md) in den Versandvorlagen korrekt eingerichtet sind (30 Minuten für das Versuchsintervall und mehr als 20 weitere Versuche).
+* Prüfen Sie regelmäßig, ob das [Bounce](delivery-failures-quarantine.md#bounce-mail-config)-Postfach zugänglich ist, und sorgen Sie dafür, dass die Gültigkeit des Kontos nicht abläuft.
 * Prüfen Sie, ob die einzelnen Versanddurchsätze (über das [ Versand-Dashboard](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/send/monitor/delivery-dashboard){target="_blank"} abrufbar) der Gültigkeit des Versandinhalts entsprechen (&quot;Flash Sales&quot; zum Beispiel sollten innerhalb von Minuten, nicht von Tagen zugestellt werden).
 * Wenn der Versand in Schüben erfolgt, stellen Sie sicher, dass genügend Zeit vorhanden ist, damit ein Schub fertiggestellt werden kann, bevor der nächste beginnt.
 * Prüfen Sie, ob die Anzahl der Fehler und der neuen [Quarantänen](delivery-failures-quarantine.md) der anderer Sendungen entspricht.
@@ -122,7 +122,7 @@ In Adobe Campaign Classic wird das **Zustellbarkeits-Monitoring** über den Wo
 
 Bei Problemen mit Sendungen in **Hybrid-/On-Premise-Bereitstellungen** können spezifische Aktionen durchgeführt werden:
 
-* [Probleme mit der Zustellbarkeit](../../production/using/performance-and-throughput-issues.md#deliverability_issues)
+* [Probleme mit der Zustellbarkeit](../../production/using/performance-and-throughput-issues.md#deliverability-issues)
 * [Probleme mit der Bildanzeige](../../production/using/image-display-issues.md)
 * [Performance-Probleme beim Versand](delivery-performance-troubleshooting.md)
 * [Probleme mit temporären Dateien](../../production/using/temporary-files.md) – *nur On-Premise-Kunden*

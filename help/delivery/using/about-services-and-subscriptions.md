@@ -1,8 +1,7 @@
 ---
 product: campaign
-title: Über Services und Abonnements
+title: Services und Abonnements
 description: Erste Schritte mit Services und Abonnements in Adobe Campaign
-badge-v8: label="Also applies to v8" type="Positive" tooltip="Also applies to Campaign v8"
 feature: Subscriptions
 role: User
 exl-id: eb72f19a-7669-4596-bf9b-8c0ce22b67bf
@@ -35,17 +34,35 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 3e213ecc670d5a3cb8299c092ccbb5303858327d
-workflow-type: ht
-source-wordcount: '159'
-ht-degree: 100%
+source-git-commit: 42177a5a7f07ed7b20667a89fddaa734ffb150ac
+workflow-type: tm+mt
+source-wordcount: '219'
+ht-degree: 46%
 ---
-# Über Services und Abonnements{#about-services-and-subscriptions}
+# Services und Abonnements{#about-services-and-subscriptions}
 
-Mit Adobe Campaign können Sie Informationsdienste wie Newsletter erstellen und verwalten und die Abonnements für diese Dienste verwalten. Dabei können mehrere Services parallel definiert werden, z. B. spezialisierte Newsletter für bestimmte Kategorien, Themen oder Bereiche einer Website, Abonnements zu verschiedenen Arten von Warnmeldungen und Echtzeitbenachrichtigungen. Weiterführende Informationen finden Sie im Abschnitt [Abonnements verwalten](managing-subscriptions.md).
-
-Sie können es den empfangenden Personen Ihres Versands auch ermöglichen, ihn mit Mitgliedern ihres sozialen oder beruflichen Netzwerks zu teilen. Fügen Sie dazu die entsprechenden Links in Ihren Versand ein. Sie können diesen Freigabeprozess sowie die Anzahl der Besuche auf den betroffenen Seiten verfolgen. Weiterführende Informationen finden Sie unter [Virale Marketing-Strategien](viral-and-social-marketing.md).
+Mit Adobe Campaign können Sie Informationsdienste wie Newsletter erstellen und verwalten und die Abonnements für diese Dienste verwalten. Dabei können mehrere Services parallel definiert werden, z. B. spezialisierte Newsletter für bestimmte Kategorien, Themen oder Bereiche einer Website, Abonnements zu verschiedenen Arten von Warnmeldungen und Echtzeitbenachrichtigungen.
 
 >[!NOTE]
 >
->Diese Funktion ist standardmäßig in Adobe Campaign verfügbar. Die optionale Anwendung „Social Marketing“ ermöglicht Ihnen, über Facebook und X (früher bekannt als Twitter) mit Ihrer Kundschaft sowie interessierten Personen in Kontakt zu treten.
+>Im Zuge der Umstellung von Campaign v7 auf v8 wurde die Campaign Classic-Dokumentation optimiert und neu organisiert. Allgemeine Funktionen sind jetzt nur noch in der Dokumentation zu Campaign v8 verfügbar.
+
+>[!BEGINTABS]
+
+>Dokumentation zu [!TAB Services und Abonnements]
+
+Weitere Informationen zu Services und Abonnements finden Sie in der [Dokumentation zu Campaign v8](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target=_blank}.
+
+
+[![Bild](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}
+
+
+>[!TAB Abonnements und Freigabe]
+
+In der Dokumentation zu Campaign v8 **erfahren Sie, wie Sie Services, Abonnements und die Freigabe Ihrer Sendungen verwalten**:
+
+* [Abonnements verwalten](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}: Erstellen und verwalten Sie Informations-Services und verwalten Sie Abonnements.
+* [Virales und Social-Media-Marketing](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/viral-and-social-marketing){target="_blank"}: Ermöglicht Empfängern die Freigabe Ihrer Sendungen in ihrem Netzwerk und verfolgt die Freigabe.
+
+
+>[!ENDTABS]

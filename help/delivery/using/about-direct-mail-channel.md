@@ -37,10 +37,10 @@ role_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 0fdce84d7da1ff42a406ace8f1a180f6a426646a
-workflow-type: ht
-source-wordcount: '388'
-ht-degree: 100%
+source-git-commit: 42177a5a7f07ed7b20667a89fddaa734ffb150ac
+workflow-type: tm+mt
+source-wordcount: '368'
+ht-degree: 89%
 ---
 # Über den Briefpost-Kanal{#about-direct-mail-channel}
 
@@ -67,15 +67,15 @@ Weitere Informationen zum Briefpost-Kanal finden Sie in der [Dokumentation zu Ca
 Die wichtigsten Schritte zur Erstellung eines Briefpost-Versands und zur Definition der Zielgruppe finden Sie **in der Dokumentation zu Campaign v8**:
 
 * [Erstellen eines Briefpost-Versands](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html?lang=del#creating-a-direct-mail-delivery){target="_blank"}: Erfahren Sie mehr über die verschiedenen Schritte, die zum Erstellen eines Briefpost-Versands erforderlich sind.
-* [Definieren der Briefpost-Zielgruppe](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html?lang=de#creating-a-direct-mail-delivery#defining-the-direct-mail-audience){target="_blank"}: Erfahren Sie, wie Sie die Zielgruppe für Ihren Briefpost-Versand definieren, indem Sie die Zielgruppenprofile identifizieren.
-* [Definieren der Briefpost-Inhalte](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html?lang=de#creating-a-direct-mail-delivery#defining-the-direct-mail-content){target="_blank"}: Erfahren Sie, wie Sie die Inhalte Ihres Briefpost-Versands definieren, einschließlich der Personalisierungselemente und Datenfelder.
+* [Definieren der Briefpost-Zielgruppe](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html#defining-the-direct-mail-audience){target="_blank"}: Erfahren Sie, wie Sie die Zielgruppe für Ihren Briefpost-Versand definieren, indem Sie die Zielgruppenprofile identifizieren.
+* [Definieren der Briefpost-Inhalte](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html#defining-the-direct-mail-content){target="_blank"}: Erfahren Sie, wie Sie die Inhalte Ihres Briefpost-Versands definieren, einschließlich der Personalisierungselemente und Datenfelder.
 
 >[!TAB Validieren und Senden von Briefpost]
 
 Auf den folgenden Seiten in der **Dokumentation zu Campaign v8** erfahren Sie, wie Sie Ihren Briefpost-Versand validieren und versenden:
 
-* [Validieren des Versands](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html?lang=de#creating-a-direct-mail-delivery#validating){target="_blank"}: Erfahren Sie, wie Sie das Ergebnis der Analyse und den Inhalt der Ausgabedatei prüfen.
-* [Durchführen des Versands](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html?lang=de#creating-a-direct-mail-delivery#start-delivery){target="_blank"}: Erfahren Sie, wie Sie Ihren Briefpost-Versand durch Generieren der Extraktionsdatei durchführen.
+* [Validieren des Versands](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html?lang=de#validating){target="_blank"}: Erfahren Sie, wie Sie das Ergebnis der Analyse und den Inhalt der Ausgabedatei prüfen.
+* [Durchführen des Versands](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html#start-delivery){target="_blank"}: Erfahren Sie, wie Sie Ihren Briefpost-Versand durch Generieren der Extraktionsdatei durchführen.
 
 
 
