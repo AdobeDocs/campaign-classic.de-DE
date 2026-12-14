@@ -38,19 +38,19 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 503b0c03759c7ca69626252699555a1c7724c324
+source-git-commit: 42177a5a7f07ed7b20667a89fddaa734ffb150ac
 workflow-type: tm+mt
-source-wordcount: '3901'
+source-wordcount: '3937'
 ht-degree: 3%
 ---
 # Liste der Campaign Classic-Optionen{#configuring-campaign-options}
 
-Mit **[!UICONTROL Knoten Administration / Plattform]** Optionen können Sie Adobe Campaign-Optionen konfigurieren. Einige davon sind bei der Installation von Campaign integriert und andere können bei Bedarf manuell hinzugefügt werden. Die verfügbaren Optionen variieren je nach den mit Ihrer Instanz installierten Paketen.
+Mit dem Knoten **[!UICONTROL Administration / Plattform / Optionen]** können Sie Adobe Campaign-Optionen konfigurieren. Einige davon sind bei der Installation von Campaign integriert und andere können bei Bedarf manuell hinzugefügt werden. Die verfügbaren Optionen variieren je nach den mit Ihrer Instanz installierten Paketen.
 
 
 >[!CAUTION]
 >
->* Optionen, die auf dieser Seite nicht aufgeführt sind, sind nur intern und **dürfen nicht geändert werden**.
+>* Die auf dieser Seite nicht aufgeführten Optionen sind nur intern und **dürfen nicht geändert werden**.
 >
 >* Das Ändern oder Aktualisieren von Adobe Campaign-Optionen kann nur von erfahrenen Benutzern durchgeführt werden.
 
@@ -65,11 +65,11 @@ Mit **[!UICONTROL Knoten Administration / Plattform]** Optionen können Sie Adob
  </thead> 
  <tbody> 
   <tr> 
-   <td> <span class="uicontrol">Deliverability_LastBroadLogMsgDate</span> <br /> </td> 
-   <td> Datum des letzten Abrufs von broadLogMsg der Zustellbarkeitsinstanz.<br /> </td> 
+   <td> <span class="uicontrol">Zustellbarkeit_LastBroadLogMsgDate</span> <br /> </td> 
+   <td> Datum des letzten Abrufs von broadLogMsg von der Zustellbarkeitsinstanz.<br /> </td> 
   </tr> 
   <tr> 
-   <td> <span class="uicontrol">Deliverability_LastBroadLogMsgSent</span> <br /> </td> 
+   <td> <span class="uicontrol">Zustellbarkeit_LastBroadLogMsgSent</span> <br /> </td> 
    <td> Datum des letzten an die Zustellbarkeitsinstanz gesendeten broadLogMsg.<br /> </td> 
   </tr> 
   <tr> 
@@ -94,7 +94,7 @@ Mit **[!UICONTROL Knoten Administration / Plattform]** Optionen können Sie Adob
   </tr> 
   <tr> 
    <td> <span class="uicontrol">NmsBilling_MainActionThreshold</span> <br /> </td> 
-   <td> Mindestanzahl an Empfängern, damit ein Versand als Hauptversand im Abrechnungsbericht betrachtet werden kann.<br /> </td> 
+   <td> Minimale Empfängeranzahl, damit ein Versand als Hauptversand im Abrechnungsbericht betrachtet werden kann.<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">NmsBroadcast_DefaultProvider</span> <br /> </td> 
@@ -110,7 +110,7 @@ Mit **[!UICONTROL Knoten Administration / Plattform]** Optionen können Sie Adob
   </tr> 
   <tr> 
    <td> <span class="uicontrol">NmsBroadcast_MidAnalyzeBatchSize</span> <br /> </td> 
-   <td> Gruppierungsgröße von Versandteilen bei der Analyse von Mid-Sourcing-Sendungen.<br /> </td> 
+   <td> Gruppierungsgröße der Versandteile bei der Analyse von Mid-Sourcing-Sendungen.<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">NmsBroadcast_MsgValidityDuration</span> <br /> </td> 
@@ -134,7 +134,7 @@ Mit **[!UICONTROL Knoten Administration / Plattform]** Optionen können Sie Adob
   </tr> 
   <tr> 
    <td> <span class="uicontrol">NmsDelivery_FromAddressMasks</span> <br /> </td> 
-   <td> Ermöglicht die Definition der Syntax der Absenderadresse, die zum Senden einer Nachricht verwendet wird.<br /> </td> 
+   <td> Hier können Sie die Syntax der „Von“-Adresse definieren, die beim Senden einer Nachricht verwendet wird.<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">NmsDelivery_ImageServerTimeout</span> <br /> </td> 
@@ -146,7 +146,7 @@ Mit **[!UICONTROL Knoten Administration / Plattform]** Optionen können Sie Adob
   </tr> 
   <tr> 
    <td> <span class="uicontrol">NmsDelivery_MaxRecommendedAttachments</span> <br /> </td> 
-   <td> Ermöglicht die Festlegung einer maximalen Anzahl von Anhängen in einer E-Mail- oder Transaktions-E-Mail-Vorlage. Wenn dieser Wert überschritten wird, wird bei der Veröffentlichung der Transaktions-E-Mail-Vorlage in den Versandanalyseprotokollen eine Warnung angezeigt. Der Standardwert ist 1 Anlage.<br /> </td> 
+   <td> Ermöglicht die Festlegung einer maximalen Anzahl von Anhängen in einer E-Mail- oder Transaktions-E-Mail-Vorlage. Wenn dieser Wert überschritten wird, wird bei der Veröffentlichung der Transaktions-E-Mail-Vorlage in den Versandanalyseprotokollen eine Warnung angezeigt. Der Standardwert ist 1 Anhang.<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">NmsDelivery_MaxRetry</span> <br /> </td> 
@@ -158,35 +158,35 @@ Mit **[!UICONTROL Knoten Administration / Plattform]** Optionen können Sie Adob
   </tr> 
   <tr> 
    <td> <span class="uicontrol">NmsDelivery_NoCountBroadLogMsgPush</span> <br /> </td> 
-   <td> Deaktivieren Sie die broadLogMsg-Anzahl für Push-Nachrichten.<br /> </td> 
+   <td> Die broadLogMsg-Anzahl für Push-Nachrichten deaktivieren.<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">NmsDeliveryWizard_ShowDeliveryWeight</span> <br /> </td> 
-   <td> Nachrichtengewichtung im Versand-Assistenten anzeigen<br /> </td> 
+   <td> Nachrichtengewichtung im Versand-Assistenten anzeigen.<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">NmsEmail_DefaultErrorAddr</span> <br /> </td> 
-   <td> E-Mail-Standardadresse 'Fehler' auf Instanzebene wird für den E-Mail-Versand verwendet, wenn sie vom Benutzer leer gelassen wird.<br /> </td> 
+   <td> Die standardmäßige „Fehler“-E-Mail-Adresse auf Instanzebene wird für den E-Mail-Versand verwendet, wenn sie vom Benutzer leer gelassen wird.<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">NmsEmail_DefaultFromAddr</span> <br /> </td> 
-   <td> Standardmäßige „Von“-E-Mail-Adresse auf Instanzebene, die für den E-Mail-Versand verwendet wird, wenn sie vom Benutzer leer gelassen wird.<br /> </td> 
+   <td> Die standardmäßige „Von“-E-Mail-Adresse auf Instanzebene wird für den E-Mail-Versand verwendet, wenn sie von Benutzer leer gelassen wird.<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">NmsEmail_DefaultReplyToAddr</span> <br /> </td> 
-   <td> Standardmäßige „Antwort-an“-E-Mail-Adresse auf Instanzebene, die für den E-Mail-Versand verwendet wird, wenn sie von Benutzenden leer gelassen wird.<br /> </td> 
+   <td> Die standardmäßige „Antwort-an“-E-Mail-Adresse auf Instanzebene wird für den E-Mail-Versand verwendet, wenn sie von Benutzer leer gelassen wird.<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">NmsEmail_ExpOrganization</span> <br /> </td> 
-   <td> Allgemeiner Name des Kunden. Wird in einigen Warnmeldungen verwendet, die den Empfängern angezeigt werden.<br /> „Sie erhalten diese Nachricht, weil Sie mit „Organisation“ oder einem verbundenen Unternehmen in Kontakt standen. So erhalten Sie keine Nachrichten mehr von „Organisation“<br /> </td> 
+   <td> Allgemeiner Name des Kunden. Wird in einigen Warnmeldungen verwendet, die den Empfängern angezeigt werden.<br /> „Sie erhalten diese Nachricht, weil Sie mit „Organisation“ oder einem verbundenen Unternehmen in Kontakt standen. Keine Nachrichten mehr von „Organisation“<br /> erhalten </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">NmsEmail_FromName</span> <br /> </td> 
-   <td> E-Mail-Standardbeschriftung 'Von' auf Instanzebene wird für den E-Mail-Versand verwendet, wenn sie von Benutzer leer gelassen wird.<br /> </td> 
+   <td> Die standardmäßige „Von“-E-Mail-Beschriftung auf Instanzebene wird für den E-Mail-Versand verwendet, wenn sie von Benutzer leer gelassen wird.<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">NmsEmail_ReplyToName</span> <br /> </td> 
-   <td> Standard-E-Mail-Beschriftung 'Antwort an' auf Instanzebene, die für den E-Mail-Versand verwendet wird, wenn sie von Benutzer leer gelassen wird.<br /> </td> 
+   <td> Die standardmäßige „Antwort-an“-E-Mail-Beschriftung auf Instanzebene wird für den E-Mail-Versand verwendet, wenn sie von Benutzenden leer gelassen wird.<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">NmsEmail_RetryCount</span> <br /> </td> 
@@ -206,11 +206,11 @@ Mit **[!UICONTROL Knoten Administration / Plattform]** Optionen können Sie Adob
   </tr> 
   <tr> 
    <td> <span class="uicontrol">NmsLine_AESKey</span> <br /> </td> 
-   <td> AES-Schlüssel, der im „lineImage“-Servlet zur Codierung der URLs verwendet wird (LINE-Kanal).<br /> </td> 
+   <td> AES-Schlüssel, der im „lineImage“-Servlet zum Codieren der URLs verwendet wird (LINE-Kanal).<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">NmsNPAI_EmailMaxError</span> <br /> </td> 
-   <td> Bei Kanal „E-Mail“ (als Standard verwenden) : Maximale Anzahl von akzeptierten Fehlern für SOFT-Fehler beim Versand, bevor der Empfänger unter Quarantäne gestellt wird.<br /> </td> 
+   <td> Bei Kanal „E-Mail“ (standardmäßig verwenden) : Maximale Anzahl akzeptierter Fehler bei SOFT-Fehlern während des Versands, bevor der Empfänger unter Quarantäne gestellt wird.<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">NmsNPAI_EmailSignificantErrorDelay</span> <br /> </td> 
@@ -222,7 +222,7 @@ Mit **[!UICONTROL Knoten Administration / Plattform]** Optionen können Sie Adob
   </tr> 
   <tr> 
    <td> <span class="uicontrol">NmsNPAI_MobileSignificantErrorDelay</span> <br /> </td> 
-   <td> Auf Kanal „Mobile“ : Minimaler Zeitraum seit dem vorherigen referenzierten SOFT-Fehler, bevor ein neuer SOFT-Fehler berücksichtigt wird.<br /> </td> 
+   <td> Auf Kanal „Mobile“ : Minimaler Zeitraum, der seit dem vorherigen referenzierten SOFT-Fehler zu verbringen ist, bevor ein neuer SOFT-Fehler berücksichtigt wird.<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">NmsMidSourcing_LogsPeriodHour</span> <br /> </td>
@@ -262,11 +262,11 @@ Mit **[!UICONTROL Knoten Administration / Plattform]** Optionen können Sie Adob
   </tr>
   <tr> 
    <td> <span class="uicontrol">NmsServer_MirrorPageUrl</span> <br /> </td> 
-   <td> URL des Mirrorseiten-Servers (standardmäßig sollte sie mit NmsTracking_ServerUrl identisch sein).<br /> Dies ist der Standardwert von E-Mail-Sendungen, wenn die URL in der Routing-Definition nicht angegeben ist.<br /> </td> 
+   <td> URL des Mirrorseiten-Servers (standardmäßig sollte sie mit NmsTracking_ServerUrl identisch sein).<br /> Dies ist der Standardwert für E-Mail-Sendungen, wenn die URL in der Routing-Definition nicht angegeben ist.<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">NmsSMS_Priority</span> <br /> </td> 
-   <td> Parameter der gesendeten SMS-Nachrichten: an das SMS-Gateway gesendete Informationen zur Angabe der Nachrichtenpriorität.<br /> </td> 
+   <td> Parameter der gesendeten SMS-Nachrichten: An das SMS-Gateway gesendete Informationen, die die Priorität der Nachricht angeben.<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">NmsSMS_RetryCount</span> <br /> </td> 
@@ -274,11 +274,11 @@ Mit **[!UICONTROL Knoten Administration / Plattform]** Optionen können Sie Adob
   </tr> 
   <tr> 
    <td> <span class="uicontrol">NmsSMS_RetryPeriod</span> <br /> </td> 
-   <td> Zeitraum, in dem weitere Zustellversuche für SMS-Nachrichten unternommen werden.<br /> </td> 
+   <td> Zeitraum, in dem weitere Zustellversuche für SMS-Nachrichten durchgeführt werden.<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">NmsUserAgentStats_LastConsolidation</span> <br /> </td> 
-   <td> Letztes Konsolidierungsdatum für Statistiken <span class="uicontrol">NmsUserAgent</span>.<br /> </td> 
+   <td> Letztes Konsolidierungsdatum für <span class="uicontrol">NmsUserAgent</span>-Statistiken.<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">NmsWebSegments_LastStates</span> <br /> </td> 
@@ -286,7 +286,7 @@ Mit **[!UICONTROL Knoten Administration / Plattform]** Optionen können Sie Adob
   </tr> 
   <tr> 
    <td> <span class="uicontrol">XtkBarcode_SpecialChar</span> <br /> </td> 
-   <td> Aktivieren/Deaktivieren der Unterstützung für Sonderzeichen in Code128.<br /> </td> 
+   <td> Aktivieren/Deaktivieren der Unterstützung für Sonderzeichen für Code128.<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">XtkEmail_Characters</span> <br /> </td> 
@@ -294,7 +294,7 @@ Mit **[!UICONTROL Knoten Administration / Plattform]** Optionen können Sie Adob
   </tr> 
   <tr> 
    <td> <span class="uicontrol">XtkSecurity_Restrict_EditXML</span> </td> 
-   <td> Fügen Sie diese Option mit dem Wert „0“ hinzu, um die Bearbeitung des XML-Codes von Sendungen zu deaktivieren (Rechtsklick/<span class="uicontrol">XML-Quelle bearbeiten</span> oder <span class="uicontrol">Tastaturbefehl Strg+F4</span>).<br /> </td> 
+   <td> Fügen Sie diese Option mit dem Wert „0“ hinzu, um die Bearbeitung des XML-Codes von Sendungen zu deaktivieren (Kurzbefehl zum Bearbeiten der XML-Quelle </span> oder <span class="uicontrol">STRG+F4</span> mit der rechten Maustaste).<br /> <span class="uicontrol"></td> 
   </tr>  
  </tbody> 
 </table>
@@ -318,11 +318,11 @@ Mit **[!UICONTROL Knoten Administration / Plattform]** Optionen können Sie Adob
  <tbody> 
   <tr> 
    <td> <span class="uicontrol">NcmResourcesDir</span> <br /> </td> 
-   <td> Speicherort der Ressourcen für die Veröffentlichung in der Adobe Campaign-Client-Konsole. Weitere Informationen finden Sie in <a href="../../delivery/using/formatting.md#image-referencing">diesem Abschnitt</a>.<br /> </td> 
+   <td> Speicherort der Ressourcen für die Veröffentlichung in der Adobe Campaign-Client-Konsole. Weitere Informationen finden Sie in <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/formatting" target="_blank">diesem Abschnitt</a>.<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">NcmResourcesDirPreview</span> <br /> </td> 
-   <td> Speicherort der Ressourcen für die Vorschau in der Adobe Campaign-Client-Konsole. Weitere Informationen finden Sie in <a href="../../delivery/using/formatting.md#image-referencing">diesem Abschnitt</a>.<br /> </td> 
+   <td> Speicherort der Ressourcen für die Vorschau in der Adobe Campaign-Client-Konsole. Weitere Informationen finden Sie in <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/formatting" target="_blank">diesem Abschnitt</a>.<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">NmsDelivery_DefaultIgnoredImage</span> <br /> </td> 
@@ -334,7 +334,7 @@ Mit **[!UICONTROL Knoten Administration / Plattform]** Optionen können Sie Adob
   </tr> 
   <tr> 
    <td> <span class="uicontrol">NmsDelivery_ImageSubDirectory</span> <br /> </td> 
-   <td> Ordner, in dem die Bilder auf dem Server gespeichert werden.<br /> </td> 
+   <td> Ordner, in dem die Bilder auf dem Server gespeichert werden sollen.<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">NmsServer_LogoPath</span> <br /> </td> 
@@ -342,11 +342,11 @@ Mit **[!UICONTROL Knoten Administration / Plattform]** Optionen können Sie Adob
   </tr> 
   <tr> 
    <td> <span class="uicontrol">NcmPublishingDir</span> <br /> </td> 
-   <td> Stammordner für Veröffentlichungen.<br /> Weiterführende Informationen zur Erstellung von HTML und Textinhalten finden Sie in <a href="../../delivery/using/using-a-content-template.md">diesem Abschnitt</a>.<br /> </td> 
+   <td> Stammordner für Veröffentlichungen.<br /> Weiterführende Informationen zur Erstellung von HTML und Textinhalten finden Sie in <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/using-a-content-template" target="_blank">diesem Abschnitt</a>.<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">XtkImageUrl</span> <br /> </td> 
-   <td> Ermöglicht die Definition des Servers, auf dem die im Versand verwendeten Bilder gespeichert werden, damit der Browser sie abrufen kann.<br /> Für Build-Versionen &lt;= 5098 verwenden wir die URL der Bilder, die auf die Instanz hochgeladen wurden.<br /> Bei Build-Versionen &gt; 5098 verwenden wir stattdessen die öffentliche URL des Versands oder die URL der Option <span class="uicontrol">XtkFileRes_Public</span>URL.<br /> </td> 
+   <td> Ermöglicht die Definition des Servers, auf dem die im Versand verwendeten Bilder gespeichert werden, damit der Browser sie abrufen kann.<br /> Für Build-Versionen &lt;= 5098 verwenden wir die URL der Bilder, die auf die Instanz hochgeladen wurden.<br /> Bei Build-Versionen &gt; 5098 verwenden wir stattdessen die öffentliche URL des Versands oder die URL der Option <span class="uicontrol">XtkFileRes_Public_URL</span>.<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">NmsDelivery_MediaInstance</span> <br /> </td> 
@@ -395,14 +395,14 @@ Mit **[!UICONTROL Knoten Administration / Plattform]** Optionen können Sie Adob
   </tr> 
   <tr> 
    <td> <span class="uicontrol">NmsOperation_OperationMgtDebug</span> <br /> </td> 
-   <td> Ermöglicht die Überwachung der Ausführung <a href="https://experienceleague.adobe.com/docs/campaign/automation/workflows/introduction/wf-type/technical-workflows.html?lang=de" target="_blank"> technischen Workflows </a>operationMgt). Wenn aktiviert (Wert „1„), werden die Ausführungsinformationen in den Workflow-Auditprotokollen protokolliert.<br /> </td> 
+   <td> Ermöglicht die Überwachung der Ausführung des technischen Workflows <a href="https://experienceleague.adobe.com/docs/campaign/automation/workflows/introduction/wf-type/technical-workflows.html?lang=de" target="_blank">operationMgt</a>. Wenn aktiviert (Wert „1„), werden die Ausführungsinformationen in den Workflow-Auditprotokollen protokolliert.<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">NmsOperation_TimeRange</span> <br /> </td> 
    <td> Zeitraum für die Zielgruppenbestimmungs- und Extraktionsbedingungen im geplanten Modus.<br /> </td> 
   </tr> 
   <tr> 
-   <td> <span class="uicontrol">WORKFLOW_ANALYSISThreshold</span> <br /> </td> 
+   <td> <span class="uicontrol">Workflow_AnalysisThreshold</span> <br /> </td> 
    <td> Anzahl der betroffenen Datensätze, nach denen die Tabellenstatistiken automatisch neu berechnet werden.<br /> </td> 
   </tr> 
   <tr> 
@@ -435,20 +435,20 @@ Mit **[!UICONTROL Knoten Administration / Plattform]** Optionen können Sie Adob
  </thead> 
  <tbody> 
   <tr> 
-   <td> <span class="uicontrol">RestrictEditingOOTBSchema</span> <br /> </td> 
-   <td> (ab Version 21.1.3) Wenn 1 ausgewählt ist (Standardwert), wird die Bearbeitung von integrierten Schemata durch diese Option deaktiviert.<br /> </td> 
+   <td> <span class="uicontrol">Bearbeitung beschränkenOOTBSchema</span> <br /> </td> 
+   <td> (Ab Version 21.1.3) Wenn „1“ ausgewählt ist (Standardwert), wird die Bearbeitung von integrierten Schemata durch diese Option deaktiviert.<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">RestrictEditingOOTBJavascript</span> <br /> </td> 
-   <td> (ab Version 21.1.3) Wenn „1“ ausgewählt ist (Standardwert), wird mit dieser Option die Bearbeitung von integrierten JavaScript-Codes deaktiviert.<br /> </td> 
+   <td> (Ab Version 21.1.3) Wenn „1“ ausgewählt ist (Standardwert), wird die Bearbeitung von integrierten JavaScript-Codes durch diese Option deaktiviert.<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">XtkAcceptOldPasswords</span> <br /> </td> 
-   <td> (Kompatibilitätsmodus für die Installation: build&gt;6000) Bei Aktivierung (Wert „1„) ermöglicht diese Option die Verwendung alter Kennwörter, die in der Datenbank für die Verbindung mit externen Konten oder der Instanz gespeichert sind.<br /> </td> 
+   <td> (Kompatibilitätsmodus für die Installation: Build&gt;6000) Wenn aktiviert (Wert „1„), ermöglicht diese Option die Verwendung alter Kennwörter, die in der Datenbank für die Verbindung mit externen Konten oder der Instanz gespeichert sind.<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">XtkKey</span> <br /> </td> 
-   <td> Dieser Schlüssel wird zum Verschlüsseln der meisten Kennwörter in der Datenbank verwendet. (externe Konten, LDAP-Kennwort …).<br /> </td> 
+   <td> Dieser Schlüssel wird zum Verschlüsseln der meisten Kennwörter in der Datenbank verwendet. (Externe Konten, LDAP-Kennwort…).<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">XtkSecurity_Allow_PrivilegeEscalation</span> <br /> </td> 
@@ -456,19 +456,19 @@ Mit **[!UICONTROL Knoten Administration / Plattform]** Optionen können Sie Adob
   </tr> 
   <tr> 
    <td> <span class="uicontrol">XtkSecurity_Disable_ControlsOnFileDownload</span> <br /> </td> 
-   <td> Wenn „1“ ausgewählt ist, werden mit dieser Option die ACL-Steuerelemente während eines Datei-Downloads (über fileDownload.jsp) deaktiviert.<br /> </td> 
+   <td> Wenn „1“ ausgewählt ist, werden mit dieser Option ACL-Steuerelemente während eines Datei-Downloads (über fileDownload.jsp) deaktiviert.<br /> </td> 
   </tr> 
   <tr> 
-   <td> <span class="uicontrol">XtkSecurity_Disable_JSFileSandboxing</span> <br /> </td> 
+   <td> <span class="uicontrol">XtkSecurity_Disable_JSFileSandbox</span> <br /> </td> 
    <td> Wenn „1“ ausgewählt ist, deaktiviert diese Option die Datei-Sandbox in JavaScript.<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">XtkSecurity_SaveOptions_AllowNonAdmin</span> <br /> </td> 
-   <td> Wenn auf „true“ gesetzt, autorisierter Benutzer ohne Administratorrechte, die xtkOption-Werte über den Bereitstellungsassistenten zu aktualisieren.<br /> </td> 
+   <td> Ist hierfür „true“ festgelegt, autorisiert ein Benutzer ohne Administratorrechte, die xtkOption-Werte über den Bereitstellungsassistenten zu aktualisieren.<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">XtkSecurity_Unsafe_DecryptString</span> <br /> </td> 
-   <td> Wenn 1 ausgewählt ist, ermöglicht diese Option die Verwendung von decryptString zum Entschlüsseln einiger Kennwörter.<br /> </td> 
+   <td> Wenn „1“ ausgewählt ist, ermöglicht diese Option die Verwendung von „decryptString“ zum Entschlüsseln einiger Kennwörter.<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">XtkTraceDeleteLogin</span> <br /> </td> 
@@ -491,8 +491,8 @@ Mit **[!UICONTROL Knoten Administration / Plattform]** Optionen können Sie Adob
    <td> <span class="uicontrol">MC_ENRICHMENTCustomJS</span> <br /> </td> 
    <td> JavaScript-Bibliothek wird zur Anreicherung von Ereignissen personalisiert Muss die Implementierung dieser beiden Funktionen enthalten:<br /> 
     <ul> 
-     <li> <p> <span class="uicontrol">enrichRtEvents(aiEventId);</span> : reichert Ereignisse in der Datenbank an und speichert sie (wobei <span class="uicontrol">aiEventId</span> der Tabelle der verarbeiteten Echtzeit-Ereignisse entspricht).</p> </li> 
-     <li> <p> <span class="uicontrol">enrichBatchEvents(aiEventId);</span> : reichert Ereignisse in der Datenbank an und speichert sie (wobei <span class="uicontrol">aiEventId</span> der ID-Tabelle der verarbeiteten Batch-Ereignisse entspricht).</p> </li> 
+     <li> <p> <span class="uicontrol">enrichRtEvents(aiEventId);</span> : angereichert und speichert Ereignisse in der Datenbank (wobei <span class="uicontrol">aiEventId</span> der Tabelle der verarbeiteten Echtzeit-Ereignisse entspricht).</p> </li> 
+     <li> <p> <span class="uicontrol">enrichBatchEvents(aiEventId);</span> : erweitert und speichert Ereignisse in der Datenbank (wobei <span class="uicontrol">aiEventId</span> der ID-Tabelle der verarbeiteten Batch-Ereignisse entspricht).</p> </li> 
     </ul> </td> 
   </tr> 
   <tr> 
@@ -509,7 +509,7 @@ Mit **[!UICONTROL Knoten Administration / Plattform]** Optionen können Sie Adob
   </tr> 
   <tr> 
    <td> <span class="uicontrol">MC_RtEventAvgDeliveryTimeAlert</span> <br /> </td> 
-   <td> Warnschwelle für die durchschnittliche Sendungsdauer von Echtzeit-Ereignissen.<br /> </td> 
+   <td> Warnschwelle der durchschnittlichen Sendungsdauer von Echtzeit-Ereignissen.<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">MC_RtEventAvgDeliveryTimeWarning</span> <br /> </td> 
@@ -524,7 +524,7 @@ Mit **[!UICONTROL Knoten Administration / Plattform]** Optionen können Sie Adob
    <td> Hinweisschwelle für die durchschnittliche Verarbeitungszeit von Echtzeit-Ereignissen.<br /> </td> 
   </tr> 
   <tr> 
-   <td> <span class="uicontrol">MC_RtEventAvgQueueAlert</span> <br /> </td> 
+   <td> <span class="uicontrol">MC_RTEventAvgQueueAlert</span> <br /> </td> 
    <td> Warnschwelle für die durchschnittliche Anzahl von Echtzeit-Ereignissen in der Warteschlange.<br /> </td> 
   </tr> 
   <tr> 
@@ -536,7 +536,7 @@ Mit **[!UICONTROL Knoten Administration / Plattform]** Optionen können Sie Adob
    <td> Hinweisschwelle für die durchschnittliche Verweildauer von Echtzeit-Ereignissen in der Warteschlange.<br /> </td> 
   </tr> 
   <tr> 
-   <td> <span class="uicontrol">MC_RtEventAvgQueueWarning</span> <br /> </td> 
+   <td> <span class="uicontrol">MC_RTEventAvgQueueWarning</span> <br /> </td> 
    <td> Hinweisschwelle für die durchschnittliche Anzahl von Echtzeit-Ereignissen in der Warteschlange.<br /> </td> 
   </tr> 
   <tr> 
@@ -564,19 +564,19 @@ Mit **[!UICONTROL Knoten Administration / Plattform]** Optionen können Sie Adob
    <td> Hinweisschwelle für die Mindestanzahl von Echtzeit-Ereignissen in der Warteschlange.<br /> </td> 
   </tr> 
   <tr> 
-   <td> <span class="uicontrol">MC_RtEventQueueAlert</span> <br /> </td> 
+   <td> <span class="uicontrol">MC_RTEventQueueAlert</span> <br /> </td> 
    <td> Schwellenwert vor kritischer Bedingung für die Warteschlange ausstehender Echtzeit-Ereignisse.<br /> </td> 
   </tr> 
   <tr> 
-   <td> <span class="uicontrol">MC_RtEventQueueWarning</span> <br /> </td> 
-   <td> Hinweisschwelle für die Anzeige ausstehender Echtzeit-Ereignisse.<br /> </td> 
+   <td> <span class="uicontrol">MC_RTEventQueueWarning</span> <br /> </td> 
+   <td> Hinweisschwelle für die Warteschlange ausstehender Echtzeit-Ereignisse.<br /> </td> 
   </tr> 
   <tr> 
-   <td> <span class="uicontrol">MC_RtEventThroughputAlert</span> <br /> </td> 
+   <td> <span class="uicontrol">MC_RTEventThroughputAlert</span> <br /> </td> 
    <td> Warnschwelle für den Durchsatz von Echtzeit-Ereignissen.<br /> </td> 
   </tr> 
   <tr> 
-   <td> <span class="uicontrol">MC_RtEventThroughputWarning</span> <br /> </td> 
+   <td> <span class="uicontrol">MC_RTEventThroughputWarning</span> <br /> </td> 
    <td> Hinweisschwelle für den Durchsatz von Echtzeit-Ereignissen.<br /> </td> 
   </tr> 
   <tr> 
@@ -585,7 +585,7 @@ Mit **[!UICONTROL Knoten Administration / Plattform]** Optionen können Sie Adob
   </tr> 
   <tr> 
    <td> <span class="uicontrol">MC_LastRtEventStat</span> <br /> </td> 
-   <td> Aktualisierungszeiger des RtEvent-Status (letztes Datum bis zum Abrufen der Daten).<br /> </td> 
+   <td> Aktualisierungszeiger des RtEvent-Status (Letztes Datum bis zum Abrufen der Daten).<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">NmsLine_MessageCenterURL</span> <br /> </td> 
@@ -670,23 +670,23 @@ Mit **[!UICONTROL Knoten Administration / Plattform]** Optionen können Sie Adob
   </tr>  
     <tr> 
    <td> <span class="uicontrol">WdbcOptions_TableSpaceUser</span> <br /> </td> 
-   <td> Name des Tablespaces, der die Daten der vorkonfigurierten Adobe Campaign-Tabellen enthalten soll.<br />Siehe <a href="../../installation/using/creating-and-configuring-the-database.md">Erstellen und Konfigurieren der Datenbank</a>.</td> 
+   <td> Name des Tablespaces, der die Daten der vorkonfigurierten Adobe Campaign-Tabellen enthalten soll.<br />Siehe <a href="../../installation/using/creating-and-configuring-the-database.md">Datenbank erstellen und konfigurieren</a>.</td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">WdbcOptions_TableSpaceIndex</span> <br /> </td> 
-   <td> Name des Tablespaces, der die Indizes der vorkonfigurierten Adobe Campaign-Tabellen enthalten soll.<br />Siehe <a href="../../installation/using/creating-and-configuring-the-database.md">Erstellen und Konfigurieren der Datenbank</a>.</td> 
+   <td> Name des Tablespaces, der die Indizes der vorkonfigurierten Adobe Campaign-Tabellen enthalten soll.<br />Siehe <a href="../../installation/using/creating-and-configuring-the-database.md">Datenbank erstellen und konfigurieren</a>.</td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">WdbcOptions_TableSpaceWork</span> <br /> </td> 
-   <td> Name des Tablespaces, der die Daten der Adobe Campaign-Arbeitstabellen enthalten soll.<br />Siehe <a href="../../installation/using/creating-and-configuring-the-database.md">Erstellen und Konfigurieren der Datenbank</a>.</td> 
+   <td> Name des Tablespaces, der die Daten der Adobe Campaign-Arbeitstabellen enthalten soll.<br />Siehe <a href="../../installation/using/creating-and-configuring-the-database.md">Datenbank erstellen und konfigurieren</a>.</td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">WdbcOptions_TableSpaceWorkIndex</span> <br /> </td> 
-   <td> Name des Tablespaces, der die Indizes der Adobe Campaign-Arbeitstabellen enthalten soll.<br />Siehe <a href="../../installation/using/creating-and-configuring-the-database.md">Erstellen und Konfigurieren der Datenbank</a>.</td> 
+   <td> Name des Tablespaces, der die Indizes der Adobe Campaign-Arbeitstabellen enthalten soll.<br />Siehe <a href="../../installation/using/creating-and-configuring-the-database.md">Datenbank erstellen und konfigurieren</a>.</td> 
   </tr> 
     <tr> 
    <td> <span class="uicontrol">WdbcOptions_TempDbName</span> <br /> </td> 
-   <td> Ermöglicht die Konfiguration einer separaten Datenbank für Arbeitstabellen auf Microsoft SQL Server, um Backups und Replikation zu optimieren. Die Option entspricht dem Namen der temporären Datenbank: Wenn angegeben, werden Arbeitstabellen in diese Datenbank geschrieben. Beispiel: 'tempdb.dbo.' (beachten Sie, dass der Name mit einem Punkt enden muss). <a href="../../production/using/rdbms-specific-recommendations.md#microsoft-sql-server">Weitere Informationen</a> <br /> </td> 
+   <td> Ermöglicht die Konfiguration einer separaten Datenbank für Arbeitstabellen auf Microsoft SQL Server, um Backups und Replikation zu optimieren. Die Option entspricht dem Namen der temporären Datenbank: Wenn angegeben, werden Arbeitstabellen in diese Datenbank geschrieben. Beispiel: 'tempdb.dbo.' (beachten Sie, dass der Name mit einem Punkt enden muss). <a href="../../production/using/rdbms-specific-recommendations.md#microsoft-sql-server">Mehr dazu</a> <br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">WdbcTimeZone</span> <br /> </td> 
@@ -698,7 +698,7 @@ Mit **[!UICONTROL Knoten Administration / Plattform]** Optionen können Sie Adob
   </tr> 
   <tr> 
    <td> <span class="uicontrol">WdbcUseTimeStampWithTZ</span> <br /> </td> 
-   <td> Speichern die 'datetime'-Felder der Datenbank Zeitzoneninformationen?<br /> </td> 
+   <td> Speichern die „datetime“-Felder der Datenbank Zeitzoneninformationen?<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">XtkDatabaseId</span> <br /> </td> 
@@ -710,7 +710,7 @@ Mit **[!UICONTROL Knoten Administration / Plattform]** Optionen können Sie Adob
   </tr> 
   <tr> 
    <td> <span class="uicontrol">XtkQuery_Schema_LineCount</span> <br /> </td> 
-   <td> Maximale Anzahl von Ergebnissen, die von einer Abfrage für xtk:schema und xtk:srcSchema zurückgegeben werden<br /> </td> 
+   <td> Maximale Anzahl von Ergebnissen, die von einer Abfrage für xtk:schema und xtk:srcSchema zurückgegeben werden.<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">XtkSequence_AutoGeneration</span> <br /> </td> 
@@ -724,7 +724,7 @@ Mit **[!UICONTROL Knoten Administration / Plattform]** Optionen können Sie Adob
    <td> <span class="uicontrol">NlMigration_KeepFolderStructure</span> <br /> </td> 
    <td> Während der Migration wird die Baumstruktur automatisch auf der Grundlage der neuen Versionsstandards umstrukturiert.<br /> Mit dieser Option können Sie die automatische Migration des Navigationsbaums deaktivieren. Wenn Sie sie verwenden, müssen Sie nach der Migration veraltete Ordner löschen, die neuen Ordner hinzufügen und alle erforderlichen Prüfungen durchführen.<br /> 
     <ul> 
-     <li> <p> <span class="uicontrol">Datentyp:</span> Integer</p> </li> 
+     <li> <p> <span class="uicontrol">Datentyp:</span> Ganzzahl</p> </li> 
      <li> <p> <span class="uicontrol">Wert (Text)</span> : 1 </p> </li> 
     </ul> Diese Option sollte nur verwendet werden, wenn der vordefinierte Navigationsbaum zu viele Änderungen erfahren hat.<br /> </td> 
   </tr> 
@@ -738,7 +738,7 @@ Mit **[!UICONTROL Knoten Administration / Plattform]** Optionen können Sie Adob
   </tr> 
   <tr> 
    <td> <span class="uicontrol">XtkCleanup_NoStats</span> <br /> </td> 
-   <td> Geben Sie den Wert „1“ ein, damit die Aktualisierung der Statistiken nicht über den Bereinigungs-Workflow durchgeführt wird.<br /> </td> 
+   <td> Geben Sie den Wert „1“ ein, damit die Aktualisierung der Statistiken nicht durch den Bereinigungs-Workflow erfolgt.<br /> </td> 
   </tr> 
  </tbody> 
 </table>
@@ -787,11 +787,11 @@ Mit **[!UICONTROL Knoten Administration / Plattform]** Optionen können Sie Adob
   </tr> 
   <tr> 
    <td> <span class="uicontrol">WdbcCapabilities_Teradata</span> <br /> </td> 
-   <td> Teradata Connector-Optionen.<br /> </td> 
+   <td> Teradata-Connector-Optionen.<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">WdbcCapabilities_Hive</span> <br /> </td> 
-   <td> Hive-Connector-Optionen.<br /> </td> 
+   <td> Connector-Optionen ausblenden.<br /> </td> 
   </tr> 
  </tbody> 
 </table>
@@ -824,7 +824,7 @@ Mit **[!UICONTROL Knoten Administration / Plattform]** Optionen können Sie Adob
   </tr> 
   <tr> 
    <td> <span class="uicontrol">NmsInteraction_UseDaemon</span> <br /> </td> 
-   <td> Asynchrone Vorschlagsbearbeitung aktivieren/deaktivieren („0“ zum Deaktivieren, „1“ zum Aktivieren).<br /> </td> 
+   <td> Asynchrones Schreiben von Vorschlägen aktivieren/deaktivieren („0“ zum Deaktivieren, „1“ zum Aktivieren).<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">NmsModule_CouponsEnabled</span> <br /> </td> 
@@ -849,7 +849,7 @@ Mit **[!UICONTROL Knoten Administration / Plattform]** Optionen können Sie Adob
   </tr> 
   <tr> 
    <td> <span class="uicontrol">NmsServer_CustomerId</span> <br /> </td> 
-   <td> Kundenkennung, die beim Versand des Abrechnungsberichts verwendet wird.<br /> </td> 
+   <td> Kundenkennung, die beim Senden des Abrechnungsberichts verwendet wird.<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">NmsServer_IntranetURL</span> <br /> </td> 
@@ -865,7 +865,7 @@ Mit **[!UICONTROL Knoten Administration / Plattform]** Optionen können Sie Adob
   </tr> 
   <tr> 
    <td> <span class="uicontrol">XtkPassUnknownSQLFunctionsToRDBMS</span> <br /> </td> 
-   <td> Ermöglicht die Verwendung alter nicht deklarierter SQL-Funktionen nach der Migration. Wir empfehlen dringend, diese Option aufgrund der damit verbundenen Sicherheitsrisiken nicht zu verwenden.<br /> </td> 
+   <td> Ermöglicht die Verwendung alter nicht deklarierter SQL-Funktionen nach der Migration. Aufgrund der damit verbundenen Sicherheitsrisiken wird dringend davon abgeraten, diese Option zu verwenden.<br /> </td> 
   </tr> 
  </tbody> 
 </table>
@@ -890,7 +890,7 @@ Mit **[!UICONTROL Knoten Administration / Plattform]** Optionen können Sie Adob
   </tr> 
   <tr> 
    <td> <span class="uicontrol">NmsTracking_ExtAccount</span> <br /> </td> 
-   <td> Ermöglicht die Definition des externen Kontos des Tracking-Servers.<br /> </td> 
+   <td> Ermöglicht die Definition des externen Kontos des Trackingservers.<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">NmsTracking_Instance</span> <br /> </td> 
@@ -898,7 +898,7 @@ Mit **[!UICONTROL Knoten Administration / Plattform]** Optionen können Sie Adob
   </tr> 
   <tr> 
    <td> <span class="uicontrol">NmsTracking_LastConsolidation</span> <br /> </td> 
-   <td> Letztes Mal, wenn die Tracking-Informationen mit neuen Daten konsolidiert wurden.<br /> </td> 
+   <td> Letztes Mal, als die Tracking-Informationen mit neuen Daten konsolidiert wurden.<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">NmsTracking_OpenFormula</span> <br /> </td> 
@@ -906,7 +906,7 @@ Mit **[!UICONTROL Knoten Administration / Plattform]** Optionen können Sie Adob
   </tr> 
   <tr> 
    <td> <span class="uicontrol">NmsTracking_Password</span> <br /> </td> 
-   <td> Passwort des Trackingservers<br /> </td> 
+   <td> Kennwort für den Trackingserver<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">NmsTracking_Pointer</span> <br /> </td> 
@@ -922,7 +922,7 @@ Mit **[!UICONTROL Knoten Administration / Plattform]** Optionen können Sie Adob
   </tr> 
   <tr> 
    <td> <span class="uicontrol">NmsTracking_ServerUrlList</span> <br /> </td> 
-   <td> Liste der URLs, über die die Tracking-Server kontaktiert werden.<br /> </td> 
+   <td> Liste der URLs, mit denen die Tracking-Server kontaktiert werden.<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">NmsTracking_UserAgentRules</span> <br /> </td> 
@@ -930,7 +930,7 @@ Mit **[!UICONTROL Knoten Administration / Plattform]** Optionen können Sie Adob
   </tr> 
   <tr> 
    <td> <span class="uicontrol">NmsTracking_WebFormula</span> <br /> </td> 
-   <td> Script zur Berechnung der Webtracking-Tags.<br /> </td> 
+   <td> Skript zur Berechnung von Webtracking-Tags.<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">NmsTracking_WebTrackingDelivery</span> <br /> </td> 
@@ -954,20 +954,20 @@ Mit **[!UICONTROL Knoten Administration / Plattform]** Optionen können Sie Adob
  </thead> 
  <tbody> 
   <tr> 
-   <td> <span class="uicontrol">PRIVACY_REQUEST_CONFIRMdeletePending</span> <br /> </td> 
+   <td> <span class="uicontrol">Privacy_Request_ConfirmDeletePending</span> <br /> </td> 
    <td> Wenn Option 1 ausgewählt ist, müssen Sie den Löschvorgang in einem zweiten Schritt manuell in der Benutzeroberfläche bestätigen. Andernfalls werden Daten ohne Bestätigung gelöscht.<br /> </td> 
   </tr> 
   <tr> 
-   <td> <span class="uicontrol">PRIVACY_REQUEST_CONFIRMdeletePendingDelay</span> <br /> </td> 
+   <td> <span class="uicontrol">Privacy_Request_ConfirmDeletePendingDelay</span> <br /> </td> 
    <td> Wartezeit auf die Löschbestätigung vor Stornierung der Anfrage ist aufgehoben.<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">Privacy_Request_MaxErrorAllowed</span> <br /> </td> 
-   <td> Die maximale Anzahl von zulässigen Fehlern bei der Verarbeitung/Löschung einer Datenschutzanfrage.<br /> </td> 
+   <td> Die maximal zulässige Anzahl von Fehlern bei der Verarbeitung/Löschung einer Datenschutzanfrage.<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">Privacy_Request_PurgeDelay</span> <br /> </td> 
-   <td> Verzögerung zwischen der Anfrageerstellung in der Warteschlange und der Löschung der Anfragedaten.<br /> </td> 
+   <td> Verzögerung zwischen der Erstellung einer Anfrage in der Warteschlange und der Löschung der Anfragedaten.<br /> </td> 
   </tr> 
  </tbody> 
 </table>
@@ -988,7 +988,7 @@ Mit **[!UICONTROL Knoten Administration / Plattform]** Optionen können Sie Adob
   </tr> 
   <tr> 
    <td> <span class="uicontrol">XtkLdap_AppLogin</span> <br /> </td> 
-   <td> Anwendungs-Login, um den Server für verschiedene Suchvorgänge zu kontaktieren.<br /> </td> 
+   <td> Anwendungsanmeldung, um den Server für verschiedene Suchvorgänge zu kontaktieren.<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">XtkLdap_AppPassword</span> <br /> </td> 
@@ -996,11 +996,11 @@ Mit **[!UICONTROL Knoten Administration / Plattform]** Optionen können Sie Adob
   </tr> 
   <tr> 
    <td> <span class="uicontrol">XtkLdap_AutoOperator</span> <br /> </td> 
-   <td> Aktiviert die automatische Erstellung von Benutzenden und Rechten in Adobe Campaign.<br /> </td> 
+   <td> Aktiviert die automatische Erstellung von Benutzern und Rechten in Adobe Campaign.<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">XtkLdap_DN</span> <br /> </td> 
-   <td> Berechnungsformel für LDAP-DN basierend auf der Anmeldung.<br /> </td> 
+   <td> Formel zur Berechnung des LDAP-DN basierend auf der Anmeldung.<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">XtkLdap_DNSearch</span> <br /> </td> 
@@ -1008,7 +1008,7 @@ Mit **[!UICONTROL Knoten Administration / Plattform]** Optionen können Sie Adob
   </tr> 
   <tr> 
    <td> <span class="uicontrol">XtkLdap_DNSearchBase</span> <br /> </td> 
-   <td> Suchbasis.<br /> </td> 
+   <td> Suchdatenbank.<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">XtkLdap_DNSearchFilter</span> <br /> </td> 
@@ -1023,16 +1023,16 @@ Mit **[!UICONTROL Knoten Administration / Plattform]** Optionen können Sie Adob
    <td> Authentifizierungstyp für die Verbindung mit dem LDAP-Server (plain, md5, lds, ntlm, dpa).<br /> </td> 
   </tr> 
   <tr> 
-   <td> <span class="uicontrol">XtkLdap_rights</span> <br /> </td> 
-   <td> Aktivieren Sie in Adobe Campaign die Synchronisierung von Berechtigungen und Gruppen aus dem LDAP-Ordner mit spezifischen Berechtigungen.<br /> </td> 
+   <td> <span class="uicontrol">XtkLdap_Rights</span> <br /> </td> 
+   <td> Aktivieren Sie die Synchronisierung von Berechtigungen und Gruppen aus dem LDAP-Ordner mit spezifischen Berechtigungen in Adobe Campaign.<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">XtkLdap_RightsAttr</span> <br /> </td> 
-   <td> LDAP-Attribut, das den Autorisierungsnamen enthält.<br /> </td> 
+   <td> Den Autorisierungsnamen enthaltendes LDAP-Attribut.<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">XtkLdap_RightsBase</span> <br /> </td> 
-   <td> Suchbasis.<br /> </td> 
+   <td> Suchdatenbank.<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">XtkLdap_RightsFilter</span> <br /> </td> 
@@ -1048,7 +1048,7 @@ Mit **[!UICONTROL Knoten Administration / Plattform]** Optionen können Sie Adob
   </tr> 
   <tr> 
    <td> <span class="uicontrol">XtkLdap_Server</span> <br /> </td> 
-   <td> LDAP-Server-Adresse (es ist möglich, einen Port durch Angabe von ":“ als Trennzeichen anzugeben).<br /> </td> 
+   <td> LDAP-Server-Adresse (Sie können einen Port angeben, indem Sie ":“ als Trennzeichen angeben).<br /> </td> 
   </tr> 
  </tbody> 
 </table>
@@ -1065,11 +1065,11 @@ Mit **[!UICONTROL Knoten Administration / Plattform]** Optionen können Sie Adob
  <tbody> 
   <tr> 
    <td> <span class="uicontrol">XtkUseScrollBar</span> <br /> </td> 
-   <td> Wenn der Wert auf 1 festgelegt ist, kann zu Detailformularen eine Bildlaufleiste hinzugefügt werden.<br /> </td> 
+   <td> Der auf 1 gesetzte Wert ermöglicht das Hinzufügen von Bildlaufleisten zu Detailformularen.<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">XtkWebForm_Instance</span> <br /> </td> 
-   <td> Bei der Annullierung von Webformularen im „Andere(r) Server“-Modus zu verwendende Instanz<br /> </td> 
+   <td> Instanz zur Invalidierung von Webformularen im Modus „Andere(r) Server“.<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">XtkWebForm_Password</span> <br /> </td> 
@@ -1081,7 +1081,7 @@ Mit **[!UICONTROL Knoten Administration / Plattform]** Optionen können Sie Adob
   </tr> 
   <tr> 
    <td> <span class="uicontrol">XtkWebForm_ServersURLs</span> <br /> </td> 
-   <td> Benutzerdefinierte Liste der Serveradressen, die bei der Annullierung von Webformularen im Modus 'Andere(r) Server' zu kontaktieren sind.<br /> </td> 
+   <td> Benutzerdefinierte Liste der Serveradressen, die bei der Annullierung von Webformularen im Modus „Andere(r) Server“ zu kontaktieren sind.<br /> </td> 
   </tr> 
  </tbody> 
 </table>

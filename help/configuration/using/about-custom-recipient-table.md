@@ -1,6 +1,6 @@
 ---
 product: campaign
-title: Über die benutzerdefinierte Empfängertabelle
+title: Verwenden einer benutzerdefinierten Empfängertabelle
 description: Über die benutzerdefinierte Empfängertabelle
 feature: Configuration, Custom Resources
 role: User, Developer
@@ -33,9 +33,9 @@ role_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: fbec0d30371fa85a6a3097c79dc25eff5652fd1c
+source-git-commit: 7935eb10dc9985046ba216788ddf56ca379f726b
 workflow-type: tm+mt
-source-wordcount: '374'
+source-wordcount: '375'
 ht-degree: 12%
 ---
 
@@ -52,11 +52,11 @@ Adobe Campaign bietet eine integrierte Empfängertabelle, mit der vordefinierte 
 ## Verwenden einer benutzerdefinierten Empfängertabelle in der Dokumentation zu Campaign v8 {#v8-documentation}
 
 * [Benutzerdefinierte Empfängertabelle verwenden](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/developer/schemas-forms/custom-recipient){target="_blank"} (Dokumentation zu Campaign v8): Grundsätze, Vorteile, Empfehlungen und Einschränkungen.
-* [Schemaeigenschaften](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/developer/schemas-forms/schema-characteristics){target="_blank"} (Dokumentation zu Campaign v8): Die für eine benutzerdefinierte Empfängertabelle erforderlichen Schemata.
+* [Schemamerkmale](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/developer/schemas-forms/schema-characteristics){target="_blank"} (Dokumentation zu Campaign v8): Die für eine benutzerdefinierte Empfängertabelle erforderlichen Schemata.
 * [Zielgruppen-Mapping](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/developer/schemas-forms/target-mapping){target="_blank"} (Dokumentation zu Campaign v8): Erstellen Sie die mit der benutzerdefinierten Tabelle und dem Zielgruppen-Mapping verknüpften Schemata.
-* [Konfigurieren der Benutzeroberfläche](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/developer/schemas-forms/configuring-the-interface){target="_blank"} (Dokumentation zu Campaign v8): Konfigurieren der Konsole für die Arbeit mit der benutzerdefinierten Tabelle.
+* [Benutzeroberfläche konfigurieren](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/developer/schemas-forms/configuring-the-interface){target="_blank"} (Dokumentation zu Campaign v8): Konfigurieren der Konsole für die Verwendung der benutzerdefinierten Tabelle.
 * [Testadressen](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/developer/schemas-forms/seed-addresses){target="_blank"} (Dokumentation zu Campaign v8): Verwenden Sie Testadressen mit einer benutzerdefinierten Tabelle.
-* [Filter erstellen](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/developer/schemas-forms/creating-filters){target="_blank"} (Dokumentation zu Campaign v8): Erstellen vordefinierter Filter für die benutzerdefinierte Tabelle.
-* [Erstellen einer Profilliste mit einem Workflow](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/developer/schemas-forms/creating-a-profile-list-with-a-workflow){target="_blank"} (Dokumentation zu Campaign v8): Erstellen von Listen mit einem Zielgruppen-Workflow.
+* [Filter erstellen](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/developer/schemas-forms/creating-filters){target="_blank"} (Dokumentation zu Campaign v8): Vordefinierte Filter für die benutzerdefinierte Tabelle erstellen.
+* [Profilliste mit Workflow erstellen](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/developer/schemas-forms/creating-a-profile-list-with-a-workflow){target="_blank"} (Dokumentation zu Campaign v8): Listen mit einem Zielgruppen-Workflow erstellen.
 * [Workflows verwalten](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/developer/schemas-forms/managing-workflows){target="_blank"} (Dokumentation zu Campaign v8): Stützen Sie Ihre Workflows auf die benutzerdefinierte Tabelle.
 * [Berichte verwalten](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/developer/schemas-forms/managing-reports){target="_blank"} (Dokumentation zu Campaign v8): Passen Sie die Berichte an, die auf der standardmäßigen Empfängertabelle basieren.

@@ -1,6 +1,6 @@
 ---
 product: campaign
-title: Testen von Transaktionsnachrichtenvorlagen
+title: Nachrichtenvorlagen
 description: Erfahren Sie, wie Sie in Adobe Campaign Classic Testadressen in Transaktionsnachrichten zur Anzeige in einer Vorschau und zum Testen verwalten
 feature: Transactional Messaging, Message Center, Templates
 audience: message-center
@@ -26,12 +26,12 @@ subfeature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 0fdce84d7da1ff42a406ace8f1a180f6a426646a
-workflow-type: ht
-source-wordcount: '301'
+source-git-commit: 7935eb10dc9985046ba216788ddf56ca379f726b
+workflow-type: tm+mt
+source-wordcount: '297'
 ht-degree: 100%
 ---
-# Testen von Transaktionsnachrichtenvorlagen {#testing-message-templates}
+# Nachrichtenvorlagen{#testing-message-templates}
 
 Führen Sie nach Fertigstellung Ihrer [Nachrichtenvorlage](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/send/real-time/transactional-template){target="_blank"} (Dokumentation zu Campaign v8) die folgenden Schritte aus, um sie in einer Vorschau anzuzeigen und zu testen.
 

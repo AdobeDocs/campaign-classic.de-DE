@@ -2,7 +2,6 @@
 product: campaign
 title: Erste Schritte mit der Zustellbarkeit in Campaign
 description: Lernen Sie Best Practices zur Zustellbarkeit kennen
-badge-v8: label="Also applies to v8" type="Positive" tooltip="Also applies to Campaign v8"
 feature: Deliverability
 role: User
 exl-id: f301b34c-244c-4279-b23f-8224ea8eedbe
@@ -40,8 +39,8 @@ topic_v2:
     internal-label: Reporting
   - id: beb7a3c1-66ab-4786-b879-7621375b3c40
     internal-label: Email marketing
-source-git-commit: 0fdce84d7da1ff42a406ace8f1a180f6a426646a
-workflow-type: ht
+source-git-commit: 42177a5a7f07ed7b20667a89fddaa734ffb150ac
+workflow-type: tm+mt
 source-wordcount: '205'
 ht-degree: 100%
 ---
@@ -57,4 +56,4 @@ Einen tieferen Einblick in das Thema der Zustellbarkeit und weitere Informatione
 >
 >Im Zuge der Umstellung von Campaign v7 auf v8 wurde die Campaign Classic-Dokumentation optimiert und neu organisiert. Allgemeine Funktionen sind jetzt nur noch in der Dokumentation zu Campaign v8 verfügbar. Informationen zur Verbesserung der Zustellbarkeit und zur Verwendung der Zustellbarkeits-Tools von Campaign finden Sie in der [Dokumentation zu Campaign v8](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/send/deliverability-management/about-deliverability){target=_blank}.
 >
->[![image](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/send/deliverability-management/about-deliverability){target="_blank"}
+>[![Bild](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/send/deliverability-management/about-deliverability){target="_blank"}
