@@ -127,7 +127,7 @@ Inhalte, die in der Dokumentation zu Campaign v8 dokumentiert sind, wurden aus d
 | Erstellen und Versenden von Sendungen | [Erstellen einer Nachricht](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/send/create-message){target="_blank"} |
 | Berichte, deskriptive Analysen und Cubes | [Erste Schritte mit Reporting](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/analytics/reports/gs-reporting){target="_blank"} |
 | A/B-Tests | [Erste Schritte mit A/B-Tests](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/a-b-testing/get-started-a-b-testing){target="_blank"} |
-| Testadressen | [Testadressen](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/seed-addresses){target="_blank"} |
+| Testadressen | [Testadressen](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/developer/schemas-forms/seed-addresses){target="_blank"} |
 | Services und Abonnements | [Abonnements verwalten](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"} |
 | Content-Management-Modul | [Über das Content-Management](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/about-content-management){target="_blank"} |
 | Berechtigungen | [Erste Schritte mit Berechtigungen](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/permissions/gs-permissions){target="_blank"} |
