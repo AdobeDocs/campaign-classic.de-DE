@@ -70,4 +70,4 @@ In der Dokumentation zu Campaign v8 **erfahren Sie, wie Sie den Inhalt** veröff
 
 ## Campaign Classic-spezifisches Content-Management {#v7-specificities}
 
-Das Inhaltsverwaltungsmodul ist ein in Campaign Classic [ integriertes Package](../../installation/using/installing-campaign-standard-packages.md), das Sie installieren müssen.
+Das Inhaltsverwaltungsmodul ist ein in Campaign Classic [&#x200B; integriertes Package](../../installation/using/installing-campaign-standard-packages.md), das Sie installieren müssen.

@@ -45,7 +45,7 @@ Weitere Informationen zu A/B-Tests finden Sie in der [Dokumentation zu Campaign 
 [![Bild](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/a-b-testing/get-started-a-b-testing){target="_blank"}
 
 
->Anwendungsfall für [!TAB A/B-Tests: Vorbereitung]
+>[!TAB Anwendungsfall für  A/B-Tests: Vorbereitung]
 
 In der Dokumentation zu Campaign v8 **erfahren Sie, wie Sie A/B-Tests konfigurieren und den Anwendungsfall** vorbereiten:
 
