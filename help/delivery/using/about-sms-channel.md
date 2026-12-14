@@ -49,11 +49,11 @@ Weitere Informationen zum SMS-Kanal finden Sie in der [Dokumentation zu Campaign
 
 Die wichtigsten Schritte zum Erstellen und Senden eines SMS-Versands **finden Sie in der Dokumentation zu Campaign v8**:
 
-* [SMS-Versand erstellen](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/sms/create-sms){target="_blank"}: Erfahren Sie, wie Sie einen SMS-Versand erstellen.
-* [Inhalt definieren](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/sms/sms-content){target="_blank"}: Erfahren Sie, wie Sie den Inhalt eines SMS-Versands definieren und personalisieren können.
-* [Zielgruppe für Select](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/sms/sms-audience){target="_blank"}: Erfahren Sie, wie Sie die Zielgruppe eines SMS-Versands einrichten.
-* [SMS-Testsendungen durchführen](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/sms/sms-proofs){target="_blank"}: Erfahren Sie, wie Sie einen SMS-Versand testen können.
-* [An Zielgruppe senden](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/sms/sms-send){target="_blank"}: Erfahren Sie, wie Sie einen SMS-Versand an eine Zielgruppe senden.
+* [SMS-Versand erstellen](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/send/sms/create-sms){target="_blank"}: Erfahren Sie, wie Sie einen SMS-Versand erstellen.
+* [Inhalt definieren](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/send/sms/sms-content){target="_blank"}: Erfahren Sie, wie Sie den Inhalt eines SMS-Versands definieren und personalisieren können.
+* [Zielgruppe für Select](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/send/sms/sms-audience){target="_blank"}: Erfahren Sie, wie Sie die Zielgruppe eines SMS-Versands einrichten.
+* [SMS-Testsendungen durchführen](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/send/sms/sms-proofs){target="_blank"}: Erfahren Sie, wie Sie einen SMS-Versand testen können.
+* [An Zielgruppe senden](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/send/sms/sms-send){target="_blank"}: Erfahren Sie, wie Sie einen SMS-Versand an eine Zielgruppe senden.
 
 
 >[!TAB SMS-Kanalkonfiguration]
@@ -62,9 +62,9 @@ Auf diesen Seiten erfahren Sie in der Dokumentation zu Campaign v8 **, wie Sie d
 
 * [SMS-Versandeinstellungen](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/send/sms/config-sms/sms-delivery-settings){target="_blank"}: Erfahren Sie, wie Sie einen SMS-Versand einrichten.
 * [Einstellungen für externes SMPP-Konto](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/send/sms/config-sms/smpp-external-account){target="_blank"}: Erfahren Sie, wie Sie das externe SMPP-Konto konfigurieren.
-* [Validieren einer SMPP-Verbindung](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/sms/config-sms/smpp-connection){target="_blank"}: Erfahren Sie, wie Sie eine SMPP-Verbindung validieren.
-* [Mid-Sourcing-Infrastruktur](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/sms/config-sms/sms-mid-sourcing){target="_blank"}: Erfahren Sie, wie Sie einen SMS-Versand in einer Mid-Sourcing-Infrastruktur konfigurieren.
-* [Beschreibung des SMPP-Connectors](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/sms/config-sms/smpp-connector-delivery){target="_blank"}: Erfahren Sie mehr über die Einstellungen des SMPP-Connectors in Sendungen.
+* [Validieren einer SMPP-Verbindung](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/send/sms/config-sms/smpp-connection){target="_blank"}: Erfahren Sie, wie Sie eine SMPP-Verbindung validieren.
+* [Mid-Sourcing-Infrastruktur](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/send/sms/config-sms/sms-mid-sourcing){target="_blank"}: Erfahren Sie, wie Sie einen SMS-Versand in einer Mid-Sourcing-Infrastruktur konfigurieren.
+* [Beschreibung des SMPP-Connectors](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/send/sms/config-sms/smpp-connector-delivery){target="_blank"}: Erfahren Sie mehr über die Einstellungen des SMPP-Connectors in Sendungen.
 
 
 >[!ENDTABS]
