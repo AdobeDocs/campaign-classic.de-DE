@@ -122,7 +122,7 @@ Der Inhalt einer Liste kann exportiert werden. So konfigurieren Sie den Export u
 
 ## Für einen Service anmelden {#subscribing-to-a-service}
 
-Normalerweise melden sich Empfangende über eine spezielle Landingpage für einen Newsletter an, wie [in diesem Abschnitt](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"} beschrieben. Für die Profile von gefilterten Empfängerinnen und Empfänger kann jedoch manuell ein Dienst (Newsletter oder viraler Dienst) abonniert werden. Gehen Sie dazu wie folgt vor:
+Normalerweise melden sich Empfangende über eine spezielle Landingpage für einen Newsletter an, wie [in diesem Abschnitt](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"} beschrieben. Für die Profile von gefilterten Empfängerinnen und Empfänger kann jedoch manuell ein Dienst (Newsletter oder viraler Dienst) abonniert werden. Gehen Sie dazu wie folgt vor:
 
 1. Markieren Sie die gewünschten Empfänger und wählen Sie sie mit der rechten Maustaste aus.
 1. Wählen Sie **[!UICONTROL Aktionen > Auswahl für einen Dienst anmelden...]**.
@@ -152,4 +152,4 @@ Im Tab **[!UICONTROL Abonnements]**&#x200B;**&#x200B;**, zugänglich über die v
 
 >[!NOTE]
 >
->Näheres zur Konfiguration der Informationsdienste wird auf [dieser Seite](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"} erläutert.
+>Näheres zur Konfiguration der Informationsdienste wird auf [dieser Seite](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"} erläutert.

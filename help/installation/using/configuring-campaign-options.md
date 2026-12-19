@@ -318,11 +318,11 @@ Mit dem Knoten **[!UICONTROL Administration / Plattform / Optionen]** können Si
  <tbody> 
   <tr> 
    <td> <span class="uicontrol">NcmResourcesDir</span> <br /> </td> 
-   <td> Speicherort der Ressourcen für die Veröffentlichung in der Adobe Campaign-Client-Konsole. Weitere Informationen finden Sie in <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/formatting" target="_blank">diesem Abschnitt</a>.<br /> </td> 
+   <td> Speicherort der Ressourcen für die Veröffentlichung in der Adobe Campaign-Client-Konsole. Weitere Informationen finden Sie in <a href="https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/send/content-management/formatting" target="_blank">diesem Abschnitt</a>.<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">NcmResourcesDirPreview</span> <br /> </td> 
-   <td> Speicherort der Ressourcen für die Vorschau in der Adobe Campaign-Client-Konsole. Weitere Informationen finden Sie in <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/formatting" target="_blank">diesem Abschnitt</a>.<br /> </td> 
+   <td> Speicherort der Ressourcen für die Vorschau in der Adobe Campaign-Client-Konsole. Weitere Informationen finden Sie in <a href="https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/send/content-management/formatting" target="_blank">diesem Abschnitt</a>.<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">NmsDelivery_DefaultIgnoredImage</span> <br /> </td> 
@@ -342,7 +342,7 @@ Mit dem Knoten **[!UICONTROL Administration / Plattform / Optionen]** können Si
   </tr> 
   <tr> 
    <td> <span class="uicontrol">NcmPublishingDir</span> <br /> </td> 
-   <td> Stammordner für Veröffentlichungen.<br /> Weiterführende Informationen zur Erstellung von HTML und Textinhalten finden Sie in <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/using-a-content-template" target="_blank">diesem Abschnitt</a>.<br /> </td> 
+   <td> Stammordner für Veröffentlichungen.<br /> Weiterführende Informationen zur Erstellung von HTML und Textinhalten finden Sie in <a href="https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/send/content-management/using-a-content-template" target="_blank">diesem Abschnitt</a>.<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">XtkImageUrl</span> <br /> </td> 

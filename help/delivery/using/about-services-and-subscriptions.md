@@ -51,18 +51,18 @@ Mit Adobe Campaign können Sie Informationsdienste wie Newsletter erstellen und 
 
 >[!TAB Dokumentation zu  Services und Abonnements]
 
-Weitere Informationen zu Services und Abonnements finden Sie in der [Dokumentation zu Campaign v8](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target=_blank}.
+Weitere Informationen zu Services und Abonnements finden Sie in der [Dokumentation zu Campaign v8](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target=_blank}.
 
 
-[![Bild](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}
+[![Bild](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}
 
 
 >[!TAB Abonnements und Freigabe]
 
 In der Dokumentation zu Campaign v8 **erfahren Sie, wie Sie Services, Abonnements und die Freigabe Ihrer Sendungen verwalten**:
 
-* [Abonnements verwalten](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}: Erstellen und verwalten Sie Informations-Services und verwalten Sie Abonnements.
-* [Virales und Social-Media-Marketing](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/viral-and-social-marketing){target="_blank"}: Ermöglicht Empfängern die Freigabe Ihrer Sendungen in ihrem Netzwerk und verfolgt die Freigabe.
+* [Abonnements verwalten](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}: Erstellen und verwalten Sie Informations-Services und verwalten Sie Abonnements.
+* [Virales und Social-Media-Marketing](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/send/subscriptions-and-referrals/viral-and-social-marketing){target="_blank"}: Ermöglicht Empfängern die Freigabe Ihrer Sendungen in ihrem Netzwerk und verfolgt die Freigabe.
 
 
 >[!ENDTABS]

@@ -158,7 +158,7 @@ In der folgenden Tabelle sind alle nativen Campaign-Packages aufgeführt.
   </tr> 
   <tr> 
    <td> Inhalts-Manager<br /> </td> 
-   <td> Erstellt wiederkehrende Newsletter oder Websites und validiert und veröffentlicht Ihre Nachrichten. <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/about-content-management" target="_blank">Weitere Informationen</a> <br /> </td> 
+   <td> Erstellt wiederkehrende Newsletter oder Websites und validiert und veröffentlicht Ihre Nachrichten. <a href="https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/send/content-management/about-content-management" target="_blank">Weitere Informationen</a> <br /> </td> 
    <td> </td>
   </tr> 
   <tr> 

@@ -39,31 +39,31 @@ Mit dem Content-Management-Modul können Sie wiederkehrende Inhalte wie Newslett
 
 >[!TAB Dokumentation zum Content-Management]
 
-Weitere Informationen zum Inhaltsverwaltungsmodul finden Sie in der [Dokumentation zu Campaign v8](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/about-content-management){target=_blank}.
+Weitere Informationen zum Inhaltsverwaltungsmodul finden Sie in der [Dokumentation zu Campaign v8](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/send/content-management/about-content-management){target=_blank}.
 
 
-[![Bild](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/about-content-management){target="_blank"}
+[![Bild](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/send/content-management/about-content-management){target="_blank"}
 
 
 >[!TAB Inhaltsdesign]
 
 Wie Sie den Inhalt **gestalten, erfahren Sie in der Dokumentation zu Campaign v8**:
 
-* [Ressourcen und Prinzipien des Content Managers](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/content-manager-resources-and-principles){target="_blank"}: Die Ressourcen und Prinzipien des Moduls.
-* [Datenschemata in Campaign verwenden](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/data-schemas){target="_blank"}: Erstellen Sie das Datenschema Ihres Inhalts.
-* [Formulare](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/input-forms){target="_blank"}: Erstellen Sie die Formulare, die zur Eingabe des Inhalts verwendet werden.
-* [Formatierung](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/formatting){target="_blank"}: Den Inhalt mit JavaScript-Vorlagen und XSL-Stylesheets formatieren.
-* [Inhalt anreichern](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/enriching-content){target="_blank"}: Inhalt mit Abfragen und verknüpften Tabellen anreichern.
+* [Ressourcen und Prinzipien des Content Managers](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/send/content-management/content-manager-resources-and-principles){target="_blank"}: Die Ressourcen und Prinzipien des Moduls.
+* [Datenschemata in Campaign verwenden](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/send/content-management/data-schemas){target="_blank"}: Erstellen Sie das Datenschema Ihres Inhalts.
+* [Formulare](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/send/content-management/input-forms){target="_blank"}: Erstellen Sie die Formulare, die zur Eingabe des Inhalts verwendet werden.
+* [Formatierung](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/send/content-management/formatting){target="_blank"}: Den Inhalt mit JavaScript-Vorlagen und XSL-Stylesheets formatieren.
+* [Inhalt anreichern](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/send/content-management/enriching-content){target="_blank"}: Inhalt mit Abfragen und verknüpften Tabellen anreichern.
 
 
 >[!TAB Inhaltsveröffentlichung]
 
 In der Dokumentation zu Campaign v8 **erfahren Sie, wie Sie den Inhalt** veröffentlichen und verwenden:
 
-* [Veröffentlichungsvorlagen](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/publication-templates){target="_blank"}: Erstellen Sie die Veröffentlichungsvorlagen.
-* [Inhaltsvorlage verwenden](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/using-a-content-template){target="_blank"}: Erstellen Sie einen Versand aus einer Inhaltsvorlage.
-* [Anwendungsfall: Erstellen des Content-Managements](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/use-case-creating-content-management){target="_blank"}: Erstellen Sie ein Content-Management von der Analyse des Inhalts bis zur Bereitstellung.
-* [Über Workflows automatisieren](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/automating-via-workflows){target="_blank"}: Automatisieren Sie die Erstellung, Bearbeitung und Veröffentlichung von Inhalten mit einem Workflow.
+* [Veröffentlichungsvorlagen](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/send/content-management/publication-templates){target="_blank"}: Erstellen Sie die Veröffentlichungsvorlagen.
+* [Inhaltsvorlage verwenden](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/send/content-management/using-a-content-template){target="_blank"}: Erstellen Sie einen Versand aus einer Inhaltsvorlage.
+* [Anwendungsfall: Erstellen des Content-Managements](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/send/content-management/use-case-creating-content-management){target="_blank"}: Erstellen Sie ein Content-Management von der Analyse des Inhalts bis zur Bereitstellung.
+* [Über Workflows automatisieren](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/send/content-management/automating-via-workflows){target="_blank"}: Automatisieren Sie die Erstellung, Bearbeitung und Veröffentlichung von Inhalten mit einem Workflow.
 
 
 >[!ENDTABS]
