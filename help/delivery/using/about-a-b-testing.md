@@ -39,32 +39,32 @@ Mit A/B-Tests können Sie mehrere Versionen eines Versands an Stichproben Ihrer 
 
 >[!TAB Dokumentation zu A/B-Tests]
 
-Weitere Informationen zu A/B-Tests finden Sie in der [Dokumentation zu Campaign v8](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/a-b-testing/get-started-a-b-testing){target=_blank}.
+Weitere Informationen zu A/B-Tests finden Sie in der [Dokumentation zu Campaign v8](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/send/a-b-testing/get-started-a-b-testing){target=_blank}.
 
 
-[![Bild](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/a-b-testing/get-started-a-b-testing){target="_blank"}
+[![Bild](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/send/a-b-testing/get-started-a-b-testing){target="_blank"}
 
 
 >[!TAB Anwendungsfall für  A/B-Tests: Vorbereitung]
 
 In der Dokumentation zu Campaign v8 **erfahren Sie, wie Sie A/B-Tests konfigurieren und den Anwendungsfall** vorbereiten:
 
-* [A/B-Tests konfigurieren](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/a-b-testing/configuring-a-b-testing){target="_blank"}: Konfigurieren Sie A/B-Tests.
-* [Zu diesem Anwendungsfall](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-use-case){target="_blank"}: Vergleichen von zwei E-Mail-Versandinhalten mithilfe eines Zielgruppen-Workflows.
-* [Zielgruppen-Workflow erstellen](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-targeting-workflow){target="_blank"}: Schritt 1 des Anwendungsfalls.
-* [Beispiele für Populationen konfigurieren](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-population-samples){target="_blank"}: Schritt 2 des Anwendungsfalls.
-* [Versandvorlagen erstellen](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-delivery-templates){target="_blank"}: Schritt 3 des Anwendungsfalls.
+* [A/B-Tests konfigurieren](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/send/a-b-testing/configuring-a-b-testing){target="_blank"}: Konfigurieren Sie A/B-Tests.
+* [Zu diesem Anwendungsfall](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-use-case){target="_blank"}: Vergleichen von zwei E-Mail-Versandinhalten mithilfe eines Zielgruppen-Workflows.
+* [Zielgruppen-Workflow erstellen](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-targeting-workflow){target="_blank"}: Schritt 1 des Anwendungsfalls.
+* [Beispiele für Populationen konfigurieren](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-population-samples){target="_blank"}: Schritt 2 des Anwendungsfalls.
+* [Versandvorlagen erstellen](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-delivery-templates){target="_blank"}: Schritt 3 des Anwendungsfalls.
 
 
 >[!TAB Anwendungsfall für A/B-Tests: Versand und Ergebnisse]
 
 Informationen zum Abschließen des Anwendungsfalls **finden Sie auf diesen Seiten in der Dokumentation zu Campaign v8**:
 
-* [Sendungen konfigurieren](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-configuring-deliveries){target="_blank"}: Schritt 4 des Anwendungsfalls.
-* [Skript erstellen](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-script){target="_blank"}: Schritt 5 des Anwendungsfalls.
-* [Endgültigen Versand definieren](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-final-delivery){target="_blank"}: Schritt 6 des Anwendungsfalls.
-* [Workflow starten](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-start-workflow){target="_blank"}: Schritt 7 des Anwendungsfalls.
-* [Ergebnis analysieren](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-analyzing){target="_blank"}: Schritt 8 des Anwendungsfalls.
+* [Sendungen konfigurieren](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-configuring-deliveries){target="_blank"}: Schritt 4 des Anwendungsfalls.
+* [Skript erstellen](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-script){target="_blank"}: Schritt 5 des Anwendungsfalls.
+* [Endgültigen Versand definieren](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-final-delivery){target="_blank"}: Schritt 6 des Anwendungsfalls.
+* [Workflow starten](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-start-workflow){target="_blank"}: Schritt 7 des Anwendungsfalls.
+* [Ergebnis analysieren](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-analyzing){target="_blank"}: Schritt 8 des Anwendungsfalls.
 
 
 >[!ENDTABS]

@@ -49,8 +49,8 @@ Weitere Informationen zu Testadressen finden Sie in der [Dokumentation zu Campai
 
 Wie Sie Testadressen **verwenden, erfahren Sie in der Dokumentation zu Campaign v8**:
 
-* [Anwendungsfall: Auswahl von Testadressen nach Kriterien](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/using-seed-addresses/use-case-selecting-seed-addresses-on-criteria){target="_blank"}: Auswahl von Testadressen nach bestimmten Auswahlkriterien.
-* [Anwendungsfall: Feldersetzung konfigurieren](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/using-seed-addresses/use-case-configuring-the-field-substitution){target="_blank"}: Füllen Sie die leeren Felder von Testadressen mit Werten aus der Empfängerliste aus.
+* [Anwendungsfall: Auswahl von Testadressen nach Kriterien](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/send/using-seed-addresses/use-case-selecting-seed-addresses-on-criteria){target="_blank"}: Auswahl von Testadressen nach bestimmten Auswahlkriterien.
+* [Anwendungsfall: Feldersetzung konfigurieren](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/send/using-seed-addresses/use-case-configuring-the-field-substitution){target="_blank"}: Füllen Sie die leeren Felder von Testadressen mit Werten aus der Empfängerliste aus.
 
 
 >[!ENDTABS]
